@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Singapore: Trade and Investment Hub | EC 391</title>
+<meta name="description" content="A data-driven economic portrait of Singapore's trade and foreign direct investment, built from raw data for EC 391.">
+<link rel="icon" href="merlion.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="app.css">
+<script>document.documentElement.classList.add("js");</script>
+<script src="vendor/echarts.min.js"></script>
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<header id="cover" aria-label="Singapore, a hub of world trade">
+  <div class="cover-text">
+    <p class="eyebrow">EC 391 Country Team Project &middot; Fall 2026</p>
+    <h1>Singapore<span class="dot" aria-hidden="true"></span></h1>
+    <p class="dek">How a city of six million with no resources became a hub of world trade and investment</p>
+    <div class="cover-kpis" id="cover-kpis"></div>
+    <a class="cta" href="#intro">Start reading <span aria-hidden="true">&darr;</span></a>
+  </div>
+  <div class="page full cover-atlas"><div class="pbody"><div id="cover-atlas" data-num=""></div></div></div>
+  <a class="scroll-cue" href="#ch01_profile" aria-label="Scroll to the first chapter"></a>
+</header>
+<div id="topbar">
+  <div class="row">
+    <a class="brand" href="#cover" title="Back to the top"><i></i><span>Singapore</span></a>
+    <button id="ct-open" type="button" aria-expanded="false" aria-controls="contents"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span>Contents</span></button>
+    <nav id="nav">{{NAV}}</nav>
+    <div id="timebar" title="Time control: line charts show 2004 to the selected year; snapshot charts show the selected year">
+      <label for="year">Year</label><input type="range" id="year" step="1"><output id="yearout"></output>
+      <button id="play" type="button" aria-label="Play through the years">▶</button>
+    </div>
+  </div>
+  <div class="kpistrip" id="kpistrip"></div>
+  <div class="progress"><i></i></div>
+</div>
+<aside id="contents" aria-label="Contents" hidden>
+  <div class="ct-panel">
+    <div class="ct-top"><p class="eyebrow">Contents</p><button id="ct-close" type="button" aria-label="Close contents">&times;</button></div>
+    <div class="ct-grid">{{CONTENTS}}</div>
+  </div>
+</aside>
+<main id="story" aria-label="Report">
+{{SECTIONS}}
+</main>
+</body>
+</html>
