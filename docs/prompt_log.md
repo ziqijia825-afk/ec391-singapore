@@ -1,12 +1,12 @@
 # AI use, prompts and critical review
 
-EC 391 Country Team App, Singapore. The syllabus asks us to "use productively AI tools applied to international trade", to analyse the output critically and to keep track of our prompts in Markdown files. This file is that record. It has four parts. Part 1 says how the work was split between the AI and the team. Part 2 shows how our prompts improved, with a template we now use. Part 3 takes the ten prompts that shaped the project and, for each, gives the prompt as typed, what was weak about it, a rewritten version, what the AI produced, what we checked and what we learned. Parts 4 to 6 list every error we found in the AI's output, the numbers we recomputed independently, and what still needs a person. Every prompt, rewritten in full with our original wording beside it, is in [prompt_record.md](prompt_record.md).
+EC 391 Country Team App, Singapore. The syllabus asks us to "use productively AI tools applied to international trade", to analyse the output critically and to keep track of our prompts in Markdown files. This file is that record. It has four parts. Part 1 says how the work was split between the AI and the team. Part 2 shows how our prompts improved, with a template we now use. Part 3 takes the ten prompts that shaped the project and, for each, gives the prompt as typed, what was weak about it, a rewritten version, what the AI produced, what we checked and what we learned. Parts 4 to 6 list every error we found in the AI's output, the numbers we recomputed independently, and what still needs a person. The prompts that shaped the work, rewritten in full with our original wording beside each, are in [prompt_record.md](prompt_record.md).
 
 **Status: draft written with the AI from the project history, for the team to review.** Each member should read Part 3 and Part 4, add their own judgments, and add their own prompts from other tools in Part 7.
 
 ## 1. How we used AI
 
-We used one tool, Claude Code (Anthropic, model Claude Opus), working inside the project's GitHub repository. The AI wrote the Python scripts that download raw data and compute every indicator, drafted the chapter text, and built the website. The team chose the country, set the rules below, decided what each chapter should argue, reviewed every output, ran checks against the raw files and the course material, and rejected or rewrote what was wrong. Every number on the site is produced by a script in `scripts/` from a raw file logged in `data/SOURCES.md`, so any figure can be traced back and recomputed. The AI never typed a number into the text by hand.
+Our main tool was Claude Code (Anthropic, model Claude Opus), working inside the project's GitHub repository. The AI wrote the Python scripts that download raw data and compute every indicator, drafted the chapter text, and built the website. The team chose the country, set the rules below, decided what each chapter should argue, reviewed the outputs, ran checks against the raw files and the course material, and rejected or rewrote what was wrong. Each member also rewrites the chapters they present and records their own checks in Part 7. Every number on the site is produced by a script in `scripts/` from a raw file logged in `data/SOURCES.md`, so any figure can be traced back and recomputed. The AI never typed a number into the text by hand.
 
 We imposed five rules on the AI from the start or after a problem showed they were needed.
 
@@ -548,7 +548,7 @@ STEPS
      output, what we checked and what we learned.
   4. List every error found in the AI's output, how it was found and how it was fixed.
   5. Add the independent verification table and the open items.
-  6. Rewrite every prompt in full in docs/prompt_record.md.
+  6. Rewrite the prompts in full in docs/prompt_record.md.
 
 CONSTRAINTS
   - Must: Use only events that appear in the history or commits.

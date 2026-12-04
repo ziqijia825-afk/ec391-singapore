@@ -1,6 +1,6 @@
 # Prompt record
 
-Every prompt we gave Claude Code for this repository, from November 12 to November 30, 2026, rewritten in full. Our original prompts were short commands typed in Chinese that relied on the AI already knowing the project. After reviewing what those short prompts produced (see [prompt_log.md](prompt_log.md), Parts 2 to 4), we rewrote each one in the ten-part structure below, so that it states the role, the context to read, the objective, the steps, the data, the constraints, the checks, the critical review it must give, the deliverables and the test for being done. The rewritten prompt is what a member should paste to rerun a step. Under each heading, the line "Typed" gives our original wording, translated, for comparison. Steps follow the order of the session.
+The prompts that shaped the work in this repository, given to Claude Code from November 12 to November 30, 2026, rewritten in full. Our original prompts were short commands typed in Chinese that relied on the AI already knowing the project. After reviewing what those short prompts produced (see [prompt_log.md](prompt_log.md), Parts 2 to 4), we rewrote each one in the ten-part structure below, so that it states the role, the context to read, the objective, the steps, the data, the constraints, the checks, the critical review it must give, the deliverables and the test for being done. The rewritten prompt is what a member should paste to rerun a step. Under each heading, the line "Typed" gives our original wording, translated, for comparison. Steps follow the order of the session.
 
 ```text
 ROLE                 Who the AI is and what it is good at
@@ -1473,7 +1473,7 @@ STEPS
      output, what we checked and what we learned.
   4. List every error found in the AI's output, how it was found and how it was fixed.
   5. Add the independent verification table and the open items.
-  6. Rewrite every prompt in full in docs/prompt_record.md.
+  6. Rewrite the prompts in full in docs/prompt_record.md.
 
 CONSTRAINTS
   - Must: Use only events that appear in the history or commits.

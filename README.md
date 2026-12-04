@@ -5,7 +5,7 @@ Trade) Country Team App project, Boston University, Fall 2026. Every chart and t
 
 - **Live site:** https://ziqijia825-afk.github.io/ec391-singapore/
 - **Markdown deliverable:** [`report/EC391_Singapore.md`](report/EC391_Singapore.md) (all sections in one file, generated from `text/`)
-- **AI use and prompts:** [`docs/prompt_log.md`](docs/prompt_log.md) (how we used AI, key prompts rewritten, every error we caught, independent verification) and [`docs/prompt_record.md`](docs/prompt_record.md) (every prompt rewritten in full, with the original wording)
+- **AI use and prompts:** [`docs/prompt_log.md`](docs/prompt_log.md) (how we used AI, key prompts rewritten, every error we caught, independent verification) and [`docs/prompt_record.md`](docs/prompt_record.md) (the prompts that shaped the work, rewritten in full, with the original wording)
 - **Sources and download log:** [`data/SOURCES.md`](data/SOURCES.md), and the appendix on the site
 
 ## Chapters
