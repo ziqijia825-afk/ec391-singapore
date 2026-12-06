@@ -655,3 +655,7 @@ table.swot thead th:nth-child(2), table.swot tbody tr:nth-child(2) td:nth-child(
   table.swot tbody tr:nth-child(3) td:nth-child(1)::before { content: "Opportunities"; color: var(--blue); }
   table.swot tbody tr:nth-child(3) td:nth-child(2)::before { content: "Threats"; color: var(--red); }
 }
+
+/* team names on the cover, under the subtitle */
+#cover .cover-text .dek { margin-bottom: 14px; }
+#cover .cover-text .team { font: 500 14px/1.4 var(--sans); letter-spacing: .04em; color: #ffcf7a; margin: 0 0 24px; }
