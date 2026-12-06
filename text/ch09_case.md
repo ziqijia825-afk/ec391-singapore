@@ -2,7 +2,7 @@
 
 ## Key finding
 
-Singapore twice tried to grow a high technology industry by courting foreign firms instead of raising tariffs. Chips learned, keeping a strong advantage while value added and investment grew, and pharmaceuticals learned only to export, building an advantage abroad while their weight at home shrank.
+Singapore twice tried to build a high technology industry by attracting foreign firms with tax breaks and support, and both times it kept its tariffs at zero. Chips succeeded. They still export with a strong advantage, an RCA of 4.6 in 2024, and their share of manufacturing value added rose from 16 to 35 percent since 2004. Pharmaceuticals learned only to export. Their advantage in finished medicines rose from 0.16 to 1.78, while their share of manufacturing value added fell from 19 to 5.5 percent.
 
 ## The course argument {Module 9 · Infant industry · Juhász 2015}
 

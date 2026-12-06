@@ -700,7 +700,7 @@ WTO tariff profiles and member page; World Bank WDI (WITS/UNCTAD TRAINS); UNCTAD
 
 ## Key finding
 
-Singapore twice tried to grow a high technology industry by courting foreign firms instead of raising tariffs. Chips learned, keeping a strong advantage while value added and investment grew, and pharmaceuticals learned only to export, building an advantage abroad while their weight at home shrank.
+Singapore twice tried to build a high technology industry by attracting foreign firms with tax breaks and support, and both times it kept its tariffs at zero. Chips succeeded. They still export with a strong advantage, an RCA of 4.6 in 2024, and their share of manufacturing value added rose from 16 to 35 percent since 2004. Pharmaceuticals learned only to export. Their advantage in finished medicines rose from 0.16 to 1.78, while their share of manufacturing value added fell from 19 to 5.5 percent.
 
 ## The course argument
 **Comparative advantage can be learned, provided support ends once the learning is complete.** Temporary support helps a new industry move down its learning curve until it can export on its own, as Juhász (2015) shows for French cotton spinning during the Napoleonic blockade. Operating with zero tariffs (Chapter 7), Singapore delivered the support through the Economic Development Board instead, with tax holidays, industrial estates and workforce training. Firms with pioneer status paid no tax or a concessionary 5 percent, and firms under the Development and Expansion Incentive 5 to 15 percent, against a headline rate of 17 percent ([EDB](https://www.edb.gov.sg/content/dam/edb-en/how-we-help/incentive-and-schemes/factsheets/DEI(Mfg)%20Factsheet.pdf)).
