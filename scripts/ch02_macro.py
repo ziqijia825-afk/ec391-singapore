@@ -120,7 +120,12 @@ line_chart(
 )
 N["gini"] = {"before_2025": float(gini.loc[2025].iloc[1]), "after_2025": float(gini.loc[2025].iloc[0]),
              "before_peak": (int(gini.iloc[:, 1].idxmax()), float(gini.iloc[:, 1].max())),
-             "before_2004": float(gini.loc[2004].iloc[1]), "after_2004": float(gini.loc[2004].iloc[0])}
+             "before_2004": float(gini.loc[2004].iloc[1]), "after_2004": float(gini.loc[2004].iloc[0]),
+             # how much taxes and transfers lower the Gini (before minus after), and the after-transfer peak
+             "redistribution_2004": round(float(gini.loc[2004].iloc[1] - gini.loc[2004].iloc[0]), 3),
+             "redistribution_2025": round(float(gini.loc[2025].iloc[1] - gini.loc[2025].iloc[0]), 3),
+             "after_2012": float(gini.loc[2012].iloc[0]),
+             "after_peak": (int(gini.iloc[:, 0].idxmax()), float(gini.iloc[:, 0].max()))}
 wb_gini = load("SI.POV.GINI")
 N["gini"]["peers_wb"] = {k: (int(d.year.max()), float(d.sort_values("year").value.iloc[-1]))
                          for k, d in wb_gini[wb_gini.iso3.isin(PEERS)].groupby("iso3")}

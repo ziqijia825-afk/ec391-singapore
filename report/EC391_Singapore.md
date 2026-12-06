@@ -98,9 +98,9 @@ Singapore is the second richest economy in the world per person at purchasing po
 
 ![Singapore's economy grew about fivefold in 20 years](../figures/ch02_gdp_current_usd.png)
 
-**About five times bigger than in 2004, and second in the world and first in East Asia and the Pacific per person.** GDP rose from $115 billion to $573 billion between 2004 and 2024, from 43rd to 26th in the world and from 9th to 6th of 33 in the region. GDP per person at purchasing power parity is $153,161, almost four times Malaysia's, and real growth averaged 5.0 percent a year, 41st of 193.
+**Singapore's economy is roughly five times larger than in 2004, and at purchasing power parity it is the richest economy per person in East Asia and the Pacific and the second richest in the world.** Between 2004 and 2024, GDP grew from $115 billion to $573 billion, lifting Singapore from 43rd to 26th in the world and from 9th to 6th of 33 economies in the region. Real growth averaged 5.0 percent a year (41st of 193), and GDP per person at purchasing power parity reached $153,161, nearly four times Malaysia's.
 
-**Inequality is high for a rich country but falling.** The World Bank publishes no poverty or Gini data for Singapore, so we use the official series. The Gini of employment income after taxes and transfers fell from 0.419 in 2004 to 0.359 in 2025.
+**Income inequality is falling, and taxes and transfers do more of the work than before.** Singapore's official series is used here because the World Bank publishes no poverty or Gini data for the country. After taxes and transfers, the Gini coefficient of employment income fell from 0.419 in 2004 to 0.359 in 2025, with most of the fall coming after 2012. Taxes and transfers cut the Gini by 0.041 in 2004 and by 0.067 in 2025.
 
 <details class="more" markdown="1">
 <summary>More: income per person, growth, GDP at PPP, the current account, inequality and poverty</summary>
@@ -130,7 +130,7 @@ In June 2025 the World Bank replaced the $2.15 line of the guidelines with $3.00
 ## How good are its institutions?
 ![Singapore is 1st in the world on 2 governance dimensions](../figures/ch02_wgi_radar.png)
 
-**Among the best in the world, with one exception.** Singapore is first of 205 for government effectiveness and regulatory quality, fourth for control of corruption and first of 138 on logistics, but 111th of 203 on voice and accountability.
+**Among the best in the world, with one notable exception.** Singapore's governance is top tier on almost every measure, though political openness remains a clear outlier. It ranks 1st of 205 economies for both government effectiveness and regulatory quality, 4th of 207 for control of corruption and 1st of 138 on logistics (2022). By contrast, it places 111th of 203 on voice and accountability, which measures how freely citizens choose their government, speak and organise, and how free the media are.
 
 <details class="more" markdown="1">
 <summary>More: every rank in one table, and corruption perceptions since 2012</summary>
@@ -168,7 +168,7 @@ Transparency International scores Singapore 84 of 100 in 2025, the same as in 20
 
 </details>
 
-**Business climate: almost nowhere is easier.** Singapore was second of 190 in Doing Business 2020 and is first of 100 on operational efficiency in B-READY 2025.
+**Business climate: almost nowhere is easier.** Singapore ranked 2nd of 190 economies in the World Bank's Doing Business 2020 report and is 1st of 100 for operational efficiency in B-READY 2025.
 
 <details class="more" markdown="1">
 <summary>More: B-READY scores by topic, compared with Malaysia, Hong Kong SAR and Vietnam</summary>
@@ -179,7 +179,7 @@ B-READY places Singapore lower on labour regulation (65th) and market competitio
 
 </details>
 
-In Nunn's (2007) terms good contract enforcement is itself a comparative advantage, which Chapter 3 follows into trade.
+**Why this matters for trade.** In Nathan Nunn's (2007) framework, reliable contract enforcement is a source of comparative advantage in its own right. Where courts enforce contracts, firms can rely on suppliers who make inputs designed for them alone, so the country specialises in contract intensive industries such as electronics and machinery. Chapter 3 first measures how open the economy is, and Chapter 4 tests whether Singapore's exports fit Nunn's pattern.
 
 <details class="more" markdown="1">
 <summary>Sources for this chapter</summary>
