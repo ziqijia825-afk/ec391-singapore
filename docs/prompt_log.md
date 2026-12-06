@@ -608,11 +608,11 @@ Recomputed from the raw files with separate code on November 12, 2026 (prompt 49
 | Inward FDI stock, % of GDP (UNCTAD) | 389% | 4th of 193 |
 | Top export partners (BACI) | Hong Kong SAR 15.5%, China 11.9%, United States 10.6%, Malaysia 10.6% | |
 
-Facts outside the datasets were checked on the web: population 6.21 million and residents 4.23 million (SingStat), and the 2025 election result of 87 of 97 seats with 65.6% of the vote (AP, PBS).
+Facts outside the datasets were checked on the web: population 6.21 million and residents 4.23 million (SingStat), and the 2025 election result of 87 of 97 seats with 65.6% of the vote (AP, PBS). When Transparency International's own CPI 2025 results file was downloaded by hand on December 6, its 2012 to 2024 scores were compared with the Our World in Data copy used until then: all 1,947 country and year pairs matched, so the earlier chapters' corruption figures stood, and the chart now runs to 2025 from TI's file alone.
 
 ## 6. What still needs a person
 
-The land area of 745.1 km2 needs an official source (SLA or SingStat). The 5 to 15 percent concessionary tax rate described in Chapter 9 needs checking against an EDB or IRAS page, since the EDB PDF could not be read. The Transparency International CPI 2025 file must be downloaded by hand. Each member should rewrite the sections they present in their own words and spot-check five numbers against `data/derived`.
+The land area of 745.1 km2 needs an official source (SLA or SingStat). The 5 to 15 percent concessionary tax rate described in Chapter 9 needs checking against an EDB or IRAS page, since the EDB PDF could not be read. Each member should rewrite the sections they present in their own words and spot-check five numbers against `data/derived`.
 
 ## 7. Member contributions and own prompts
 

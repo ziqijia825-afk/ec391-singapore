@@ -93,11 +93,11 @@ Nov 29 text rewritten (Thanksgiving, no meeting) · Dec 6 case + peer review, re
 - Approved sources only (guidelines p. 4 list + national statistics office). The Harvard Atlas is NOT on the list and
   was removed on Nov 12: goods trade now comes from CEPII BACI HS92 V202601 (2.4 GB zip in data/raw/baci/, git-ignored;
   `scripts/process_baci.py` aggregates it into data/derived/baci_*.csv), services exports by category from WDI BoP
-  (`scripts/trade_data.py`). CPI still comes via Our World in Data until someone downloads TI's CPI2025_Results.xlsx by
-  hand (TI blocks scripts); UNCTAD's IIA Navigator is behind Cloudflare, so BIT partners come from METI's page.
+  (`scripts/trade_data.py`). CPI comes from TI's CPI2025_Results.xlsx, downloaded by hand on Dec 6 (TI blocks scripts; the file is
+  Strict Open XML, read with `read_strict_xlsx` in chart_style.py); UNCTAD's IIA Navigator is behind Cloudflare, so BIT partners come from METI's page.
 - Download: `fetch_worldbank.py` (WDI, WGI, B-READY, Doing Business rank; "Fetch data" workflow too), `fetch_singstat.py`,
   `fetch_tiva.py` (OECD SDMX sti-public), `fetch_comtrade.py` (partners every year + HS chapter titles),
-  `fetch_other.py` (CPI via OWID, UNDP HDI, PWT 11.0, UNCTAD WIR 2026 annex, WTO tariff profiles), `fetch_wits_ntm.py`
+  `fetch_other.py` (UNDP HDI, PWT 11.0, UNCTAD WIR 2026 annex, WTO tariff profiles), `fetch_wits_ntm.py`
   (TRAINS NTMs via WITS), `fetch_geo.py` (Natural Earth + geoBoundaries for the maps). Scripts send an honest project
   User-Agent; never spoof a browser or get past bot checks.
 - Analysis: one script per chapter (`ch01_profile.py` … `ch09_case.py`) writes `figures/chNN_*.png`, a JSON spec per
@@ -125,6 +125,8 @@ Nov 29 text rewritten (Thanksgiving, no meeting) · Dec 6 case + peer review, re
   `_site/article/*.html` is the static version and the Markdown deliverable `report/EC391_Singapore.md`. In `text/*.md`, `<!-- include: data/derived/X.md -->` inserts a
   table and `<!-- interactive: NAME -->` places a component (sgmap, sankey, treemap, gvc, fdi). Build adds `?v=` cache
   busting to JS and data. Local preview `ec391-site` on :8391 (`~/.claude/launch.json`).
+- Download dates on figures come from `data/raw/retrieved.json` (pinned when the history was squashed into one
+  commit); add a line there for every new raw file, or `retrieved()` falls back to the commit date.
 - Testing in a hidden browser pane: IntersectionObserver and animations are throttled, so render charts by importing
   `/js/chart.js?v=${window.__V}` and disable animation before screenshots.
 
@@ -153,4 +155,4 @@ Nov 29 text rewritten (Thanksgiving, no meeting) · Dec 6 case + peer review, re
   Boehm et al. 2015), trade policy 7 (Conconi, MFN, US China trade war), gravity 8 (Feyrer), know-how and institutions 9
   (Juhász 2015, Nunn 2007). Final exam Dec 15.
 - Still to do by members: check 2–3 numbers per chart; rewrite text in own words; link chapters to specific lectures;
-  confirm case topic; download TI's CPI 2025 file; ask the professor the open questions in the appendix.
+  confirm case topic; ask the professor the open questions in the appendix.

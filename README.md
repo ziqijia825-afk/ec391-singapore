@@ -47,8 +47,7 @@ Report annex tables, WTO tariff profiles, UNCTAD TRAINS via WITS, Penn World Tab
 of Statistics and Singapore government agencies. Transparency International's CPI is required by the guidelines. Every
 download, with version and date, is logged in [`data/SOURCES.md`](data/SOURCES.md).
 
-**Still to collect:** Transparency International's 2025 results file (the site blocks scripts, so it is read through
-Our World in Data for now), FDI by ultimate investor (not published by Singapore), and plant level data on local
+**Still to collect:** FDI by ultimate investor (not published by Singapore) and plant level data on local
 suppliers for the case study.
 
 ## Repository layout

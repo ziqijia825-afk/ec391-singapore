@@ -153,7 +153,7 @@ In June 2025 the World Bank replaced the $2.15 line of the guidelines with $3.00
 | WGI: Regulatory quality (0 to 100) | 91.9 | 2025 | 1st of 205 | 1st of 34 |
 | WGI: Rule of law (0 to 100) | 83.2 | 2025 | 18th of 207 | 3rd of 36 |
 | WGI: Control of corruption (0 to 100) | 87.8 | 2025 | 4th of 207 | 1st of 36 |
-| Corruption Perceptions Index (0 to 100) | 84 | 2024 | 3rd of 178 | 1st of 22 |
+| Corruption Perceptions Index (0 to 100) | 84 | 2025 | 3rd of 180 | 1st of 23 |
 | B-READY: Regulatory framework (0 to 100) | 77.6 | 2025 | 13th of 100 | 2nd of 15 |
 | B-READY: Public services (0 to 100) | 75.3 | 2025 | 7th of 100 | 2nd of 15 |
 | B-READY: Operational efficiency (0 to 100) | 79.3 | 2025 | 1st of 100 | 1st of 15 |
@@ -164,7 +164,7 @@ In June 2025 the World Bank replaced the $2.15 line of the guidelines with $3.00
 
 ![Singapore is the 3rd least corrupt economy](../figures/ch02_cpi.png)
 
-Transparency International scores Singapore 84 of 100 in 2024, third of 178 and first in the region.
+Transparency International scores Singapore 84 of 100 in 2025, the same as in 2024 and down from 87 in 2012. That puts it third of 180 economies and first of 23 in the region. The exact place is less firm than the rank suggests. Its score rests on 9 sources, and TI's confidence interval for it runs from 81.5 to 86.5, which overlaps the intervals of Finland just above (85.0 to 91.0) and New Zealand just below (77.7 to 84.3), so the gap to either neighbour lies within the margin of error TI reports.
 
 </details>
 
@@ -810,7 +810,7 @@ Every chart and table was built by the team from raw files downloaded by the scr
 | World Bank, Worldwide Governance Indicators (2025 release) | IGO | Six governance scores (0 to 100) | WDI API, `fetch_worldbank.py` |
 | World Bank, Business Ready (B-READY) 2025 | IGO | Ten topic scores and three pillars | WDI API, `fetch_worldbank.py` |
 | UNDP, Human Development Report 2025 | UN | HDI, schooling | [CSV](https://hdr.undp.org/data-center/documentation-and-downloads), `fetch_other.py` |
-| Transparency International, Corruption Perceptions Index 2012 to 2024 | NGO (required by the guidelines) | CPI scores | via [Our World in Data](https://ourworldindata.org/grapher/ti-corruption-perception-index), `fetch_other.py` |
+| Transparency International, Corruption Perceptions Index 2025, scores 2012 to 2025 | NGO (required by the guidelines) | CPI scores, ranks and confidence intervals | [CPI2025_Results.xlsx](https://www.transparency.org/en/cpi/2025), downloaded by hand on Dec 6, 2026 |
 | Singapore Department of Statistics, Table Builder | Government | Re-exports, Gini, FDI stock by source and industry, direct investment abroad, GDP in S$, manufacturing census | [API](https://tablebuilder.singstat.gov.sg), `fetch_singstat.py` |
 | CEPII BACI (HS 1992, V202601) | Research centre (harmonised UN Comtrade) | Exports and imports by HS chapter and product, bilateral trade, for RCA, export structure, concentration and the case study | [CEPII](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37), `process_baci.py` |
 | UN Comtrade | UN | Singapore's reported exports and imports by partner, every year 2004 to 2024; HS chapter titles | [API](https://comtradeplus.un.org), `fetch_comtrade.py` |
@@ -828,7 +828,7 @@ Every chart and table was built by the team from raw files downloaded by the scr
 
 **Limitations.** Singapore's role as an entrepôt and financial centre complicates almost every statistic, so we pair reported exports with BACI and value added data and read FDI as recorded by immediate investor. There are no World Bank poverty or Gini data for Singapore, and TiVA and tariff data end in 2022.
 
-Three gaps remain. Transparency International's 2025 results file must be downloaded by hand to replace the Our World in Data copy, Singapore publishes no FDI by ultimate investor, and the Chapter 9 test would be firmer with plant level data on local suppliers.
+Two gaps remain. Singapore publishes no FDI by ultimate investor, and the Chapter 9 test would be firmer with plant level data on local suppliers.
 
 ## How we used AI
 

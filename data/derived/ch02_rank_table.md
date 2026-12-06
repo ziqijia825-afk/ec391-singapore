@@ -16,7 +16,7 @@
 | WGI: Regulatory quality (0 to 100) | 91.9 | 2025 | 1st of 205 | 1st of 34 |
 | WGI: Rule of law (0 to 100) | 83.2 | 2025 | 18th of 207 | 3rd of 36 |
 | WGI: Control of corruption (0 to 100) | 87.8 | 2025 | 4th of 207 | 1st of 36 |
-| Corruption Perceptions Index (0 to 100) | 84 | 2024 | 3rd of 178 | 1st of 22 |
+| Corruption Perceptions Index (0 to 100) | 84 | 2025 | 3rd of 180 | 1st of 23 |
 | B-READY: Regulatory framework (0 to 100) | 77.6 | 2025 | 13th of 100 | 2nd of 15 |
 | B-READY: Public services (0 to 100) | 75.3 | 2025 | 7th of 100 | 2nd of 15 |
 | B-READY: Operational efficiency (0 to 100) | 79.3 | 2025 | 1st of 100 | 1st of 15 |

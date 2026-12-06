@@ -6,8 +6,11 @@ with indicator code and retrieval date. One PNG per figure, figures/chNN_topic.p
 """
 import datetime as dt
 import json
+import re
 import subprocess
 import textwrap
+import xml.etree.ElementTree as ET
+import zipfile
 from pathlib import Path
 
 import matplotlib
@@ -129,6 +132,38 @@ def economies():
     return set(econ.iso3), set(econ[econ.region_id == REGION].iso3)
 
 
+def read_strict_xlsx(path, sheet, header_row):
+    """Read one sheet of an .xlsx saved in Excel's "Strict Open XML" format, which openpyxl cannot open.
+
+    header_row is the 1-based row holding the column names; rows above it are skipped. Numbers stay as text
+    in the XML, so a column is converted to numbers when every filled cell parses as one.
+    """
+    m = "{http://purl.oclc.org/ooxml/spreadsheetml/main}"
+    with zipfile.ZipFile(path) as z:
+        strings = ["".join(si.itertext()) for si in ET.fromstring(z.read("xl/sharedStrings.xml")).iter(m + "si")]
+        rels = {r.get("Id"): r.get("Target") for r in ET.fromstring(z.read("xl/_rels/workbook.xml.rels"))}
+        sheets = ET.fromstring(z.read("xl/workbook.xml")).find(m + "sheets")
+        rid = next(v for sh in sheets if sh.get("name") == sheet for k, v in sh.attrib.items() if k.endswith("}id"))
+        root = ET.fromstring(z.read("xl/" + rels[rid].removeprefix("/xl/")))
+    rows = {}
+    for row in root.iter(m + "row"):
+        r = int(row.get("r"))
+        if r < header_row:
+            continue
+        for c in row.iter(m + "c"):
+            v = c.find(m + "v")
+            if v is not None:
+                col = re.match(r"[A-Z]+", c.get("r")).group()
+                rows.setdefault(r, {})[col] = strings[int(v.text)] if c.get("t") == "s" else v.text
+    head = rows.pop(header_row)
+    df = pd.DataFrame.from_dict(rows, orient="index")[list(head)].rename(columns=head)
+    for col in df.columns:
+        num = pd.to_numeric(df[col], errors="coerce")
+        if num.notna().sum() == df[col].notna().sum():  # every filled cell is a number
+            df[col] = num
+    return df
+
+
 def rank_table(values, region=None, higher_is_better=True):
     """values: Series iso3 -> value (economies only). Returns DataFrame with value, global rank, regional rank.
 
@@ -165,8 +200,15 @@ def latest_year(code, iso=FOCUS, last=LAST):
 
 
 def retrieved(code=None, path=None):
-    """Date a raw file was committed (= downloaded); today if not committed yet."""
+    """Date a raw file was downloaded: the date pinned in data/raw/retrieved.json, else the date it was
+    committed, else today. The pins keep the original download dates now that the repository history is a
+    single squashed commit."""
     path = path or (WDI / f"{code}.csv")
+    rel = Path(path).resolve().relative_to(ROOT).as_posix()
+    pins = json.loads((ROOT / "data" / "raw" / "retrieved.json").read_text())
+    if rel in pins:
+        day = dt.date.fromisoformat(pins[rel])
+        return f"{day:%b} {day.day}, {day.year}"
     out = subprocess.run(["git", "log", "-1", "--format=%cI", "--", str(path)],
                          cwd=ROOT, capture_output=True, text=True).stdout.strip()
     stamp = dt.datetime.fromisoformat(out) if out else dt.datetime.now(dt.timezone.utc)

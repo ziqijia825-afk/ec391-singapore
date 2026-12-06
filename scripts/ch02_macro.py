@@ -7,7 +7,7 @@ Run: python scripts/ch02_macro.py
 import pandas as pd
 
 from chart_style import (DERIVED, FOCUS, GROUP, NAMES, PEERS, RAW, economies, grouped_bars, line_chart, load,
-                         ordinal, radar, rank_table, retrieved, save_numbers, wdi_rank, wide)
+                         ordinal, radar, rank_table, read_strict_xlsx, retrieved, save_numbers, wdi_rank, wide)
 
 econ, eas = economies()
 N = {}
@@ -155,22 +155,43 @@ radar(
 N["wgi"] = {"year": wgi_year, "ranks": wgi_ranks, "table": wgi.round(1).to_dict()}
 
 # ---- 2.6 Corruption Perceptions Index (scores comparable from 2012)
-CPI = RAW / "manual" / "ti_cpi_2012_2024_owid.csv"
-cpi_raw = pd.read_csv(CPI)
-cpi = cpi_raw[cpi_raw.code.isin(GROUP)].pivot(index="year", columns="code", values="cpi_score")[GROUP]
-c24 = cpi_raw[(cpi_raw.year == 2024) & cpi_raw.code.isin(econ)].set_index("code").cpi_score
-ct = rank_table(c24, eas).loc[FOCUS]
+# Transparency International's own results file, downloaded by hand (the site needs a browser). It is saved in
+# Excel's strict format, hence read_strict_xlsx. Kosovo (KSV) and Taiwan are not World Bank economies, so the
+# rank is among the World Bank economies TI scores, as for every other rank in this chapter.
+CPI = RAW / "manual" / "CPI2025_Results.xlsx"
+ts = read_strict_xlsx(CPI, "CPI Timeseries 2012 - 2025", header_row=4)
+ts.columns = [str(c).replace("CPI Score", "CPI score") for c in ts.columns]
+cpi_raw = ts.melt(id_vars="ISO3", value_vars=[c for c in ts.columns if c.startswith("CPI score")],
+                  var_name="year", value_name="cpi_score").dropna()
+cpi_raw["year"] = cpi_raw.year.str[-4:].astype(int)
+cpi = cpi_raw[cpi_raw.ISO3.isin(GROUP)].pivot(index="year", columns="ISO3", values="cpi_score")[GROUP]
+c25 = cpi_raw[(cpi_raw.year == 2025) & cpi_raw.ISO3.isin(econ)].set_index("ISO3").cpi_score
+ct = rank_table(c25, eas).loc[FOCUS]
 line_chart(
     cpi,
     title=f"Singapore is the {ordinal(ct['rank'])} least corrupt of {int(ct.n)} economies (CPI {int(ct.value)}/100)",
-    subtitle="Corruption Perceptions Index score (0 = highly corrupt, 100 = very clean), 2012 to 2024",
+    subtitle="Corruption Perceptions Index score (0 = highly corrupt, 100 = very clean), 2012 to 2025",
     ylabel="CPI score",
-    source=f"Source: Transparency International, Corruption Perceptions Index 2012 to 2024, via Our World in Data, "
+    source=f"Source: Transparency International, Corruption Perceptions Index 2025, results file CPI2025_Results.xlsx, "
            f"downloaded {retrieved(path=CPI)}. Scores are comparable from 2012; earlier editions used another scale.",
     out="ch02_cpi.png", fmt=lambda v: f"{v:.0f}", ymin=0,
 )
-N["cpi"] = {"2024": int(ct.value), "rank": int(ct["rank"]), "n": int(ct.n), "region_rank": int(ct.region_rank),
-            "region_n": int(ct.region_n), "peers_2024": cpi.loc[2024].to_dict(), "sgp_2012": float(cpi.loc[2012, FOCUS])}
+# How sure is the rank? TI publishes a confidence interval for each score; compare Singapore's with its neighbours'.
+ci = read_strict_xlsx(CPI, "CPI2025", header_row=4).set_index("ISO3")
+ci = ci[ci.index.isin(econ)].sort_values("CPI 2025 score", ascending=False)
+pos = list(ci.index).index(FOCUS)
+above, below = ci.index[pos - 1], ci.index[pos + 1]
+N["cpi"] = {"2025": int(ct.value), "2024": int(cpi.loc[2024, FOCUS]), "rank": int(ct["rank"]), "n": int(ct.n),
+            "region_rank": int(ct.region_rank), "region_n": int(ct.region_n),
+            "peers_2025": cpi.loc[2025].to_dict(), "sgp_2012": float(cpi.loc[2012, FOCUS]),
+            "sources": int(ci.loc[FOCUS, "Number of sources"]),
+            "ci": [round(ci.loc[FOCUS, "Lower CI"], 1), round(ci.loc[FOCUS, "Upper CI"], 1)],
+            "above": {"code": above, "score": int(ci.loc[above, "CPI 2025 score"]),
+                      "ci": [round(ci.loc[above, "Lower CI"], 1), round(ci.loc[above, "Upper CI"], 1)]},
+            "below": {"code": below, "score": int(ci.loc[below, "CPI 2025 score"]),
+                      "ci": [round(ci.loc[below, "Lower CI"], 1), round(ci.loc[below, "Upper CI"], 1)]},
+            "overlaps_above": bool(ci.loc[FOCUS, "Upper CI"] >= ci.loc[above, "Lower CI"]),
+            "overlaps_below": bool(ci.loc[FOCUS, "Lower CI"] <= ci.loc[below, "Upper CI"])}
 
 # ---- 2.7 B-READY topics
 topics = {"BE": "Business entry", "BL": "Business location", "US": "Utility services", "LB": "Labor",
@@ -232,7 +253,7 @@ for d, label in dims.items():
     r = wgi_ranks[d]
     lines.append(f"| WGI: {label.replace(chr(10), ' ')} (0 to 100) | {r['value']:.1f} | {wgi_year} | "
                  f"{ordinal(r['rank'])} of {r['n']} | {ordinal(r['region_rank'])} of {r['region_n']} |")
-lines.append(f"| Corruption Perceptions Index (0 to 100) | {N['cpi']['2024']} | 2024 | {ordinal(ct['rank'])} of {int(ct.n)} | "
+lines.append(f"| Corruption Perceptions Index (0 to 100) | {N['cpi']['2025']} | 2025 | {ordinal(ct['rank'])} of {int(ct.n)} | "
              f"{ordinal(ct.region_rank)} of {int(ct.region_n)} |")
 for label, r in pillars.items():
     lines.append(f"| B-READY: {label} (0 to 100) | {r['value']:.1f} | 2025 | {ordinal(r['rank'])} of {r['n']} | "

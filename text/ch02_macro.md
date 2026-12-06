@@ -50,7 +50,7 @@ In June 2025 the World Bank replaced the $2.15 line of the guidelines with $3.00
 
 ![Singapore is the 3rd least corrupt economy](../figures/ch02_cpi.png)
 
-Transparency International scores Singapore 84 of 100 in 2024, third of 178 and first in the region.
+Transparency International scores Singapore 84 of 100 in 2025, the same as in 2024 and down from 87 in 2012. That puts it third of 180 economies and first of 23 in the region. The exact place is less firm than the rank suggests. Its score rests on 9 sources, and TI's confidence interval for it runs from 81.5 to 86.5, which overlaps the intervals of Finland just above (85.0 to 91.0) and New Zealand just below (77.7 to 84.3), so the gap to either neighbour lies within the margin of error TI reports.
 
 </details>
 
