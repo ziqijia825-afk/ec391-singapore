@@ -6,19 +6,19 @@ Singapore turned a location into an economy. Trade is three times GDP, foreign f
 
 ## SWOT analysis
 
-**World class institutions and connections, set against high costs and exposure to rivalry between its two largest partners.** The strengths come from Chapters 2, 4 and 7, the weaknesses from Chapters 1 and 5, and the opportunities and threats from the policy changes of Chapters 7 and 9.
+**World class institutions and connections, set against high costs and exposure to the rivalry between the United States and China.** The strengths come from Chapters 2, 4 and 7, the weaknesses from Chapters 1 and 5, and the opportunities and threats from the policy changes of Chapters 7 and 9.
 
 | Strengths | Weaknesses |
 | --- | --- |
-| World-leading institutions: 1st in government effectiveness and regulatory quality, 3rd least corrupt, 1st in logistics. Highly educated workforce, top PISA results. Dense network of 29 FTAs and digital agreements. Established clusters in semiconductors, logistics, finance and regional headquarters. | No natural resources, farmland or water of its own; dependent on imports for food and energy. Very high land and labour costs. Small, ageing population (21% of citizens over 65 in 2026). Heavy dependence on foreign firms, high import content of exports and mid-table voice and accountability score. |
+| **Institutions.** 1st of 205 for government effectiveness and regulatory quality, 3rd least corrupt of 180.<br>**Logistics.** 1st of 138 on the Logistics Performance Index.<br>**Skills.** 13th of 193 on the Human Development Index.<br>**Market access.** 29 free trade agreements in force by 2026.<br>**Clusters.** Advantage in chips (RCA 4.6), transport (4.5) and finance (2.8). | **No resources.** No oil, farmland or water of its own, so food and energy are imported.<br>**Ageing.** 13.7 percent of people were 65 or older in 2024.<br>**Foreign content.** 46.1 percent of the value of exports is added abroad.<br>**Voice.** 111th of 203 on voice and accountability. |
 | **Opportunities** | **Threats** |
-| Supply chain diversification out of China favours neutral, reliable hubs. RCEP and CPTPP cumulation and digital trade agreements. Growth of services exports (finance, logistics, data) where Singapore's advantage is rising. New wave of chip investment and the revival of biomedical commitments. Johor Singapore Special Economic Zone to relieve land and labour constraints. | US tariffs (12.5% Section 301 since July 2026) and pending Section 232 action on chips and pharmaceuticals. Export controls and transshipment scrutiny in the rivalry between the US and China. Global minimum tax reduces the value of tax incentives. Competition for manufacturing FDI from Vietnam and Malaysia. Volatile world demand, as in 2009 and 2020. |
+| **Supply chain shifts.** Firms moving production beyond China may favour a neutral hub.<br>**Services.** Services rose from 20 to 48 percent of exports between 2004 and 2024.<br>**Chips.** New fabs since 2021 and a S$37 billion research plan for 2026 to 2030 led by semiconductors.<br>**Regional agreements.** RCEP (2022) and digital economy agreements widen market access. | **US tariffs.** A 10 percent US tariff on Singapore since April 2025 (Chapter 7).<br>**Rivalry.** Export controls between the US and China, its 4th and 1st export markets.<br>**Tax rules.** The global minimum tax weakens tax holidays.<br>**Competition.** Vietnam and Malaysia compete for factories.<br>**World demand.** GDP fell 3.6 percent in 2020. |
 
 ## Investment recommendation
 
 For a multinational firm choosing a base in Southeast Asia, our analysis supports Singapore for activities that depend on reliability and connectivity more than on cost, such as regional headquarters, treasury and trading, logistics, research and the most capital and skill intensive stages of chip and pharmaceutical production. For these, its institutions, skills and agreements outweigh high costs.
 
-For labour or land intensive production Singapore is the wrong choice. Malaysia, Vietnam and the Johor side of the new special economic zone offer the same market access at lower cost, and many firms already pair a Singapore headquarters with plants there (Chapter 6). The main risk to watch is US trade policy toward chips and pharmaceuticals.
+For labour or land intensive production Singapore is the wrong choice. Malaysia and Vietnam offer the same market access at lower cost, and many firms already pair a Singapore headquarters with plants there (Chapter 6). The main risk to watch is US trade policy toward chips and pharmaceuticals.
 
 ## Sources
 

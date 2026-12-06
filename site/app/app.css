@@ -632,3 +632,26 @@ body.past-cover #cover *, body.past-cover #cover *::after { animation-play-state
 .summary .sm .sm-txt { flex: 0 0 auto; }
 .summary .sm > span { flex: 0 0 auto; }
 .summary .sm > .sm-chart { margin-top: auto; }
+
+/* ---------- SWOT table (conclusion): one point per line, quadrant headers ---------- */
+.tablewrap:has(table.swot) { padding: 6px 6px 4px; }
+table.swot { border-collapse: separate; border-spacing: 6px; width: 100%; table-layout: fixed; }
+table.swot th, table.swot td { vertical-align: top; text-align: left; border: 0; }
+table.swot thead th, table.swot tbody tr:nth-child(2) td { font: 700 12px/1.2 var(--sans); letter-spacing: .08em; text-transform: uppercase; padding: 8px 14px 0; background: none; }
+table.swot tbody tr:nth-child(1) td, table.swot tbody tr:nth-child(3) td { font-size: 14px; line-height: 1.5; color: var(--ink-2); padding: 10px 14px 12px; border-radius: 8px; }
+table.swot td strong { color: var(--ink); }
+table.swot tbody tr:nth-child(1) td:nth-child(1), table.swot tbody tr:nth-child(3) td:nth-child(1) { background: #eef4fa; border-left: 4px solid var(--blue); }
+table.swot tbody tr:nth-child(1) td:nth-child(2), table.swot tbody tr:nth-child(3) td:nth-child(2) { background: #fdf1ee; border-left: 4px solid var(--red); }
+table.swot thead th:nth-child(1), table.swot tbody tr:nth-child(2) td:nth-child(1) { color: var(--blue); }
+table.swot thead th:nth-child(2), table.swot tbody tr:nth-child(2) td:nth-child(2) { color: var(--red); }
+@media (max-width: 700px) {
+  table.swot, table.swot tbody, table.swot tr, table.swot td { display: block; width: 100%; }
+  table.swot thead, table.swot tbody tr:nth-child(2) { display: none; }
+  table.swot { border-spacing: 0; }
+  table.swot tbody td { margin: 0 0 8px; }
+  table.swot tbody td::before { display: block; font: 700 12px/1.2 var(--sans); letter-spacing: .08em; text-transform: uppercase; margin: 0 0 6px; }
+  table.swot tbody tr:nth-child(1) td:nth-child(1)::before { content: "Strengths"; color: var(--blue); }
+  table.swot tbody tr:nth-child(1) td:nth-child(2)::before { content: "Weaknesses"; color: var(--red); }
+  table.swot tbody tr:nth-child(3) td:nth-child(1)::before { content: "Opportunities"; color: var(--blue); }
+  table.swot tbody tr:nth-child(3) td:nth-child(2)::before { content: "Threats"; color: var(--red); }
+}

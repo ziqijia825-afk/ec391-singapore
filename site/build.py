@@ -121,6 +121,8 @@ def interactive_html(html):
     html = IMG.sub(fig, html)
     html = MARK.sub(lambda m: f'<div data-special="{m.group(1)}"></div>', html)
     html = re.sub(r"(<table[\s\S]*?</table>)", r'<div class="tablewrap">\1</div>', html)
+    # a SWOT table (Strengths | Weaknesses header) gets its own quadrant layout in app.css
+    html = re.sub(r"<table>(\s*<thead>\s*<tr>\s*<th[^>]*>Strengths</th>)", r'<table class="swot">\1', html)
     return html
 
 
