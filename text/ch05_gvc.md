@@ -8,9 +8,9 @@ Almost half the value of Singapore's exports is created abroad, which makes it o
 
 ![Singapore buys far more foreign value added than it sells into others' exports](../figures/ch05_backward_forward.png)
 
-**Almost half, 46.1 percent in 2022, the 7th highest share of 80 economies and 2nd of 17 in East Asia and the Pacific.** Among the peers only Vietnam, with its foreign owned electronics assembly, is higher, while Malaysia (34.2 percent) and Hong Kong SAR (18.0 percent) export more home grown resources and services.
+**Almost half the value of Singapore's exports is added abroad.** In 2022, foreign value added made up 46.1 percent of Singapore's exports, the 7th highest share of 80 economies and 2nd of 17 in East Asia and the Pacific. Among the peers only Vietnam is higher (48.5 percent), where electronics make up 40.3 percent of exports and carry 55.9 percent foreign value added. Malaysia (34.2 percent) and Hong Kong SAR (18.0 percent) export more home grown resources and services.
 
-**Far downstream, 73rd of 80 on the position index.** Singapore's value added used in other countries' exports is only 17.3 percent of its exports, against 46.1 percent foreign content, so total participation of 63.4 percent ranks 5th in the world while the position index (Koopman and coauthors, 2010) is −0.22.
+**Far downstream, 73rd of 80 on the position index.** Only 17.3 percent of Singapore's exports is domestic value added used in other countries' exports (53rd of 80), against 46.1 percent foreign content. Together they give a participation rate of 63.4 percent, 5th in the world, and a position index (Koopman and coauthors, 2010) of −0.22, so Singapore is among the most integrated economies and sits near the downstream end of value chains.
 
 <details class="more" markdown="1">
 <summary>More: how we measured participation, the foreign share chart, what downstream looks like and the participation table</summary>
@@ -33,7 +33,7 @@ Re-exported intermediate imports equalled 47.1 percent of gross exports in 2022,
 
 ![Refining and transport carry the most foreign content](../figures/ch05_sector_fva.png)
 
-**Refining and transport, while finance is the most home grown.** Refined fuels carry 72 percent foreign value and transport 60 percent, against 28 percent for finance.
+**Refining and transport services depend most on foreign inputs, while finance is the most home grown.** Refined fuels carry 72 percent foreign value added and transport and logistics services 60 percent, against 28 percent for finance and insurance.
 
 <details class="more" markdown="1">
 <summary>More: sector table and where Singapore's foreign inputs come from</summary>
@@ -48,7 +48,7 @@ The United States and China each supplied 13.7 percent of the foreign value adde
 
 </details>
 
-**Why a high cost location wins some stages.** Fort (2017) finds that cheaper communication lets firms split production toward high human capital locations, so Singapore (28th of 143 on human capital) keeps design intensive stages while assembly moves to its neighbours. The price is exposure to upstream shocks, which after the 2011 Tohoku earthquake cut American affiliates' output almost one for one with lost Japanese inputs (Boehm, Flaaen and Pandalai Nayar, 2015). Chapter 6 turns to the foreign firms that run these links.
+**Why a high cost location still wins some stages.** Fort (2017) finds that cheaper communication technology made it easier for American manufacturers to split production across locations. If firms then place skill intensive stages where skills are plentiful, Singapore (28th of 143 on the Penn World Table human capital index) should keep those stages while assembly moves to its neighbours, although this chapter does not measure stages directly. The tradeoff is exposure to upstream shocks. After the 2011 Tohoku earthquake, the output of Japanese firms' affiliates in the United States fell almost one for one with their lost Japanese inputs (Boehm, Flaaen and Pandalai Nayar, 2015). Chapter 6 turns to the foreign firms that run these links.
 
 <details class="more" markdown="1">
 <summary>Sources for this chapter</summary>
