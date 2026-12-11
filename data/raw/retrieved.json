@@ -1,4 +1,6 @@
 {
+ "data/derived/baci_bilateral.csv": "2026-11-12",
+ "data/derived/baci_hs2.csv": "2026-11-12",
  "data/raw/comtrade/hs_chapters.csv": "2026-11-12",
  "data/raw/comtrade/sgp_M_partners_2004.csv": "2026-11-12",
  "data/raw/comtrade/sgp_M_partners_2005.csv": "2026-11-12",

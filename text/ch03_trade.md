@@ -2,15 +2,15 @@
 
 ## Key finding
 
-Singapore is the third most open economy in the world, and almost half of what it sells abroad is now services. Its trade is spread across many partners and follows the gravity model, with distance mattering slightly more than in the class estimate.
+Singapore ranks as the third most open economy in the world, with services now accounting for nearly half of its exports. Its trade relationships span a diverse range of international partners. Singapore's trade patterns are consistent with the gravity model of international trade, although geographical distance has a slightly stronger influence on trade flows than suggested by the model estimated in class.
 
 ## How open is it? {Module 2 · Balance of payments}
 
 ![Singapore trades 313% of its GDP](../figures/ch03_openness.png)
 
-**Trade is three times GDP, the third highest ratio of 172 economies and second in East Asia and the Pacific.** Exports plus imports were 313 percent of GDP in 2024, against 137 percent in Malaysia and 58 percent in East Asia and the Pacific.
+**Singapore's total trade is more than three times the size of its economy.** In 2024, combined exports and imports accounted for 313 percent of GDP, placing Singapore third among 172 economies worldwide and second in East Asia and the Pacific. This is considerably higher than Malaysia's 137 percent and the regional average of 58 percent.
 
-**Surpluses on goods and on services.** The goods surplus grew from $41 billion in 2004 to $172 billion in 2024, and services swung from a $10 billion deficit to a $34.5 billion surplus. Services exports of $399 billion are 6th in the world and 1st in the region.
+**Singapore maintains trade surpluses in both goods and services.** Its goods trade surplus expanded significantly over two decades, rising from $41 billion in 2004 to $172 billion in 2024. The services sector also experienced a remarkable transformation, shifting from a $10 billion trade deficit to a $34.5 billion surplus over the same period. With services exports reaching $399 billion, Singapore ranks sixth globally and first in the region.
 
 <details class="more" markdown="1">
 <summary>More: the balances chart, and why openness has fallen since 2008</summary>
@@ -25,9 +25,9 @@ Openness peaked at 437 percent in 2008 and has drifted down as services and dome
 
 ![Services rose from 20% to 48% of Singapore's exports](../figures/ch03_export_structure.png)
 
-**More and more services.** Combining goods from CEPII's BACI with services from the World Bank, services rose from 20 to 48 percent of exports between 2004 and 2024, led by transport (21.5 percent). Electronics remain the largest goods group but fell from 26.9 to 18.7 percent.
+**Services are becoming an increasingly important part of Singapore's exports.** Combining goods trade data from CEPII's BACI database with services data from the World Bank reveals a significant shift in Singapore's export composition. Between 2004 and 2024, the share of services in total exports increased from 20 percent to 48 percent, led by transport services at 21.5 percent. Electronics remain Singapore's largest category of goods exports, although their share of total exports declined from 26.9 percent to 18.7 percent over the same period.
 
-**Less than half of what it ships is made at home.** Re-exports rose from 46.5 to 57.5 percent of merchandise exports, so gross exports overstate what Singapore produces. That is why we use BACI, which assigns re-exports to their origin, and value added in Chapter 5.
+**Less than half of Singapore's merchandise exports are produced domestically.** The share of re-exports increased from 46.5 percent to 57.5 percent between 2004 and 2024. As a result, gross export figures overstate Singapore's domestic production. To account for this distinction, we use the BACI database, which attributes re-exports to their country of origin. Chapter 5 further examines Singapore's contribution to international trade through a value added approach.
 
 <details class="more" markdown="1">
 <summary>More: re-exports, imports and the BACI correction</summary>
@@ -46,7 +46,9 @@ Imports mirror exports, with electronics and instruments at 34.8 percent of good
 
 <!-- interactive: sankey -->
 
-**Mostly Asia, and no single market dominates.** On Singapore's own figures mainland China took 14.0 percent of exports in 2024, Hong Kong SAR 11.0 percent and Malaysia 10.4 percent. The concentration index on BACI data, 0.074, is 45th lowest of 208 exporters and 3rd of 37 in East Asia and the Pacific, so a downturn in one market hurts Singapore less than its neighbours.
+**Asia is Singapore's primary export market, but no single trading partner dominates.** According to Singapore's own trade figures, mainland China was its largest export destination in 2024, accounting for 14.0 percent of exports, followed by Hong Kong SAR at 11.0 percent and Malaysia at 10.4 percent.
+
+Singapore's diversified export relationships are reflected in its trade concentration index. Based on BACI data, its index of 0.074 ranks as the 45th lowest among 208 exporters worldwide and the third lowest among 37 economies in East Asia and the Pacific. This diversification makes Singapore less dependent on individual markets and helps reduce its vulnerability to economic downturns in any single trading partner compared with its regional neighbours.
 
 <details class="more" markdown="1">
 <summary>More: partner shares and concentration over time</summary>

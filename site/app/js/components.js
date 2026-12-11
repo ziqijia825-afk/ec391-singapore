@@ -392,7 +392,7 @@ export async function rcaTreemap(el) {
   let d;
   try { d = await getJSON('data/rca.json'); } catch { el.innerHTML = ''; return; }
   const spec = { title: 'Singapore\'s exports by sector, coloured by revealed comparative advantage',
-    subtitle: 'Box size = export value (US$ billions); colour = Balassa RCA (blue above 1 = advantage, orange below 1). Click a sector to see its RCA over time; click again to drill into HS chapters. RCA here is measured against world exports of goods and services, so HS chapter values are lower than the goods-only RCAs in the HS chapter table later in this chapter.',
+    subtitle: 'Bigger boxes mean bigger exports. Blue sectors are ones where Singapore has a comparative advantage (RCA above 1), and orange ones are where it does not. Click a sector for its trend, and click again for the products inside it. Product RCAs here look lower than in the table further down, because this chart includes services and the table covers goods only.',
     source: d.source };
   const chart = cardShell(el, spec, { tall: true });
   el.querySelector('.extra').innerHTML = '<div class="panel" style="margin-top:8px"><h5 class="pt">Click a sector</h5><div class="mini"></div></div>';

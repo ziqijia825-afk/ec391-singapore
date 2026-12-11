@@ -16,11 +16,11 @@
 
 ## Key finding
 
-Singapore is a city state with the land of a small county and the human development of a rich nation. Its 6.2 million people live on 745.1 square kilometres, 181st of 214 economies by area, and its Human Development Index ranks 13th of 193 and 3rd in East Asia and the Pacific.
+Singapore is a city state with a land area comparable to that of a small county, yet it has achieved the human development standards of a wealthy nation. Home to 6.2 million people, it covers just 745.1 square kilometres, ranking 181st out of 214 economies by area. Despite its small size, Singapore ranks 13th out of 193 countries on the Human Development Index (HDI) and third in East Asia and the Pacific.
 
 ## What kind of country is it?
 
-**A crowded island republic on one of the world's busiest sea lanes.** A third of its 6.21 million people (June 2026) are foreign workers and students, so the labour force can grow with demand, and English as the language of business connects it to China, India and the Malay world. The atlas on the opening screen of the website maps the country, its places of trade and its partners.
+**A densely populated island republic situated along one of the world's busiest shipping routes.** As of June 2026, Singapore has a population of 6.21 million, with foreign workers and students accounting for one third of its population. This allows the labour force to expand in response to economic demand. English, as the language of business, helps Singapore maintain strong connections with China, India and the Malay world. The interactive atlas on the website's opening screen illustrates Singapore's geography, key trading locations and international trade partners.
 
 <section class="facts"><div><span>Capital</span><b>Singapore (city state)</b></div><div><span>Official languages</span><b>Malay (national), English, Mandarin, Tamil</b></div><div><span>Land area</span><b>745.1 km² (June 2026), +28% since 1965</b></div><div><span>Population</span><b>6.21 million (June 2026)</b></div><div><span>Political system</span><b>Parliamentary republic, PAP in government since 1959</b></div><div><span>Prime minister</span><b>Lawrence Wong, since May 2024</b></div><div><span>Currency</span><b>Singapore dollar (S$)</b></div><div><span>Memberships</span><b>ASEAN (1967), APEC (1989), WTO (1995), CPTPP, RCEP</b></div><p class="facts-src">SingStat Population Trends 2026 and land area series, Constitution of Singapore, Prime Minister's Office, WTO.</p></section>
 
@@ -31,7 +31,7 @@ Reclamation has added 28 percent to the land since 1965, when it was 581.5 squar
 
 </details>
 
-**It leads the region on every human development measure.** Gross tertiary enrolment is 97 percent against 62 percent in East Asia and the Pacific (2023), and life expectancy 83.3 years against 76.7. Literacy (97.7 percent in 2021) is close to the regional 96.2 percent.
+**Singapore outperforms the regional average across key measures of human development.** In 2023, its gross tertiary enrolment rate reached 97 percent, compared with 62 percent across East Asia and the Pacific. Singapore also performs strongly in health outcomes, with a life expectancy of 83.3 years, well above the regional average of 76.7 years. Literacy rates are more comparable, with Singapore recording 97.7 percent in 2021, slightly above the regional average of 96.2 percent.
 
 <details class="more" markdown="1">
 <summary>More: human development against the region, the ranking table and what the economy produces</summary>
@@ -64,7 +64,7 @@ Manufacturing is still 16 percent of GDP (33rd of 178 economies and 10th of 28 i
 </details>
 
 ## How did it get rich?
-**By answering every outside shock with a move up the value chain.** Real GDP grew 64-fold between 1960 and 2023, interrupted six times when growth fell below 1 percent. Each break came through trade, and each was followed by a push toward higher value work.
+**Singapore responded to external economic shocks by moving up the value chain.** Between 1960 and 2023, its real GDP grew 64-fold. However, this remarkable expansion was interrupted by six periods when economic growth fell below 1 percent. Each disruption came through trade and was followed by a shift towards higher value economic activities.
 
 <section class="timeline"><div class="era"><b>1819</b><span>Free port</span><p>A trading post that moves goods it does not make.</p></div><div class="era"><b>1961</b><span>EDB founded</span><p>The state starts courting foreign manufacturers.</p></div><div class="era brk"><b>1964 to 65</b><span>Break and independence</span><p>Output falls, then separation from Malaysia.</p></div><div class="era"><b>1965 to 79</b><span>Export factories</span><p>Multinationals build plants in Jurong. <a class="xref" href="#ch06_fdi">Ch. 6</a></p></div><div class="era brk"><b>1985</b><span>Recession</span><p>Services become a second engine. <a class="xref" href="#ch03_trade">Ch. 3</a></p></div><div class="era brk"><b>1998 and 2001</b><span>Asian crisis, chip slump</span><p>Two shocks hit electronics.</p></div><div class="era"><b>2000</b><span>Biomedical pillar</span><p>Medicines join chips. <a class="xref" href="#ch09_case">Ch. 9</a></p></div><div class="era brk"><b>2009 and 2020</b><span>Crisis, pandemic</span><p>World demand collapses twice.</p></div><div class="era"><b>2020s</b><span>Resilience</span><p>Digital trade and supply chain security. <a class="xref" href="#ch07_policy">Ch. 7</a></p></div><p class="timeline-src">Shaded: years in which real GDP grew by less than 1 percent (Penn World Table). Sources: NLB Infopedia, METI, EDB.</p></section>
 
@@ -73,11 +73,13 @@ Manufacturing is still 16 percent of GDP (33rd of 178 economies and 10th of 28 i
 
 ![Singapore's real GDP grew 64-fold since 1960, with six sharp breaks](../figures/ch01_long_run_gdp.png)
 
-In the Penn World Table output fell by 3.8 percent in 1964, 2.2 percent in 1998 and 3.9 percent in 2020. The free port of 1819 lived by moving goods it did not make ([NLB Infopedia](https://eresources.nlb.gov.sg/infopedia/articles/SIP_2018-04-20_085007.html)), and in 1979 the National Wages Council raised wages on purpose to push firms toward higher value work ([NLB](https://www.nlb.gov.sg/main/article-detail?cmsuuid=98e1b55f-093d-4d44-b219-d51f6a38c313)).
+Data from the Penn World Table highlights three notable economic contractions. Output declined by 3.8 percent in 1964 and 2.2 percent in 1998, before falling by 3.9 percent in 2020.
+
+Singapore's economic transformation has deep historical roots. Established as a free port in 1819, its economy initially relied on trading goods produced elsewhere ([NLB Infopedia](https://eresources.nlb.gov.sg/infopedia/articles/SIP_2018-04-20_085007.html)). In 1979, the National Wages Council deliberately raised wages to encourage businesses to transition towards higher value activities ([NLB](https://www.nlb.gov.sg/main/article-detail?cmsuuid=98e1b55f-093d-4d44-b219-d51f6a38c313)).
 
 </details>
 
-A small island with no resources has to trade to live, and investors get skills and stable government at the price of expensive land and an ageing population (13.7 percent were 65 or older in 2024). Chapter 2 asks how this became income and institutions.
+As a small island with limited natural resources, Singapore depends on international trade for its economic prosperity. It offers investors a skilled workforce and stable governance, but faces challenges such as expensive land and an ageing population. In 2024, 13.7 percent of its population was aged 65 or older. Chapter 2 explores how this development strategy translated into higher incomes and strong institutions.
 
 <details class="more" markdown="1">
 <summary>Sources for this chapter</summary>
@@ -197,14 +199,14 @@ World Bank, World Development Indicators, Worldwide Governance Indicators, B-REA
 
 ## Key finding
 
-Singapore is the third most open economy in the world, and almost half of what it sells abroad is now services. Its trade is spread across many partners and follows the gravity model, with distance mattering slightly more than in the class estimate.
+Singapore ranks as the third most open economy in the world, with services now accounting for nearly half of its exports. Its trade relationships span a diverse range of international partners. Singapore's trade patterns are consistent with the gravity model of international trade, although geographical distance has a slightly stronger influence on trade flows than suggested by the model estimated in class.
 
 ## How open is it?
 ![Singapore trades 313% of its GDP](../figures/ch03_openness.png)
 
-**Trade is three times GDP, the third highest ratio of 172 economies and second in East Asia and the Pacific.** Exports plus imports were 313 percent of GDP in 2024, against 137 percent in Malaysia and 58 percent in East Asia and the Pacific.
+**Singapore's total trade is more than three times the size of its economy.** In 2024, combined exports and imports accounted for 313 percent of GDP, placing Singapore third among 172 economies worldwide and second in East Asia and the Pacific. This is considerably higher than Malaysia's 137 percent and the regional average of 58 percent.
 
-**Surpluses on goods and on services.** The goods surplus grew from $41 billion in 2004 to $172 billion in 2024, and services swung from a $10 billion deficit to a $34.5 billion surplus. Services exports of $399 billion are 6th in the world and 1st in the region.
+**Singapore maintains trade surpluses in both goods and services.** Its goods trade surplus expanded significantly over two decades, rising from $41 billion in 2004 to $172 billion in 2024. The services sector also experienced a remarkable transformation, shifting from a $10 billion trade deficit to a $34.5 billion surplus over the same period. With services exports reaching $399 billion, Singapore ranks sixth globally and first in the region.
 
 <details class="more" markdown="1">
 <summary>More: the balances chart, and why openness has fallen since 2008</summary>
@@ -219,9 +221,9 @@ Openness peaked at 437 percent in 2008 and has drifted down as services and dome
 
 ![Services rose from 20% to 48% of Singapore's exports](../figures/ch03_export_structure.png)
 
-**More and more services.** Combining goods from CEPII's BACI with services from the World Bank, services rose from 20 to 48 percent of exports between 2004 and 2024, led by transport (21.5 percent). Electronics remain the largest goods group but fell from 26.9 to 18.7 percent.
+**Services are becoming an increasingly important part of Singapore's exports.** Combining goods trade data from CEPII's BACI database with services data from the World Bank reveals a significant shift in Singapore's export composition. Between 2004 and 2024, the share of services in total exports increased from 20 percent to 48 percent, led by transport services at 21.5 percent. Electronics remain Singapore's largest category of goods exports, although their share of total exports declined from 26.9 percent to 18.7 percent over the same period.
 
-**Less than half of what it ships is made at home.** Re-exports rose from 46.5 to 57.5 percent of merchandise exports, so gross exports overstate what Singapore produces. That is why we use BACI, which assigns re-exports to their origin, and value added in Chapter 5.
+**Less than half of Singapore's merchandise exports are produced domestically.** The share of re-exports increased from 46.5 percent to 57.5 percent between 2004 and 2024. As a result, gross export figures overstate Singapore's domestic production. To account for this distinction, we use the BACI database, which attributes re-exports to their country of origin. Chapter 5 further examines Singapore's contribution to international trade through a value added approach.
 
 <details class="more" markdown="1">
 <summary>More: re-exports, imports and the BACI correction</summary>
@@ -240,7 +242,9 @@ Imports mirror exports, with electronics and instruments at 34.8 percent of good
 
 *Interactive figure on the website: [Where Singapore's goods come from and go to](https://ziqijia825-afk.github.io/ec391-singapore/)*
 
-**Mostly Asia, and no single market dominates.** On Singapore's own figures mainland China took 14.0 percent of exports in 2024, Hong Kong SAR 11.0 percent and Malaysia 10.4 percent. The concentration index on BACI data, 0.074, is 45th lowest of 208 exporters and 3rd of 37 in East Asia and the Pacific, so a downturn in one market hurts Singapore less than its neighbours.
+**Asia is Singapore's primary export market, but no single trading partner dominates.** According to Singapore's own trade figures, mainland China was its largest export destination in 2024, accounting for 14.0 percent of exports, followed by Hong Kong SAR at 11.0 percent and Malaysia at 10.4 percent.
+
+Singapore's diversified export relationships are reflected in its trade concentration index. Based on BACI data, its index of 0.074 ranks as the 45th lowest among 208 exporters worldwide and the third lowest among 37 economies in East Asia and the Pacific. This diversification makes Singapore less dependent on individual markets and helps reduce its vulnerability to economic downturns in any single trading partner compared with its regional neighbours.
 
 <details class="more" markdown="1">
 <summary>More: partner shares and concentration over time</summary>
@@ -292,16 +296,16 @@ World Bank, World Development Indicators; Singapore Department of Statistics and
 
 ## Key finding
 
-Singapore's comparative advantage has moved from factories to services, and transport and finance are now its strongest sectors. The pattern fits its abundance of capital and skills, and it fits Nunn's institutional explanation even better.
+Singapore's comparative advantage has moved from factories to services, with transport and finance now its strongest sectors. The pattern fits its abundance of capital and skills, and it fits Nunn's argument about institutions even better.
 
-## What is Singapore good at, and how has it changed?
+## Where does Singapore have a comparative advantage?
 *Interactive figure on the website: [Revealed comparative advantage by sector](https://ziqijia825-afk.github.io/ec391-singapore/)*
 
-**Moving goods and money, plus a core of high technology manufacturing.** Singapore's RCA is 4.5 in transport and logistics, 2.8 in finance, 1.4 in electronics, 1.3 in ICT and business services and 1.2 in pharmaceuticals. Only Singapore and Hong Kong SAR have advantages in both transport and finance, the fingerprint of a regional hub.
+**Transport and finance, plus some high technology manufacturing.** Singapore's strongest advantages are transport and logistics (RCA 4.5) and finance (2.8), followed by electronics (1.4), ICT and business services (1.3) and pharmaceuticals (1.2). Among its peers, only Singapore and Hong Kong SAR have an advantage in both transport and finance, which is what a regional hub looks like.
 
 ![Singapore's comparative advantage shifted toward services](../figures/ch04_rca_change.png)
 
-**From goods to services within twenty years.** Transport rose from 2.3 to 4.5 and finance from 1.2 to 2.8 between 2004 and 2024, while electronics fell from 1.95 to 1.41. Since 2014 refined petroleum (1.19 to 0.87) and chemicals (1.28 to 0.76) lost their advantage and pharmaceuticals gained one (0.80 to 1.18).
+**Over twenty years, Singapore's advantage shifted from goods to services.** Between 2004 and 2024 transport's RCA nearly doubled from 2.3 to 4.5 and finance's more than doubled from 1.2 to 2.8, while electronics dropped from 1.95 to 1.41. Since 2014 refined petroleum (1.19 to 0.87) and chemicals (1.28 to 0.76) fell below 1, losing their advantage, while pharmaceuticals rose above it (0.80 to 1.18).
 
 <details class="more" markdown="1">
 <summary>More: the index, and Singapore against its peers</summary>
@@ -328,9 +332,9 @@ We computed the index ourselves, goods from BACI and services from the World Ban
 <tr><td>Other goods</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.10</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.46</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.44</td><td style="background:#256abf;color:#ffffff;text-align:center">2.85</td></tr>
 </tbody></table>
 
-*Balassa RCA = (country's exports of sector k / its total exports of goods and services) ÷ (world exports of k / world total), 2024. Shading: dark blue ≥ 10, blue 2 to 10, light blue 1 to 2 (advantage); light orange 0.5 to 1 and pale orange below 0.5 (no comparative advantage); n/a = no services breakdown reported. Source: team calculation from CEPII BACI (HS 1992, V202601) for goods and World Bank WDI balance-of-payments services exports (BX.GSR.NFSV.CD with category shares BX.GSR.TRAN/TRVL/INSF/CMCP.ZS) for services; RCA computed by the team. BACI downloaded Nov 12, 2026. Sector grouping in the appendix.*
+*RCA compares a sector's share of a country's exports with its share of world exports in 2024. Blue means an advantage (above 1), and darker blue means a stronger one. Orange means no advantage (below 1). "n/a" means the country does not report that service. We calculated the RCAs ourselves from CEPII BACI for goods and World Bank data for services, downloaded 12 November 2026. The appendix lists which products go into each sector.*
 
-Malaysia's strengths are electronics, refined oil and food and Vietnam's electronics and garments. Hong Kong SAR's are finance (3.8) and transport (3.0).
+Malaysia's strengths are electronics, refined oil, machinery and food and Vietnam's electronics, machinery and garments. Hong Kong SAR's are finance (3.8) and transport (3.0).
 
 </details>
 
@@ -362,13 +366,15 @@ Within goods alone Singapore has an RCA above 1 in 17 of 97 HS chapters, against
 </details>
 
 ## Does it fit Heckscher Ohlin?
-**Yes, and institutions explain it even better.** Singapore has the 14th highest capital per worker of 173 economies and almost no resource rents (178th of 197), so it is capital and skill abundant and resource poor.
+**Yes, and institutions explain it even better.** Singapore has the 14th highest capital per worker of 173 economies ($657k, against $88k in Vietnam and $278k in Malaysia), a human capital index of 3.40 (28th of 143), almost no resource rents (178th of 197) and the least arable land per person of 205 economies. It is rich in capital and skills and poor in land and resources.
 
 ![Capital rich economies export capital intensive goods, and Singapore sits above the line](../figures/ch04_ho_test.png)
 
-**A cross-country check.** Across 154 economies, 1 percent more capital per worker goes with a 0.43 percent higher ratio of capital to labour intensive RCA (s.e. 0.16), as Heckscher and Ohlin predict, but it explains only 7 percent of the variation, and Singapore sits far above the line.
+**Singapore against Vietnam.** With the same technology, the country with more skilled workers per unskilled worker should export skill intensive goods, and Singapore's human capital index is 3.40 against Vietnam's 2.74. Singapore's advantages are in transport, finance and electronics, while Vietnam's are in electronics, machinery and garments. Vietnam's electronics advantage fits the idea of trade in tasks, since it mainly does the labour intensive assembly stage, and 55.9 percent of the value of its electronics exports is foreign (Chapter 5).
 
-**The Nunn test.** Singapore ranks 18th of 207 on rule of law, and the goods it kept, electronics and instruments, are among Nunn's (2007) most contract intensive industries while those it lost are among the least. Chapter 5 asks how much of the value is made at home.
+**Testing it across countries.** Across 154 economies, 1 percent more capital per worker goes with a 0.43 percent higher ratio of capital to labour intensive RCA (s.e. 0.16), as Heckscher and Ohlin predict. But capital explains only 7 percent of the variation, and Singapore sits far above the line, so endowments are not the whole story.
+
+**The Nunn test.** Factor endowments are not the only source of comparative advantage. Know-how and institutions matter too. Singapore ranks 18th of 207 on rule of law, and the goods it kept, electronics and instruments, are among Nunn's (2007) most contract intensive industries while those it lost are among the least. These industries rely on custom inputs from specialised suppliers, so they need contracts that courts will enforce, and Singapore offers that. Chapter 5 asks how much of the value is made at home.
 
 <details class="more" markdown="1">
 <summary>More: capital per worker, endowments against the peers, and caveats</summary>
@@ -485,7 +491,7 @@ OECD, Trade in Value Added (TiVA) database, 2025 edition (principal indicators a
 
 ## Key finding
 
-Singapore is the world's second largest destination for foreign direct investment, and foreign firms own assets worth four times its GDP. Much of that money passes through holding companies on its way to the rest of Asia, while the productive part sits in trade, chips and business services.
+Singapore received the second most foreign direct investment in the world in 2024, and foreign firms own assets worth four times its GDP. More than half sits in holding companies that pass money on to the rest of Asia, while the rest is mainly in trade, banking and insurance, and manufacturing.
 
 ## How much FDI comes in?
 
@@ -493,7 +499,7 @@ Singapore is the world's second largest destination for foreign direct investmen
 
 **About a fifth of GDP every year, second only to the United States in dollars.** Net inflows averaged 22 percent of GDP between 2004 and 2024, against 3 percent in Malaysia and 5 percent in Vietnam, and reached $135 billion in 2024, 6th of 194 relative to GDP (2nd in the region) and 2nd in the world in value.
 
-**Slightly more new plants than takeovers.** Over 2016 to 2025 announced greenfield projects were worth 1.3 times net acquisitions, between Malaysia and Vietnam, where new factories dominate, and Hong Kong SAR, where buying firms dominates.
+**Slightly more new projects than takeovers.** Over 2016 to 2025 announced greenfield projects were worth 1.3 times net acquisitions, between Malaysia and Vietnam, where new factories dominate, and Hong Kong SAR, where buying firms dominates.
 
 <details class="more" markdown="1">
 <summary>More: the accumulated stock, and greenfield and M&A for all four economies</summary>
@@ -518,7 +524,7 @@ Inward FDI rose from 142 percent of GDP in 2004 to 409 percent (S$3,130 billion)
 ## Who invests, and in what?
 ![Holding companies hold 55% of foreign investment in Singapore](../figures/ch06_industries.png)
 
-**American firms and Caribbean holding companies, mostly in holding companies themselves.** The United States holds 24.9 percent of the inward stock and the Cayman Islands and British Virgin Islands 17.5 percent, and by industry holding companies hold 55.4 percent. Because the data record the immediate investor, much of this is pass through money invested onward in Asia.
+**Mostly American firms and companies registered in the Caribbean, investing mainly in holding companies.** The United States holds 24.9 percent of the inward stock, and the Cayman Islands and British Virgin Islands together hold 17.5 percent. By industry, holding companies hold 55.4 percent. The data only show the country the money came from directly, not the parent firm behind it, so much of this is money passing through Singapore to be invested elsewhere in Asia.
 
 <details class="more" markdown="1">
 <summary>More: sources by country, and immediate versus ultimate investors</summary>
@@ -529,7 +535,7 @@ Manufacturing holds 8.0 percent of the stock, semiconductors 2.2 percent and pha
 
 </details>
 
-**What firms seek: a base for the region.** Six million people are too few for market seeking investment, so firms come for export platform investment (Ekholm, Forslid and Markusen, 2007) and regional headquarters. In Dunning's OLI terms the location advantages are the institutions of Chapter 2, low taxes with incentives, skilled workers and the agreements of Chapter 7.
+**What firms want: a base for the region.** With only six million people, Singapore is too small for firms to invest just to sell locally. Instead they use it to serve other countries, as export platform investment (Ekholm, Forslid and Markusen, 2007), and to run their Asian business from regional headquarters. In Dunning's OLI terms, Singapore's location advantages are strong institutions (Chapter 2), low taxes with incentives, skilled workers and its trade agreements (Chapter 7).
 
 ## Does Singapore invest abroad?
 
@@ -563,14 +569,14 @@ World Bank, World Development Indicators; Singapore Department of Statistics, ta
 
 ## Key finding
 
-Singapore is close to a pure free trader at home and uses 29 free trade agreements to open markets abroad. Its new risks come from outside, as US tariffs and export controls reach it whatever its own policy.
+Singapore keeps its own market almost completely open and uses 29 free trade agreements to open other countries' markets. Its biggest new risks come from outside, since US tariffs and export controls hit it no matter how open its own policy is.
 
 ## How high are its barriers?
 ![Singapore's average MFN tariff is effectively zero](../figures/ch07_tariffs.png)
 
-**Close to zero.** A founding member of the WTO in 1995, Singapore had an average MFN tariff of 0.07 percent in 2022, 3rd lowest of 143 economies and of 21 in East Asia and the Pacific, against 5.5 percent in Malaysia and 9.7 percent in Vietnam. Only beer, stout and two rice spirits pay customs duty.
+**Close to zero.** Singapore was a founding member of the WTO in 1995. In 2022 its average MFN tariff was 0.07 percent, 3rd lowest of 143 economies and 3rd of 21 in East Asia and the Pacific. That compares with 5.5 percent in Malaysia and 9.7 percent in Vietnam, while Hong Kong SAR charges none at all. Only beer, stout and two rice spirits pay customs duty.
 
-**Non-tariff measures mostly protect consumers.** They touch 39.3 percent of imports, against 55.0 percent in Malaysia, and nine of the ten most common are technical rules on food, fuel and chemicals that Singapore hardly produces ([WITS](https://wits.worldbank.org/tariff/non-tariff-measures/en/country/SGP)).
+**Non-tariff measures mostly protect consumers.** They cover 39.3 percent of imports, against 55.0 percent in Malaysia. Seven of the ten most common are technical rules such as authorisation, labelling, testing and inspection, applied mostly to food, fuel and chemicals, so they mainly set safety and quality standards rather than protect local producers ([WITS](https://wits.worldbank.org/tariff/non-tariff-measures/en/country/SGP)).
 
 <details class="more" markdown="1">
 <summary>More: the WTO tariff profile, tariff rankings, excise duties and non-tariff measures</summary>
@@ -612,7 +618,9 @@ By tariff line, measures cover 27.8 percent of Singapore's lines, against 36.6 p
 ## What are its trade agreements for?
 ![Singapore has signed its way to 29 FTAs](../figures/ch07_fta_count.png)
 
-**To open partners' markets, since Singapore's own is already open.** The network grew from 6 agreements in 2004 to 29 in 2026, including the US (2004), China (2009), the EU (2019) and RCEP (2022). **Rules of origin.** Partners use them to stop third country goods entering through Singapore, and Conconi and coauthors (2016) show they cut NAFTA Mexico's imports of non member inputs by around 30 percentage points. With 46 percent foreign content in its exports (Chapter 5), Singapore gains most from RCEP's common rules, which count inputs from all fifteen members.
+**To open partners' markets, since Singapore's own is already open.** The network grew from 6 agreements in 2004 to 29 in 2026, including the US (2004), China (2009), the EU (2019) and RCEP (2022).
+
+**Rules of origin.** Partners use rules of origin to stop goods from non-members entering through Singapore duty free. These rules have real costs: Conconi and coauthors (2018) show that NAFTA's strict rules of origin cut Mexico's imports of inputs from non-members by around 30 percentage points. Since 46 percent of the value of Singapore's exports comes from foreign inputs (Chapter 5), it benefits a lot from RCEP's common rules, which count inputs from any of the fifteen members as local.
 
 <details class="more" markdown="1">
 <summary>Full list of the 29 FTAs: partners, year of entry into force and scope</summary>
@@ -663,9 +671,9 @@ Singapore also pioneered digital economy agreements, starting with Chile and New
 
 ![Singapore has 45 bilateral investment treaties in force](../figures/ch07_bits.png)
 
-**With 45 investment treaties and investment chapters in 26 trade agreements.** The treaties run from the United States in 1966 to Nigeria and Côte d'Ivoire in 2025 ([METI](https://www.meti.gov.sg/trade-international-economic-relations/agreements-/international-investment-agreements--iias-/)).
+**With 45 investment treaties and guarantee agreements, and investment chapters in 26 trade agreements.** They run from the United States in 1966 to Nigeria and Côte d'Ivoire in 2025 ([METI](https://www.meti.gov.sg/trade-international-economic-relations/agreements-/international-investment-agreements--iias-/)). At home, the Economic Expansion Incentives (Relief from Income Tax) Act 1967 gives approved firms tax exemptions or reduced rates ([Singapore Statutes Online](https://sso.agc.gov.sg/Act/86)).
 
-**Zones and estates.** Free Trade Zones at the seaports and Changi Airport let goods be stored and reshipped without duty or goods and services tax, serving the re-export trade. Estates built by the state agency JTC give foreign manufacturers ready land and utilities, and their industries hold more than half of the foreign capital in manufacturing, with S$69.3 billion in semiconductors and 2.0 percent of all inward FDI in refining and chemicals, out of 8.0 percent for manufacturing as a whole (Chapter 6).
+**Zones and estates.** Free Trade Zones at the seaports and Changi Airport let goods be stored and reshipped without duty or goods and services tax, which serves the re-export trade. Estates built by the state agency JTC give foreign manufacturers ready land and utilities. The two industries most tied to them, semiconductors (2.2 percent of all inward FDI, S$69.3 billion) and refining and chemicals (2.0 percent), hold more than half of the 8.0 percent of foreign investment that is in manufacturing (Chapter 6).
 
 <details class="more" markdown="1">
 <summary>All 45 treaty partners, by decade of entry into force</summary>
@@ -685,14 +693,18 @@ Singapore also pioneered digital economy agreements, starting with Chile and New
 </details>
 
 ## What is the controversy now?
-**US tariffs and chip export controls.** The United States imposed a 10 percent tariff on Singapore in April 2025 despite its goods surplus and their FTA, and a 12.5 percent Section 301 tariff has applied since July 2026 to about a third of Singapore's domestic exports to the US, with pharmaceuticals and chips under separate investigation ([METI](https://www.meti.gov.sg/newsroom/mti-media-statement-on-the-office-of-the-united-states-trade-representative--ustr--s-determination-on-the-section-301-investigation-on-forced-labour/)). Singapore has not retaliated.
+**US tariffs and chip export controls.** The United States put a 10 percent tariff on Singapore in April 2025 despite their FTA, and after the Supreme Court struck it down in February 2026 a temporary 10 percent tariff replaced it ([METI](https://www.meti.gov.sg/newsroom/media-statement-on-the-us--latest-implementation-of-section-122-tariffs/)). Since 24 July 2026 a 12.5 percent Section 301 tariff has applied, because Singapore has no ban on imports made with forced labour. It covers about a third of Singapore's domestic exports to the US, since pharmaceuticals, semiconductors and energy are exempt, and a second Section 301 investigation into excess manufacturing capacity was still open in July 2026 ([USTR](https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations); [METI](https://www.meti.gov.sg/newsroom/mti-media-statement-on-the-office-of-the-united-states-trade-representative--ustr--s-determination-on-the-section-301-investigation-on-forced-labour/)).
+
+**Why Singapore has not retaliated.** The US takes 8.7 percent of Singapore's goods exports, its 4th largest market (Chapter 3), and as a small economy Singapore cannot push the cost of a tariff onto the US through better terms of trade. A tariff of its own would mainly raise prices at home, so it has chosen talks instead.
+
+**Being a hub cuts both ways.** In February 2025 Singapore charged three men with fraud over servers, possibly containing Nvidia chips subject to US export controls, that passed through Singapore to Malaysia ([MHA](https://www.mha.gov.sg/media-room/newsroom/transcript-of-media-conference-with-mr-k-shanmugam-minister-for-home-affairs-and-minister-for-law-regarding-the-case-involving-the-three-men-who-were-charged-on-27-february-2025-for-fraud-by-false-representation/)). The same openness that makes it a transit point for trade makes it a suspected route around the US China trade war's restrictions.
 
 Singapore's policy gives a single base cheap access to most of Asia and the Pacific, but the open rules it depends on are weakening, and Chapter 9 asks how its industrial policy copes.
 
 <details class="more" markdown="1">
 <summary>Sources for this chapter</summary>
 
-WTO tariff profiles and member page; World Bank WDI (WITS/UNCTAD TRAINS); UNCTAD TRAINS NTM summaries via WITS; Enterprise Singapore and the WTO RTA database (FTA list in `data/raw/manual/sg_fta_list.csv`); Ministry of Energy, Trade and Industry (BIT list in `data/raw/manual/sg_bit_list.csv`); Singapore Customs; Conconi, P., M. García Santana, L. Puccio and R. Venturini (2016), "The perverse effect of preferential rules of origins", VoxEU, CEPR, 16 March. Figures and tables generated by `scripts/ch07_policy.py`.
+WTO tariff profiles and member page; World Bank WDI (WITS/UNCTAD TRAINS); UNCTAD TRAINS NTM summaries via WITS; Enterprise Singapore and the WTO RTA database (FTA list in `data/raw/manual/sg_fta_list.csv`); Ministry of Energy, Trade and Industry (BIT list in `data/raw/manual/sg_bit_list.csv`); Singapore Customs; Conconi, P., M. García Santana, L. Puccio and R. Venturini (2018), "From final goods to inputs: the protectionist effect of rules of origin", American Economic Review 108(8), 2335 to 2365. Figures and tables generated by `scripts/ch07_policy.py`.
 
 </details>
 
@@ -702,14 +714,16 @@ WTO tariff profiles and member page; World Bank WDI (WITS/UNCTAD TRAINS); UNCTAD
 
 ## Key finding
 
-Singapore twice tried to build a high technology industry by attracting foreign firms with tax breaks and support, and both times it kept its tariffs at zero. Chips succeeded. They still export with a strong advantage, an RCA of 4.6 in 2024, and their share of manufacturing value added rose from 16 to 35 percent since 2004. Pharmaceuticals learned only to export. Their advantage in finished medicines rose from 0.16 to 1.78, while their share of manufacturing value added fell from 19 to 5.5 percent.
+Singapore pursued two major initiatives to develop high technology industries by attracting foreign firms through tax incentives and government support. In both cases, it maintained zero tariffs. However, these initiatives produced different outcomes. The semiconductor industry achieved lasting success. It maintains a strong export advantage, with a revealed comparative advantage (RCA) of 4.6 in 2024. Its contribution to manufacturing value added has also grown substantially, rising from 16 percent in 2004 to 35 percent. The pharmaceutical industry achieved export competitiveness but struggled to expand its contribution to domestic manufacturing. Its RCA in finished medicines increased from 0.16 to 1.78, demonstrating a growing comparative advantage. However, its share of manufacturing value added declined from 19 percent to 5.5 percent. The contrasting outcomes highlight the difference between developing a competitive export industry and building a sustained contribution to domestic manufacturing.
 
 ## The course argument
-**Comparative advantage can be learned, provided support ends once the learning is complete.** Temporary support helps a new industry move down its learning curve until it can export on its own, as Juhász (2015) shows for French cotton spinning during the Napoleonic blockade. Operating with zero tariffs (Chapter 7), Singapore delivered the support through the Economic Development Board instead, with tax holidays, industrial estates and workforce training. Firms with pioneer status paid no tax or a concessionary 5 percent, and firms under the Development and Expansion Incentive 5 to 15 percent, against a headline rate of 17 percent ([EDB](https://www.edb.gov.sg/content/dam/edb-en/how-we-help/incentive-and-schemes/factsheets/DEI(Mfg)%20Factsheet.pdf)).
+**Comparative advantage can be developed over time, provided support is withdrawn once the learning process is complete.** Temporary government support allows emerging industries to move down their learning curves until they become internationally competitive and can export independently. Juhász (2015) demonstrates this through the development of the French cotton spinning industry during the Napoleonic blockade.
+
+Unlike traditional infant industry policies that rely on protective tariffs, Singapore maintained zero tariffs (Chapter 7). Instead, it provided support through the Economic Development Board (EDB), offering tax holidays, industrial estates and workforce training. Firms granted pioneer status benefited from either complete tax exemptions or a concessionary tax rate of 5 percent. Under the Development and Expansion Incentive, firms faced tax rates ranging from 5 to 15 percent, compared with the standard corporate tax rate of 17 percent ([EDB](https://www.edb.gov.sg/content/dam/edb-en/how-we-help/incentive-and-schemes/factsheets/DEI%28Mfg%29%20Factsheet.pdf)).
 
 *Interactive figure on the website: [Try it: when should support have stopped? (learning curve model)](https://ziqijia825-afk.github.io/ec391-singapore/)*
 
-**Two bets, chips from 1968 and pharmaceuticals from 2000.** In semiconductors, National Semiconductor opened the country's first assembly plant in 1968 and Chartered its first wafer fabrication plant in 1987 ([EDB](https://www.edb.gov.sg/en/business-insights/insights/made-in-singapore-60-years-of-manufacturing.html)). In life sciences, the Biomedical Sciences Initiative of 2000 brought manufacturing plants from Pfizer, GSK and Novartis.
+**Two major industrial initiatives: semiconductors in 1968 and pharmaceuticals in 2000.** Singapore's semiconductor industry began in 1968 when National Semiconductor established the country's first assembly plant. The industry subsequently moved towards more advanced manufacturing, with Chartered opening its first wafer fabrication plant in 1987 ([EDB](https://www.edb.gov.sg/en/business-insights/insights/made-in-singapore-60-years-of-manufacturing.html)). Singapore adopted a similar approach in the life sciences sector. Launched in 2000, the Biomedical Sciences Initiative attracted major international pharmaceutical companies, including Pfizer, GSK and Novartis, to establish manufacturing facilities in the country.
 
 <details class="more" markdown="1">
 <summary>More: the new wave of investment and an evaluation of the pharma cluster</summary>
@@ -720,7 +734,9 @@ Chips drew a new wave of fabs after 2021, and the research budget for 2026 to 20
 
 ## The scorecard
 
-**Both industries export with an advantage, and only one has deepened at home.** On four digit BACI data, chips have stayed far above 1, at 4.6 in 2024 with 7.1 percent of world integrated circuit exports, and finished medicines rose from 0.16 in 2004 to 1.78. Yet semiconductors' share of manufacturing value added rose from 16 to 35 percent while pharmaceuticals' fell from 19 to 5.5 percent, and foreign capital in pharmaceuticals shrank from S$32 billion to S$10 billion.
+**Both industries have developed an export advantage, but only semiconductors have strengthened their contribution to domestic manufacturing.** Four digit BACI data shows that semiconductors have consistently maintained a revealed comparative advantage (RCA) well above 1. In 2024, their RCA stood at 4.6, with Singapore accounting for 7.1 percent of global integrated circuit exports. Finished medicines also became internationally competitive, with their RCA rising from 0.16 in 2004 to 1.78 in 2024.
+
+However, their contributions to domestic manufacturing tell a different story. The semiconductor industry's share of manufacturing value added increased from 16 percent to 35 percent, while the pharmaceutical industry's share declined from 19 percent to 5.5 percent. This contrast is further reflected in foreign investment, with foreign capital in the pharmaceutical industry falling from S$32 billion to S$10 billion. While both industries achieved export competitiveness, only semiconductors significantly strengthened their position within Singapore's manufacturing economy.
 
 | Scorecard | Chips (HS 8541, 8542) | Pharmaceuticals (HS 2933 to 2941, 3002, 3004) |
 | --- | --- | --- |
@@ -755,9 +771,9 @@ BACI's chip exports for 2017 ($125 billion, twice the neighbouring years) lift t
 
 ![Against its other chemicals and its peers, Singapore's pharma RCA rose 4.8 times after 2000](../figures/ch09_did.png)
 
-**Pharmaceuticals gained an advantage that Singapore's other chemicals and its neighbours did not.** We compared Singapore's RCA in pharmaceuticals (HS 30) with its other chemical chapters (HS 28 to 38) and with the same chapters in Malaysia and Hong Kong SAR, before and after 2000, estimating ln RCA<sub>ckt</sub> = a<sub>ck</sub> + b<sub>kt</sub> + g<sub>ct</sub> + β (Singapore<sub>c</sub> × Pharma<sub>k</sub> × Post2000<sub>t</sub>) + e<sub>ckt</sub>. The estimate β = 1.57 (robust s.e. 0.27) means the advantage rose 4.8 times relative to the comparison, with no gap before 2000 and a jump from 2005.
+**Singapore's pharmaceutical industry developed a comparative advantage that was not observed in its other chemical industries or neighbouring economies.** To evaluate the impact of the 2000 policy, we compared Singapore's revealed comparative advantage (RCA) in pharmaceuticals (HS 30) with its other chemical industries (HS 28 to 38). We also compared these industries with their counterparts in Malaysia and Hong Kong SAR, examining performance before and after 2000. The following regression model was estimated: ln RCA<sub>ckt</sub> = a<sub>ck</sub> + b<sub>kt</sub> + g<sub>ct</sub> + β (Singapore<sub>c</sub> × Pharma<sub>k</sub> × Post2000<sub>t</sub>) + e<sub>ckt</sub>. The estimated coefficient of 1.57, with a robust standard error of 0.27, indicates that Singapore's pharmaceutical RCA increased by a factor of 4.8 relative to the comparison groups. No gap was observed before 2000, while a noticeable increase emerged from 2005 onwards.
 
-**What it does not show.** The policy built export capacity, but local value added and foreign capital fell at the same time. With three economies and four years before the policy the test is a guide, and plant level data on local suppliers would make it firmer.
+**What the results do not show.** Although the findings suggest that the policy successfully developed export capacity, the industry's share of manufacturing value added and its foreign capital declined during the same period. Export competitiveness, therefore, did not necessarily translate into stronger domestic industrial development. The analysis is also limited by its sample of three economies and only four years before the policy to check for an earlier gap (1995 to 1998, against 1999). The results should therefore be interpreted as indicative rather than conclusive. Access to plant level data on local suppliers would help strengthen the findings.
 
 ## The verdict
 **Chips built lasting capabilities, while pharmaceuticals learned only to export.** Semiconductors are a successful infant industry raised without tariff protection, and their advantage has survived decades of rising wages. Singapore's capital, skilled workforce and local suppliers are the likely reason, although this chapter cannot test the supplier link without plant level data. Pharmaceuticals built an export advantage while their share of manufacturing value added fell from 19.3 to 5.5 percent and foreign capital in the industry fell from S$32 billion to S$10 billion. Exports grew without local capability growing with them, which echoes Young's (1992) finding that Singapore grew mainly by adding capital and labour, with little growth in productivity.

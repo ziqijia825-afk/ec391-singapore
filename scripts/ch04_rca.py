@@ -12,6 +12,7 @@ import json
 
 import pandas as pd
 
+import datetime as dt
 from chart_style import (DERIVED, FOCUS, GROUP, NAMES, RAW, bar_rank, economies, grouped_bars, load, ordinal,
                          rank_table, retrieved, sanitize, save_numbers, wdi_rank)
 from sectors import GOODS, SERVICES, hs_to_sector
@@ -26,6 +27,10 @@ YEARS = [2004, 2014, LAST]
 r = rca(x)
 SECTOR_ORDER = [s for s in GOODS if s != "Other goods"] + SERVICES + ["Other goods"]
 src_line = f"Source: team calculation from {SOURCE}. BACI downloaded {retrieved(path=BACI_NOTE)}."
+_d = dt.datetime.strptime(retrieved(path=BACI_NOTE), "%b %d, %Y")
+DOWNLOADED = f"{_d.day} {_d:%B %Y}"
+CALC_NOTE = ("We calculated these RCAs ourselves, using CEPII BACI for goods (version V202601) and World Bank data for "
+             f"services exports in transport, travel, finance and ICT. Data downloaded {DOWNLOADED}.")
 
 
 def rca_table(year):
@@ -58,9 +63,10 @@ html = ['<table class="rca">', "<thead><tr><th>Sector</th>" + "".join(f"<th>{NAM
 for sector, row in heat.iterrows():
     html.append(f"<tr><td>{sector}</td>" + "".join(f"<td{shade(v)[0]}>{shade(v)[1]}</td>" for v in row.values) + "</tr>")
 html += ["</tbody></table>", "",
-         f"*Balassa RCA = (country's exports of sector k / its total exports of goods and services) ÷ (world exports of k / "
-         f"world total), {LAST}. Shading: dark blue ≥ 10, blue 2 to 10, light blue 1 to 2 (advantage); light orange 0.5 to 1 and pale orange "
-         f"below 0.5 (no comparative advantage); n/a = no services breakdown reported. {src_line} Sector grouping in the appendix.*", ""]
+         f"*RCA compares a sector's share of a country's exports with its share of world exports in {LAST}. Blue means an "
+         f"advantage (above 1), and darker blue means a stronger one. Orange means no advantage (below 1). \"n/a\" means the "
+         f"country does not report that service. We calculated the RCAs ourselves from CEPII BACI for goods and World Bank "
+         f"data for services, downloaded {DOWNLOADED}. The appendix lists which products go into each sector.*", ""]
 (DERIVED / "ch04_rca_heat.md").write_text("\n".join(html))
 print("wrote data/derived/ch04_rca_heat.md")
 
@@ -137,7 +143,7 @@ for sname in SECTOR_ORDER:
                         "values": {k: [None if pd.isna(v) else float(v) for v in t[k]] if k in t.columns else []
                                    for k in GROUP}}
 (DERIVED / "rca_years.json").write_text(json.dumps(sanitize({"years": tm_years, "trend": trend,
-                                                             "source": src_line.replace("Source: ", "")}),
+                                                             "source": CALC_NOTE}),
                                                    separators=(",", ":"), allow_nan=False))
 print("wrote data/derived/rca_years.json")
 

@@ -2,7 +2,7 @@
 
 ## Key finding
 
-Singapore is the world's second largest destination for foreign direct investment, and foreign firms own assets worth four times its GDP. Much of that money passes through holding companies on its way to the rest of Asia, while the productive part sits in trade, chips and business services.
+Singapore received the second most foreign direct investment in the world in 2024, and foreign firms own assets worth four times its GDP. More than half sits in holding companies that pass money on to the rest of Asia, while the rest is mainly in trade, banking and insurance, and manufacturing.
 
 ## How much FDI comes in?
 
@@ -10,7 +10,7 @@ Singapore is the world's second largest destination for foreign direct investmen
 
 **About a fifth of GDP every year, second only to the United States in dollars.** Net inflows averaged 22 percent of GDP between 2004 and 2024, against 3 percent in Malaysia and 5 percent in Vietnam, and reached $135 billion in 2024, 6th of 194 relative to GDP (2nd in the region) and 2nd in the world in value.
 
-**Slightly more new plants than takeovers.** Over 2016 to 2025 announced greenfield projects were worth 1.3 times net acquisitions, between Malaysia and Vietnam, where new factories dominate, and Hong Kong SAR, where buying firms dominates.
+**Slightly more new projects than takeovers.** Over 2016 to 2025 announced greenfield projects were worth 1.3 times net acquisitions, between Malaysia and Vietnam, where new factories dominate, and Hong Kong SAR, where buying firms dominates.
 
 <details class="more" markdown="1">
 <summary>More: the accumulated stock, and greenfield and M&A for all four economies</summary>
@@ -29,7 +29,7 @@ Inward FDI rose from 142 percent of GDP in 2004 to 409 percent (S$3,130 billion)
 
 ![Holding companies hold 55% of foreign investment in Singapore](../figures/ch06_industries.png)
 
-**American firms and Caribbean holding companies, mostly in holding companies themselves.** The United States holds 24.9 percent of the inward stock and the Cayman Islands and British Virgin Islands 17.5 percent, and by industry holding companies hold 55.4 percent. Because the data record the immediate investor, much of this is pass through money invested onward in Asia.
+**Mostly American firms and companies registered in the Caribbean, investing mainly in holding companies.** The United States holds 24.9 percent of the inward stock, and the Cayman Islands and British Virgin Islands together hold 17.5 percent. By industry, holding companies hold 55.4 percent. The data only show the country the money came from directly, not the parent firm behind it, so much of this is money passing through Singapore to be invested elsewhere in Asia.
 
 <details class="more" markdown="1">
 <summary>More: sources by country, and immediate versus ultimate investors</summary>
@@ -40,7 +40,7 @@ Manufacturing holds 8.0 percent of the stock, semiconductors 2.2 percent and pha
 
 </details>
 
-**What firms seek: a base for the region.** Six million people are too few for market seeking investment, so firms come for export platform investment (Ekholm, Forslid and Markusen, 2007) and regional headquarters. In Dunning's OLI terms the location advantages are the institutions of Chapter 2, low taxes with incentives, skilled workers and the agreements of Chapter 7.
+**What firms want: a base for the region.** With only six million people, Singapore is too small for firms to invest just to sell locally. Instead they use it to serve other countries, as export platform investment (Ekholm, Forslid and Markusen, 2007), and to run their Asian business from regional headquarters. In Dunning's OLI terms, Singapore's location advantages are strong institutions (Chapter 2), low taxes with incentives, skilled workers and its trade agreements (Chapter 7).
 
 ## Does Singapore invest abroad?
 

@@ -2,17 +2,17 @@
 
 ## Key finding
 
-Singapore's comparative advantage has moved from factories to services, and transport and finance are now its strongest sectors. The pattern fits its abundance of capital and skills, and it fits Nunn's institutional explanation even better.
+Singapore's comparative advantage has moved from factories to services, with transport and finance now its strongest sectors. The pattern fits its abundance of capital and skills, and it fits Nunn's argument about institutions even better.
 
-## What is Singapore good at, and how has it changed? {Module 3 · Balassa RCA}
+## Where does Singapore have a comparative advantage? {Module 3 · Balassa RCA}
 
 <!-- interactive: treemap -->
 
-**Moving goods and money, plus a core of high technology manufacturing.** Singapore's RCA is 4.5 in transport and logistics, 2.8 in finance, 1.4 in electronics, 1.3 in ICT and business services and 1.2 in pharmaceuticals. Only Singapore and Hong Kong SAR have advantages in both transport and finance, the fingerprint of a regional hub.
+**Transport and finance, plus some high technology manufacturing.** Singapore's strongest advantages are transport and logistics (RCA 4.5) and finance (2.8), followed by electronics (1.4), ICT and business services (1.3) and pharmaceuticals (1.2). Among its peers, only Singapore and Hong Kong SAR have an advantage in both transport and finance, which is what a regional hub looks like.
 
 ![Singapore's comparative advantage shifted toward services](../figures/ch04_rca_change.png)
 
-**From goods to services within twenty years.** Transport rose from 2.3 to 4.5 and finance from 1.2 to 2.8 between 2004 and 2024, while electronics fell from 1.95 to 1.41. Since 2014 refined petroleum (1.19 to 0.87) and chemicals (1.28 to 0.76) lost their advantage and pharmaceuticals gained one (0.80 to 1.18).
+**Over twenty years, Singapore's advantage shifted from goods to services.** Between 2004 and 2024 transport's RCA nearly doubled from 2.3 to 4.5 and finance's more than doubled from 1.2 to 2.8, while electronics dropped from 1.95 to 1.41. Since 2014 refined petroleum (1.19 to 0.87) and chemicals (1.28 to 0.76) fell below 1, losing their advantage, while pharmaceuticals rose above it (0.80 to 1.18).
 
 <details class="more" markdown="1">
 <summary>More: the index, and Singapore against its peers</summary>
@@ -23,7 +23,7 @@ We computed the index ourselves, goods from BACI and services from the World Ban
 
 <!-- include: data/derived/ch04_rca_heat.md -->
 
-Malaysia's strengths are electronics, refined oil and food and Vietnam's electronics and garments. Hong Kong SAR's are finance (3.8) and transport (3.0).
+Malaysia's strengths are electronics, refined oil, machinery and food and Vietnam's electronics, machinery and garments. Hong Kong SAR's are finance (3.8) and transport (3.0).
 
 </details>
 
@@ -38,13 +38,15 @@ Within goods alone Singapore has an RCA above 1 in 17 of 97 HS chapters, against
 
 ## Does it fit Heckscher Ohlin? {Modules 4 and 9 · Heckscher Ohlin · Nunn 2007}
 
-**Yes, and institutions explain it even better.** Singapore has the 14th highest capital per worker of 173 economies and almost no resource rents (178th of 197), so it is capital and skill abundant and resource poor.
+**Yes, and institutions explain it even better.** Singapore has the 14th highest capital per worker of 173 economies ($657k, against $88k in Vietnam and $278k in Malaysia), a human capital index of 3.40 (28th of 143), almost no resource rents (178th of 197) and the least arable land per person of 205 economies. It is rich in capital and skills and poor in land and resources.
 
 ![Capital rich economies export capital intensive goods, and Singapore sits above the line](../figures/ch04_ho_test.png)
 
-**A cross-country check.** Across 154 economies, 1 percent more capital per worker goes with a 0.43 percent higher ratio of capital to labour intensive RCA (s.e. 0.16), as Heckscher and Ohlin predict, but it explains only 7 percent of the variation, and Singapore sits far above the line.
+**Singapore against Vietnam.** With the same technology, the country with more skilled workers per unskilled worker should export skill intensive goods, and Singapore's human capital index is 3.40 against Vietnam's 2.74. Singapore's advantages are in transport, finance and electronics, while Vietnam's are in electronics, machinery and garments. Vietnam's electronics advantage fits the idea of trade in tasks, since it mainly does the labour intensive assembly stage, and 55.9 percent of the value of its electronics exports is foreign (Chapter 5).
 
-**The Nunn test.** Singapore ranks 18th of 207 on rule of law, and the goods it kept, electronics and instruments, are among Nunn's (2007) most contract intensive industries while those it lost are among the least. Chapter 5 asks how much of the value is made at home.
+**Testing it across countries.** Across 154 economies, 1 percent more capital per worker goes with a 0.43 percent higher ratio of capital to labour intensive RCA (s.e. 0.16), as Heckscher and Ohlin predict. But capital explains only 7 percent of the variation, and Singapore sits far above the line, so endowments are not the whole story.
+
+**The Nunn test.** Factor endowments are not the only source of comparative advantage. Know-how and institutions matter too. Singapore ranks 18th of 207 on rule of law, and the goods it kept, electronics and instruments, are among Nunn's (2007) most contract intensive industries while those it lost are among the least. These industries rely on custom inputs from specialised suppliers, so they need contracts that courts will enforce, and Singapore offers that. Chapter 5 asks how much of the value is made at home.
 
 <details class="more" markdown="1">
 <summary>More: capital per worker, endowments against the peers, and caveats</summary>
