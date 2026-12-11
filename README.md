@@ -75,4 +75,4 @@ and log it in `data/SOURCES.md`.
 ## Checking the numbers
 
 For each chart, take two or three numbers (the latest year, a peak), look them up on the original source and note the
-result in Part 7 of the prompt log (docs/prompt_log.md), or open an Issue if they differ.
+result in the prompt log (docs/prompt_log.md), or open an Issue if they differ.

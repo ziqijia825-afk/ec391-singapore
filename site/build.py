@@ -88,6 +88,75 @@ def expand(md):
     return INCLUDE.sub(lambda m: (ROOT / m.group(1)).read_text(encoding="utf-8").strip(), md)
 
 
+# ---- Markdown deliverable: the website's HTML widgets become plain Markdown so the file reads well anywhere
+def _txt(h):
+    """Visible text of an HTML fragment, with pipes escaped for a Markdown table cell."""
+    import html as _h
+    return _h.unescape(re.sub(r"<[^>]+>", "", h)).replace("|", "\\|").strip()
+
+
+def _md_table(head, rows):
+    return "\n".join(["| " + " | ".join(head) + " |", "|" + " --- |" * len(head)]
+                     + ["| " + " | ".join(r) + " |" for r in rows])
+
+
+def _md_summary(m):
+    s = m.group(0)
+    title = _txt(re.search(r'<h2 class="sm-h">(.*?)</h2>', s).group(1))
+    rows = [[_txt(i), _txt(t), _txt(b), _txt(x)] for i, t, b, x in re.findall(
+        r'<a class="sm" [^>]*><span class="sm-top"><i>(.*?)</i>(.*?)</span><b>(.*?)</b><span class="sm-txt">(.*?)</span>', s)]
+    v = re.search(r'sm-verdict.*?<b>(.*?)</b><span class="sm-txt">(.*?)</span>', s)
+    return (f"**{title}.** One number from each chapter carries the argument.\n\n"
+            + _md_table(["Chapter", "Topic", "Key number", "What it shows"], rows)
+            + f"\n\n**Verdict: {_txt(v.group(1))}.** {_txt(v.group(2))}")
+
+
+def _md_facts(m):
+    s = m.group(0)
+    rows = [[_txt(k), _txt(v)] for k, v in re.findall(r"<div><span>(.*?)</span><b>(.*?)</b></div>", s)]
+    src = re.search(r'<p class="facts-src">(.*?)</p>', s)
+    return _md_table(["Fact", "Singapore"], rows) + (f"\n\n*Sources: {_txt(src.group(1))}*" if src else "")
+
+
+def _md_timeline(m):
+    s = m.group(0)
+    rows = []
+    for cls, yr, name, body in re.findall(r'<div class="era( brk)?"><b>(.*?)</b><span>(.*?)</span><p>(.*?)</p></div>', s):
+        body = re.sub(r'\s*<a class="xref" href="#ch0?(\d)[^"]*">.*?</a>', r" (Chapter \1)", body)
+        rows.append([_txt(yr), _txt(name), _txt(body), "Yes" if cls else ""])
+    src = re.search(r'<p class="timeline-src">(.*?)</p>', s)
+    return (_md_table(["Years", "Phase", "What happened", "Growth below 1%"], rows)
+            + (f"\n\n*{_txt(src.group(1)).replace('Shaded: years', 'Growth below 1%: years')}*" if src else ""))
+
+
+def _md_chains(m):
+    s = m.group(0)
+    rows = [[_txt(h), _txt(pos), _txt(p), f"{_txt(b)} {_txt(sm)}"] for h, pos, p, b, sm in re.findall(
+        r'<div class="chain"><h4>(.*?)</h4><span class="pos">(.*?)</span><p>(.*?)</p><b>(.*?)</b><small>(.*?)</small></div>', s)]
+    src = re.search(r'<p class="chains-src">(.*?)</p>', s)
+    return (_md_table(["Chain", "Position", "What Singapore does", "Key number"], rows)
+            + (f"\n\n*Source: {_txt(src.group(1))}*" if src else ""))
+
+
+def _md_details(m):
+    head = m.group(1).strip()
+    head = re.sub(r"^More( on|:)\s*", lambda k: "" if k.group(1) == ":" else "More on ", head)
+    return f"#### {head[:1].upper() + head[1:]}\n"
+
+
+def report_md(md):
+    """The website text, made readable as a plain Markdown file: summary cards, the fact grid, the timeline and
+    the value chain cards become tables, and the collapsed "More" boxes open into subheadings."""
+    md = re.sub(r'<section class="summary">.*?</section>', _md_summary, md, flags=re.S)
+    md = re.sub(r'<section class="facts">.*?</section>', _md_facts, md, flags=re.S)
+    md = re.sub(r'<section class="timeline">.*?</section>', _md_timeline, md, flags=re.S)
+    md = re.sub(r'<section class="chains">.*?</section>', _md_chains, md, flags=re.S)
+    md = re.sub(r'<details[^>]*>\s*<summary>(.*?)</summary>\s*', _md_details, md, flags=re.S)
+    md = re.sub(r"\s*</details>", "", md)
+    md = md.replace("[appendix](appendix.html)", "appendix at the end of this file")
+    return md
+
+
 def page(stem, label, body, prev, nxt):
     nav = "".join(f'<a href="{s}.html"{" class=on" if s == stem else ""}>{l}</a>' for s, l in PAGES)
     pager = '<div class="pager"><span>' + (f'<a href="{prev[0]}.html">← {prev[1]}</a>' if prev else "") + \
@@ -422,7 +491,7 @@ def main():
         if src.exists():
             md = expand(src.read_text(encoding="utf-8")).replace("](../figures/", "](figures/")
             texts[stem] = tags_to_chips(md)
-            report.append(tags_strip(md))
+            report.append(report_md(tags_strip(md)))
             md = texts[stem]
             body = markdown.markdown(md.replace("](figures/", "](../figures/"), extensions=["tables", "md_in_html"])
         else:

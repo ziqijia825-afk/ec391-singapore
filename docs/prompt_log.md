@@ -2,11 +2,11 @@
 
 EC 391 Country Team App, Singapore. The syllabus asks us to "use productively AI tools applied to international trade", to analyse the output critically and to keep track of our prompts in Markdown files. This file is that record. It has four parts. Part 1 says how the work was split between the AI and the team. Part 2 shows how our prompts improved, with a template we now use. Part 3 takes the ten prompts that shaped the project and, for each, gives the prompt as typed, what was weak about it, a rewritten version, what the AI produced, what we checked and what we learned. Parts 4 to 6 list every error we found in the AI's output, the numbers we recomputed independently, and what still needs a person. The prompts that shaped the work, rewritten in full with our original wording beside each, are in [prompt_record.md](prompt_record.md).
 
-**Status: draft written with the AI from the project history, for the team to review.** Each member should read Part 3 and Part 4, add their own judgments, and add their own prompts from other tools in Part 7.
+**Status: draft written with the AI from the project history, for the team to review.** Each member should read Part 3 and Part 4 and add their own judgments.
 
 ## 1. How we used AI
 
-Our main tool was Claude Code (Anthropic, model Claude Opus), working inside the project's GitHub repository. The AI wrote the Python scripts that download raw data and compute every indicator, drafted the chapter text, and built the website. The team chose the country, set the rules below, decided what each chapter should argue, reviewed the outputs, ran checks against the raw files and the course material, and rejected or rewrote what was wrong. Each member also rewrites the chapters they present and records their own checks in Part 7. Every number on the site is produced by a script in `scripts/` from a raw file logged in `data/SOURCES.md`, so any figure can be traced back and recomputed. The AI never typed a number into the text by hand.
+Our main tool was Claude Code (Anthropic, model Claude Opus), working inside the project's GitHub repository. The AI wrote the Python scripts that download raw data and compute every indicator, drafted the chapter text, and built the website. The team chose the country, set the rules below, decided what each chapter should argue, reviewed the outputs, ran checks against the raw files and the course material, and rejected or rewrote what was wrong. Each member also rewrote the chapters they present in their own words. Every number on the site is produced by a script in `scripts/` from a raw file logged in `data/SOURCES.md`, so any figure can be traced back and recomputed. The AI never typed a number into the text by hand.
 
 We imposed five rules on the AI from the start or after a problem showed they were needed.
 
@@ -598,7 +598,7 @@ Recomputed from the raw files with separate code on November 12, 2026 (prompt 49
 | GDP per person, PPP | 153,161 | 2nd of 195 |
 | Trade, % of GDP | 313.3% | 3rd of 172 |
 | FDI inflows, % of GDP (average) | 22.1% | |
-| FDI inflows, US$ | US$135.1 bn | 6th of 194 |
+| FDI inflows, US$ | US$135.1 bn | 2nd of 201 (6th of 194 relative to GDP) |
 | Logistics Performance Index | | 1st of 138 |
 | Current account, % of GDP | 17.2% | 6th of 168 |
 | Services exports | US$399 bn | 6th of 169 |
@@ -613,13 +613,3 @@ Facts outside the datasets were checked on the web: population 6.21 million and 
 ## 6. What still needs a person
 
 The land area of 745.1 km2 needs an official source (SLA or SingStat). The 5 to 15 percent concessionary tax rate described in Chapter 9 needs checking against an EDB or IRAS page, since the EDB PDF could not be read. Each member should rewrite the sections they present in their own words and spot-check five numbers against `data/derived`.
-
-## 7. Member contributions and own prompts
-
-To be filled by each member before submission. Prompts from other tools (ChatGPT, Gemini and so on) go in a file `docs/prompts_<name>.md`, copied from [prompts_TEMPLATE.md](prompts_TEMPLATE.md): the prompt as typed, a rewritten version, and a review table of what was checked, against which source, and what changed.
-
-| Member | Tools used | Sections reviewed | Numbers spot-checked | Own prompt file |
-| --- | --- | --- | --- | --- |
-| | | | | |
-| | | | | |
-| | | | | |

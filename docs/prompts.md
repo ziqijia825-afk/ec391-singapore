@@ -1,4 +1,4 @@
-# Prompts: Estella (member A)
+# Prompts
 
 My own prompts for the sections I am responsible for (Chapter 2, Chapter 5, parts of Chapter 9 and the conclusion), recorded from December 6, 2026. Earlier prompts that built the repository are in [prompt_record.md](prompt_record.md). I wrote my prompts in Chinese; the "as typed" text below is my English translation of them, kept as close to the original wording as I could.
 
