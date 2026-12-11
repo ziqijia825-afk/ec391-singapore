@@ -23,6 +23,8 @@ SECTORS = [
     ("Finance & insurance", None, "BX.GSR.INSF.ZS", ["K"], ["1.7"]),
     ("ICT & business services", None, "BX.GSR.CMCP.ZS", ["J", "M_N"], ["1.6", "1.9"]),
     ("Travel & tourism", None, "BX.GSR.TRVL.ZS", ["I"], ["1.4"]),
+    # services exports not in the four WDI categories (total minus their sum, about a fifth for Singapore)
+    ("Other services", None, "residual", None, None),
 ]
 
 GOODS = [s[0] for s in SECTORS if s[1] is not None] + ["Other goods"]

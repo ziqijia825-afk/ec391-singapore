@@ -73,7 +73,9 @@ for _, r in fta.iterrows():
     lines.append(f"| {r.agreement} | {r.partners} | {r.type} | {r.in_force_sg:%d %b %Y} | {r.scope} |")
 lines.append("\n*Sources: Enterprise Singapore 'Find an FTA'; WTO Regional Trade Agreements database; Ministry of Energy, "
              "Trade and Industry. AFTA dated from the start of CEPT tariff cuts (1993). Where sources differ, see "
-             "data/raw/manual/sg_fta_list.csv.*\n")
+             "data/raw/manual/sg_fta_list.csv. Investment = an investment chapter or agreement in force, from METI's list of "
+             f"FTA investment chapters ({(fta.scope.str.contains('nvest')).sum()} of the {len(fta)} agreements here; METI's 26th is in the agreement "
+             "with the Eurasian Economic Union, which this table does not include).*\n")
 (DERIVED / "ch07_fta_table.md").write_text("\n".join(lines))
 print("wrote data/derived/ch07_fta_table.md")
 N["fta"] = {"n": len(fta), "by_type": fta.type.value_counts().to_dict(),
@@ -166,7 +168,7 @@ by = pd.DataFrame({"BITs in force": [int((bit.in_force.dt.year <= y).sum()) for 
                   index=list(range(1966, 2027)))
 line_chart(
     by,
-    title=f"Singapore has {len(bit)} bilateral investment treaties in force, the first with the US in 1966",
+    title=f"Singapore has {len(bit)} investment treaties and guarantee agreements in force, the first with the US in 1966",
     subtitle="Number of Singapore's bilateral investment treaties and investment guarantee agreements in force, "
              "1966 to 2026",
     ylabel="BITs/IGAs in force", fmt=lambda v: f"{v:.0f}", step=True, labels={"BITs in force": "BITs in force"},
@@ -177,13 +179,15 @@ line_chart(
 bl = ["| Decade | Partners (year of entry into force) |", "| --- | --- |"]
 for dec, g in bit.groupby((bit.in_force.dt.year // 10) * 10):
     bl.append(f"| {dec}s | " + ", ".join(f"{r.partner} ({r.in_force.year})" for r in g.itertuples()) + " |")
-bl.append("\n*Source: Ministry of Energy, Trade and Industry (METI), BITs/IGAs in force. Ten treaties with EU members "
-          "will lapse when the EU-Singapore Investment Protection Agreement enters into force.*\n")
+TO_LAPSE = bit.note.fillna("").str.contains("EUSIPA|Investment Protection Agreement")
+bl.append(f"\n*Source: Ministry of Energy, Trade and Industry (METI), BITs/IGAs in force. {int(TO_LAPSE.sum())} treaties with "
+          "EU members (Belgium and Luxembourg share one) will lapse when the EU-Singapore Investment Protection Agreement "
+          "enters into force.*\n")
 (DERIVED / "ch07_bit_table.md").write_text("\n".join(bl))
 print("wrote data/derived/ch07_bit_table.md")
 N["bits"] = {"n": len(bit), "first": str(bit.in_force.min().date()), "latest": str(bit.in_force.max().date()),
              "by_decade": bit.groupby((bit.in_force.dt.year // 10) * 10).size().to_dict(),
-             "eu_to_lapse": int(bit.note.fillna("").str.contains("EUSIPA").sum())}
+             "eu_to_lapse": int(TO_LAPSE.sum())}
 save_numbers("ch07", N)
 print("\n".join(tl))
 print("\n".join(table))

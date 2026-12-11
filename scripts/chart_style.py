@@ -54,7 +54,7 @@ SECTOR = {  # goods in distinct hues, services as one warm family (composite enc
     "Transport equipment": "#5aa0e8", "Other goods": "#cfc6b4", "Other": "#cfc6b4", "All other": "#cfc6b4",
     "Transport services": "#d95926", "Transport & logistics": "#d95926", "Business & ICT services": "#f08a55",
     "ICT & business services": "#f08a55", "Financial services": "#a8401a", "Finance & insurance": "#a8401a",
-    "Travel services": "#f7bf9a", "Travel & tourism": "#f7bf9a",
+    "Travel services": "#f7bf9a", "Travel & tourism": "#f7bf9a", "Other services": "#f9dccb",
 }
 ORDINAL_BLUE = ["#a9c8ee", "#5598e7", "#256abf", "#104281"]  # light to dark, for years
 OTHER = "#cfc6b4"

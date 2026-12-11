@@ -138,7 +138,7 @@ Nov 29 text rewritten (Thanksgiving, no meeting) · Dec 6 case + peer review, re
   WTO tariff profiles with peaks, TRAINS NTMs, 45 BITs with partners (Ch. 7).
 - Writing rules for text and chart titles: connected paragraphs, no bullet lists, no en/em dashes (ranges as "2004 to
   2024"), no semicolon pivots or "not X but Y" lead-ins; every number must come from `data/derived/*.json`.
-- Ch. 3, 4 and 9 rerun on BACI (Nov 12): services 20% to 48% of exports, transport RCA 4.5, chips RCA 4.6, finished pharma
+- Ch. 3, 4 and 9 rerun on BACI (Nov 12): services 22% to 55% of exports (with an "Other services" residual added Dec 10, since the four WDI categories cover only 78% of services), transport RCA 4.1, chips RCA 4.6, finished pharma
   RCA 0.16 to 1.78 (so the case verdict changed: pharma built an export advantage but its value added and FDI stock fell).
   BACI 2017 chip value for SGP is a one-year outlier ($125bn), footnoted. Treemap RCA uses a goods + services base, the
   HS table a goods-only base; both are labelled.

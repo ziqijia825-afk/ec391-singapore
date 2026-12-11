@@ -465,6 +465,7 @@ def build_interactive(texts):
     page = (APP / "index.html").read_text(encoding="utf-8").replace("{{NAV}}", nav).replace("{{SECTIONS}}", book).replace("{{CONTENTS}}", build_book.contents)
     page = page.replace('src="js/main.js"', f'src="js/main.js?v={version}"').replace('href="app.css"', f'href="app.css?v={version}"')
     page = page.replace("</head>", f"<script>window.__V='{version}';</script>\n</head>", 1)
+    page = page.replace('href="appendix.html"', 'href="#appendix"')  # the appendix is a chapter of this page
     (OUT / "index.html").write_text(page, encoding="utf-8")
     for f in ("app.css", "merlion.svg", "hero.svg"):
         shutil.copy(APP / f, OUT / f)

@@ -118,6 +118,14 @@ lines.append("\n*Source: UNCTAD, World Investment Report 2026, annex tables 1, 5
 print("wrote data/derived/ch06_entry_mode_table.md")
 N["entry_mode"] = entry
 N["unctad_inflows"] = {y: float(inflow.loc["Singapore", y]) for y in (2004, 2014, 2024, 2025)}
+# world rank among economies (UNCTAD's regional and group rows dropped)
+_AGG = ("world", "economies", "africa", "asia", "america", "europe", "oceania", "caribbean", "ldc", "countries",
+        "developing", "developed", "transition", "least", "small", "landlocked", "union", "nan", "memorandum",
+        "asean", "apec", "g20", "brics", "oecd", "other", "islands", "region")
+_econ = inflow[[not any(k in str(e).lower() for k in _AGG) for e in inflow.index]]
+N["unctad_rank"] = {y: {"rank": int(_econ[y].rank(ascending=False, method="min").loc["Singapore"]),
+                        "top": [[k, round(float(v) / 1e3, 1)] for k, v in _econ[y].sort_values(ascending=False).head(3).items()]}
+                    for y in (2024, 2025)}
 
 # ---- FDI stocks relative to GDP for every economy (UNCTAD WIR 2026 annex tables 3 and 4, US$; WDI GDP in US$)
 # UNCTAD excludes special purpose entities and the Caribbean financial centres, so its ratios are lower than SingStat's.

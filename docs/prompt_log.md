@@ -612,4 +612,4 @@ Facts outside the datasets were checked on the web: population 6.21 million and 
 
 ## 6. What still needs a person
 
-The land area of 745.1 km2 needs an official source (SLA or SingStat). The 5 to 15 percent concessionary tax rate described in Chapter 9 needs checking against an EDB or IRAS page, since the EDB PDF could not be read. Each member should rewrite the sections they present in their own words and spot-check five numbers against `data/derived`.
+The 5 to 15 percent concessionary tax rate described in Chapter 9 needs checking against an EDB or IRAS page, since the EDB PDF could not be read. Each member should rewrite the sections they present in their own words and spot-check five numbers against `data/derived`.

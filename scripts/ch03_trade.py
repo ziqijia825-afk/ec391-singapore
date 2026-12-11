@@ -101,10 +101,11 @@ GROUPS = {  # combine sectors into chart groups (kept to 10 so the stacked bars 
     "Pharmaceuticals": "Chemicals & pharma", "Gold & metals": "Gold & metals", "Food & agriculture": "Other goods",
     "Transport equipment": "Other goods", "Other goods": "Other goods",
     "Transport & logistics": "Transport services", "Finance & insurance": "Financial services",
-    "ICT & business services": "Business & ICT services", "Travel & tourism": "Travel services"}
+    "ICT & business services": "Business & ICT services", "Travel & tourism": "Travel services",
+    "Other services": "Other services"}
 ORDER = ["Electronics & instruments", "Machinery & computers", "Refined petroleum", "Chemicals & pharma",
          "Gold & metals", "Other goods", "Transport services", "Business & ICT services", "Financial services",
-         "Travel services"]
+         "Travel services", "Other services"]
 xs_all = exports_by_sector()
 LASTB = int(xs_all.year.max())
 SY = (2004, 2014, LASTB)
@@ -119,11 +120,12 @@ def sector_shares(t):
 ex = xs_all[(xs_all.iso3 == FOCUS) & xs_all.year.isin(SY)].pivot_table(index="year", columns="sector", values="value",
                                                                       aggfunc="sum").fillna(0)
 exp_sh, exp_tot = sector_shares(ex)
-SVC = ["Transport services", "Business & ICT services", "Financial services", "Travel services"]
+SVC = ["Transport services", "Business & ICT services", "Financial services", "Travel services", "Other services"]
 palette = ["#2a78d6", "#4f8fdd", "#7aaae6", "#a9c8ee", "#d2e2f6", "#e9e8e3", "#5f5e5a", "#8a8a85", "#b3b2ab",
-           "#d9d8d2"]
+           "#d9d8d2", "#ecebe6"]
 goods_sgp = xs_all[(xs_all.iso3 == FOCUS) & (xs_all.year == LASTB) & ~xs_all.sector.isin(
-    ["Transport & logistics", "Finance & insurance", "ICT & business services", "Travel & tourism"])].value.sum()
+    ["Transport & logistics", "Finance & insurance", "ICT & business services", "Travel & tourism",
+     "Other services"])].value.sum()
 stacked_shares(
     exp_sh,
     title=f"Services rose from {exp_sh.loc[2004, SVC].sum():.0f}% to {exp_sh.loc[LASTB, SVC].sum():.0f}% of "

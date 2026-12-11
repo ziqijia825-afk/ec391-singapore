@@ -13,7 +13,7 @@ Singapore is a city state with a land area comparable to that of a small county,
 <details class="more" markdown="1">
 <summary>More on land, population, languages and politics</summary>
 
-Reclamation has added 28 percent to the land since 1965, when it was 581.5 square kilometres ([SingStat via data.gov.sg](https://data.gov.sg/datasets/d_0b2c034da121ef8efc71949af1694b4d/view)). Of the 6.21 million people, 4.23 million are residents ([SingStat, Population Trends 2026](https://www.singstat.gov.sg/publication-resources/population-trends-2026)). In the election of May 2025 the People's Action Party won 87 of 97 seats with 65.6 percent of the vote ([AP via PBS](https://www.pbs.org/newshour/world/singapores-long-ruling-party-wins-another-election-landslide-in-boost-for-new-prime-minister)).
+Reclamation has added 28 percent to the land since 1965, when it was 581.5 square kilometres ([SingStat via data.gov.sg](https://data.gov.sg/datasets/d_0b2c034da121ef8efc71949af1694b4d/view)). Of the 6.21 million people, 4.23 million are residents ([SingStat, Population Trends 2026](https://www.singstat.gov.sg/publication-resources/population-trends-2026)). In the election of May 2025 the People's Action Party won 87 of 97 seats with 65.6 percent of the valid votes ([Elections Department results](https://www.eld.gov.sg/finalresults2025.html); vote share summed by the team from the Elections Department's [count of votes](https://www.eld.gov.sg/press/2025/Media%20Release%20on%20Total%20Votes%20Cast%20for%20GE2025.pdf)).
 
 </details>
 

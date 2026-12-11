@@ -4,7 +4,7 @@ One line per file group: files · database · version/edition · download date �
 
 | Files | Database | Version | Downloaded | Link | How |
 | --- | --- | --- | --- | --- | --- |
-| data/raw/wdi/*.csv | World Bank WDI, WGI (2025 release), B-READY 2025 (via WDI API) | latest at download | 12 Nov 2026 | https://api.worldbank.org/v2 | `fetch_worldbank.py` (Fetch data workflow + local) |
+| data/raw/wdi/*.csv | World Bank WDI, WGI (data to 2025), B-READY 2025 (via WDI API) | latest at download | 12 Nov 2026 | https://api.worldbank.org/v2 | `fetch_worldbank.py` (Fetch data workflow + local) |
 | data/raw/singstat/*.csv | Singapore Department of Statistics Table Builder (trade, Gini, FDI, GDP, manufacturing census) | per table, see `*.meta.txt` | 12 Nov 2026 | https://tablebuilder.singstat.gov.sg | `fetch_singstat.py` |
 | data/raw/tiva/*.csv | OECD Trade in Value Added | 2025 edition (to 2022) | 12 Nov 2026 | https://sdmx.oecd.org/sti-public/rest | `fetch_tiva.py` |
 | data/raw/comtrade/*.csv | UN Comtrade, Singapore reported trade by partner | every year 2004 to 2024 | 12 Nov 2026 | https://comtradeapi.un.org | `fetch_comtrade.py` |

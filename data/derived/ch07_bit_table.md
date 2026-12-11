@@ -8,4 +8,4 @@
 | 2010s | Mexico (2011), Libya (2011), United Arab Emirates (2012), Russia (2012), Kuwait (2013), Iran (2018), Qatar (2018) |
 | 2020s | Myanmar (2020), Rwanda (2020), Indonesia (2021), Kenya (2023), Kazakhstan (2024), Nigeria (2025), Cote d'Ivoire (2025) |
 
-*Source: Ministry of Energy, Trade and Industry (METI), BITs/IGAs in force. Ten treaties with EU members will lapse when the EU-Singapore Investment Protection Agreement enters into force.*
+*Source: Ministry of Energy, Trade and Industry (METI), BITs/IGAs in force. 11 treaties with EU members (Belgium and Luxembourg share one) will lapse when the EU-Singapore Investment Protection Agreement enters into force.*

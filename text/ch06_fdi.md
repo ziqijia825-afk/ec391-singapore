@@ -2,13 +2,13 @@
 
 ## Key finding
 
-Singapore received the second most foreign direct investment in the world in 2024, and foreign firms own assets worth four times its GDP. More than half sits in holding companies that pass money on to the rest of Asia, while the rest is mainly in trade, banking and insurance, and manufacturing.
+Singapore received the second most foreign direct investment in the world in 2025, and foreign firms own assets worth four times its GDP. More than half sits in holding companies that pass money on to the rest of Asia, while the rest is mainly in trade, banking and insurance, and manufacturing.
 
 ## How much FDI comes in?
 
 ![FDI inflows averaged 22% of Singapore's GDP](../figures/ch06_inflows_gdp.png)
 
-**About a fifth of GDP every year, second only to the United States in dollars.** Net inflows averaged 22 percent of GDP between 2004 and 2024, against 3 percent in Malaysia and 5 percent in Vietnam, and reached $135 billion in 2024, 6th of 194 relative to GDP (2nd in the region) and 2nd in the world in value.
+**About a fifth of GDP every year, second only to the United States in dollars in 2025.** Net inflows averaged 22 percent of GDP between 2004 and 2024, against 3 percent in Malaysia and 5 percent in Vietnam, and reached $135 billion in 2024, 6th of 194 relative to GDP (2nd in the region). On UNCTAD's figures Singapore was the third largest recipient in the world in 2024, just behind Hong Kong SAR, and the second largest in 2025, with $151 billion.
 
 **Slightly more new projects than takeovers.** Over 2016 to 2025 announced greenfield projects were worth 1.3 times net acquisitions, between Malaysia and Vietnam, where new factories dominate, and Hong Kong SAR, where buying firms dominates.
 
@@ -39,6 +39,8 @@ Inward FDI rose from 142 percent of GDP in 2004 to 409 percent (S$3,130 billion)
 Manufacturing holds 8.0 percent of the stock, semiconductors 2.2 percent and pharmaceuticals only 0.3 percent (Chapter 9). Singapore publishes no series by ultimate investor, and Damgaard, Elkjaer and Johannesen (2019) name it among the ten economies that host most of the world's "phantom" investment through empty shells ([IMF Finance and Development](https://www.imf.org/en/Publications/fandd/issues/2019/09/the-rise-of-phantom-FDI-in-tax-havens-damgaard)).
 
 </details>
+
+**Which firms.** The official data name countries, not firms, so company and EDB announcements fill the gap. In chips, Micron is building a US$7 billion packaging plant next to its Singapore fabs ([EDB](https://www.edb.gov.sg/en/news-and-insights/press-release/micron-breaks-ground-on-7billion-hbm-facility-in-singapore)), GlobalFoundries opened a US$4 billion fab expansion in 2023 ([EDB](https://www.edb.gov.sg/en/news-and-insights/press-release/globalfoundries-opens-us4-billion-expansion-facility-in-singapore)) and VSMC, a venture of Taiwan's VIS and the Dutch firm NXP, opened its first fab in 2026 ([EDB](https://www.edb.gov.sg/en/news-and-insights/vsmc-celebrates-the-grand-opening-of-its-first-300mm-fab-in-singapore)). ExxonMobil's refining and chemicals complex is its largest manufacturing site in the world ([ExxonMobil](https://corporate.exxonmobil.com/locations/singapore/key-milestones)). Pfizer is extending its ingredients plant with S$1 billion ([EDB](https://www.edb.gov.sg/en/news-and-insights/pfizer-expands-manufacturing-footprint-in-singapore-with-new-state-of-the-art-facility)), Sanofi opened an S$800 million vaccine plant in 2024 ([EDB](https://www.edb.gov.sg/en/news-and-insights/sanofi-unveils-world-first-modular-facility-in-singapore)), and Google runs its Asia Pacific headquarters from Singapore ([Google](https://blog.google/around-the-globe/google-asia/google-for-singapore-investing-in-our-home-in-asia/)).
 
 **What firms want: a base for the region.** With only six million people, Singapore is too small for firms to invest just to sell locally. Instead they use it to serve other countries, as export platform investment (Ekholm, Forslid and Markusen, 2007), and to run their Asian business from regional headquarters. In Dunning's OLI terms, Singapore's location advantages are strong institutions (Chapter 2), low taxes with incentives, skilled workers and its trade agreements (Chapter 7).
 

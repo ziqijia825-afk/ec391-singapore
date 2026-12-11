@@ -2,7 +2,7 @@
 
 ## Key finding
 
-Singapore ranks as the third most open economy in the world, with services now accounting for nearly half of its exports. Its trade relationships span a diverse range of international partners. Singapore's trade patterns are consistent with the gravity model of international trade, although geographical distance has a slightly stronger influence on trade flows than suggested by the model estimated in class.
+Singapore ranks as the third most open economy in the world, with services now accounting for more than half of its exports. Its trade relationships span a diverse range of international partners. Singapore's trade patterns are consistent with the gravity model of international trade, although geographical distance has a slightly stronger influence on trade flows than suggested by the model estimated in class.
 
 ## How open is it? {Module 2 · Balance of payments}
 
@@ -23,14 +23,16 @@ Openness peaked at 437 percent in 2008 and has drifted down as services and dome
 
 ## What does it sell, and how much does it make?
 
-![Services rose from 20% to 48% of Singapore's exports](../figures/ch03_export_structure.png)
+![Services rose from 22% to 55% of Singapore's exports](../figures/ch03_export_structure.png)
 
-**Services are becoming an increasingly important part of Singapore's exports.** Combining goods trade data from CEPII's BACI database with services data from the World Bank reveals a significant shift in Singapore's export composition. Between 2004 and 2024, the share of services in total exports increased from 20 percent to 48 percent, led by transport services at 21.5 percent. Electronics remain Singapore's largest category of goods exports, although their share of total exports declined from 26.9 percent to 18.7 percent over the same period.
+**Services are becoming an increasingly important part of Singapore's exports.** Combining goods trade data from CEPII's BACI database with services data from the World Bank reveals a significant shift in Singapore's export composition. Between 2004 and 2024, the share of services in total exports increased from 22 percent to 55 percent, led by transport services at 18.9 percent. Electronics remain Singapore's largest category of goods exports, although their share of total exports declined from 26.1 percent to 16.4 percent over the same period.
 
 **Less than half of Singapore's merchandise exports are produced domestically.** The share of re-exports increased from 46.5 percent to 57.5 percent between 2004 and 2024. As a result, gross export figures overstate Singapore's domestic production. To account for this distinction, we use the BACI database, which attributes re-exports to their country of origin. Chapter 5 further examines Singapore's contribution to international trade through a value added approach.
 
 <details class="more" markdown="1">
 <summary>More: re-exports, imports and the BACI correction</summary>
+
+The World Bank splits services exports into transport, travel, finance and ICT and business services, and the 12.0 percent it leaves unassigned is shown as other services. On Singapore's own balance of payments figures, which count goods exports at their larger reported value, services are 40 percent of exports.
 
 ![Re-exports grew to 58% of merchandise exports](../figures/ch03_reexports.png)
 
@@ -71,7 +73,7 @@ Singapore's index has barely moved since 2004 (0.060), while Vietnam's rose from
 
 **Distance and size.** A partner 1 percent farther away buys 1.59 percent less, close to the class estimate of −1.46 (and −1.69 on BACI data), and nearby small economies buy more than their size predicts, as expected of a hub. Agreement partners buy about seven times what size and distance predict.
 
-**Distance as a cost.** Feyrer's (2009) Suez Canal experiment gives a sea distance elasticity of −0.46, less than a third of ours, because distance between capitals also carries history and networks. Chapter 4 asks what Singapore is good at producing.
+**Distance as a cost.** Feyrer's (2009) Suez Canal experiment finds a sea distance elasticity of about −0.5 in the long run (−0.15 to −0.46 across specifications), less than a third of ours, because distance between capitals also carries history and networks. Chapter 4 asks what Singapore is good at producing.
 
 <details class="more" markdown="1">
 <summary>More: the regression table, with BACI, the FTA dummy and the class estimate</summary>

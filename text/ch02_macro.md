@@ -65,7 +65,9 @@ B-READY places Singapore lower on labour regulation (65th) and market competitio
 
 </details>
 
-**Why this matters for trade.** In Nathan Nunn's (2007) framework, reliable contract enforcement is a source of comparative advantage in its own right. Where courts enforce contracts, firms can rely on suppliers who make inputs designed for them alone, so the country specialises in contract intensive industries such as electronics and machinery. Chapter 3 first measures how open the economy is, and Chapter 4 tests whether Singapore's exports fit Nunn's pattern.
+**What the ranks mean for trade and investment.** Logistics ranked 1st of 138, and 1st of 18 in the region, means goods clear customs and change ships quickly, which is what lets Singapore re-export more than half of its merchandise (Chapter 3). A corruption score of 84, 3rd of 180, means firms face few hidden payments, which lowers the cost of running a regional headquarters. B-READY's 1st of 100 for operational efficiency means permits, taxes and disputes are handled fast in practice, so foreign firms can set up quickly, one reason inflows average a fifth of GDP (Chapter 6).
+
+**Why governance shapes what Singapore exports.** In Nathan Nunn's (2007) framework, reliable contract enforcement is a source of comparative advantage in its own right. Where courts enforce contracts, firms can rely on suppliers who make inputs designed for them alone, so the country specialises in contract intensive industries such as electronics and machinery. Chapter 3 first measures how open the economy is, and Chapter 4 asks whether Singapore's exports fit Nunn's pattern.
 
 <details class="more" markdown="1">
 <summary>Sources for this chapter</summary>

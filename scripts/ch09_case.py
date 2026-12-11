@@ -123,7 +123,7 @@ line_chart(
 )
 N["fdi_stock_sgd_bn"] = {c: {int(y): round(float(v), 1) for y, v in fd[c].dropna().items()
                              if int(y) in (2004, 2010, 2014, 2020, 2024)} for c in fd.columns}
-# ---- The test the case calls for: difference in differences on BACI (HS 2 digit chemicals, 1995 to latest)
+# ---- The test the case calls for: a triple difference on BACI (HS 2 digit chemicals, 1995 to latest)
 # ln RCA_ckt = a_ck + b_kt + g_ct + beta (Singapore x Pharma x Post2000) + e_ckt, with Malaysia and Hong Kong SAR as
 # comparison economies and the other chemical chapters (HS 28 to 38 except 30) as the comparison products.
 import numpy as np  # noqa: E402

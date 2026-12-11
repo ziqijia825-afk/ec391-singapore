@@ -29,12 +29,18 @@ def services_by_sector():
     econ, _ = economies()
     total = load("BX.GSR.NFSV.CD")
     total = total[total.iso3.isin(econ)].set_index(["iso3", "year"]).value
-    parts = []
+    parts, shares = [], []
     for sector, code in SERVICE_SHARES.items():
         sh = load(code)
         sh = sh[sh.iso3.isin(econ)].set_index(["iso3", "year"]).value
+        shares.append(sh)
         v = (sh / 100 * total).dropna()
         parts.append(v.rename("value").reset_index().assign(sector=sector))
+    # the four categories do not cover all services exports (78% for Singapore in 2024, 84% for the world), so the
+    # rest is kept as "Other services" wherever all four shares are reported; without it services would be understated
+    covered = pd.concat(shares, axis=1).dropna().sum(axis=1)
+    rest = (total * (100 - covered) / 100).dropna().clip(lower=0)
+    parts.append(rest.rename("value").reset_index().assign(sector="Other services"))
     return pd.concat(parts)
 
 

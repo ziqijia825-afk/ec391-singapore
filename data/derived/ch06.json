@@ -103,6 +103,42 @@
     "2024": 136199.07605933995,
     "2025": 150897.70163294964
   },
+  "unctad_rank": {
+    "2024": {
+      "rank": 3,
+      "top": [
+        [
+          "United States",
+          284.0
+        ],
+        [
+          "Hong Kong, China",
+          137.9
+        ],
+        [
+          "Singapore",
+          136.2
+        ]
+      ]
+    },
+    "2025": {
+      "rank": 2,
+      "top": [
+        [
+          "United States",
+          277.3
+        ],
+        [
+          "Singapore",
+          150.9
+        ],
+        [
+          "Hong Kong, China",
+          116.5
+        ]
+      ]
+    }
+  },
   "stock_ranks": {
     "inward": {
       "pct_gdp": 389.41566246638945,

@@ -10,7 +10,7 @@ Singapore keeps its own market almost completely open and uses 29 free trade agr
 
 **Close to zero.** Singapore was a founding member of the WTO in 1995. In 2022 its average MFN tariff was 0.07 percent, 3rd lowest of 143 economies and 3rd of 21 in East Asia and the Pacific. That compares with 5.5 percent in Malaysia and 9.7 percent in Vietnam, while Hong Kong SAR charges none at all. Only beer, stout and two rice spirits pay customs duty.
 
-**Non-tariff measures mostly protect consumers.** They cover 39.3 percent of imports, against 55.0 percent in Malaysia. Seven of the ten most common are technical rules such as authorisation, labelling, testing and inspection, applied mostly to food, fuel and chemicals, so they mainly set safety and quality standards rather than protect local producers ([WITS](https://wits.worldbank.org/tariff/non-tariff-measures/en/country/SGP)).
+**Non-tariff measures mostly protect consumers.** They cover 39.3 percent of imports, against 55.0 percent in Malaysia. Seven of the ten most common are technical barriers to trade (TBT), such as authorisation, labelling, testing and inspection, applied mostly to food, fuel and chemicals. Two concern import licensing (a licence for economic reasons and a licence fee), one requires entry through specified ports, and none of the ten is a sanitary and phytosanitary (SPS) measure. They mainly set safety and quality standards rather than protect local producers ([WITS](https://wits.worldbank.org/tariff/non-tariff-measures/en/country/SGP)).
 
 <details class="more" markdown="1">
 <summary>More: the WTO tariff profile, tariff rankings, excise duties and non-tariff measures</summary>
@@ -52,11 +52,11 @@ Singapore also pioneered digital economy agreements, starting with Chile and New
 
 ## How does it attract and protect investors?
 
-![Singapore has 45 bilateral investment treaties in force](../figures/ch07_bits.png)
+![Singapore has 45 investment treaties and guarantee agreements in force](../figures/ch07_bits.png)
 
 **With 45 investment treaties and guarantee agreements, and investment chapters in 26 trade agreements.** They run from the United States in 1966 to Nigeria and Côte d'Ivoire in 2025 ([METI](https://www.meti.gov.sg/trade-international-economic-relations/agreements-/international-investment-agreements--iias-/)). At home, the Economic Expansion Incentives (Relief from Income Tax) Act 1967 gives approved firms tax exemptions or reduced rates ([Singapore Statutes Online](https://sso.agc.gov.sg/Act/86)).
 
-**Zones and estates.** Free Trade Zones at the seaports and Changi Airport let goods be stored and reshipped without duty or goods and services tax, which serves the re-export trade. Estates built by the state agency JTC give foreign manufacturers ready land and utilities. The two industries most tied to them, semiconductors (2.2 percent of all inward FDI, S$69.3 billion) and refining and chemicals (2.0 percent), hold more than half of the 8.0 percent of foreign investment that is in manufacturing (Chapter 6).
+**Zones and estates.** Free Trade Zones at the seaports and Changi Airport let goods be stored and reshipped without duty or goods and services tax, which serves the re-export trade. Estates built by the state agency JTC give foreign manufacturers ready land and utilities. The largest is Jurong Island, formed by joining seven small islands into about 3,000 hectares, opened in 2000 and now home to over 100 energy and chemicals companies ([JTC](https://www.jtc.gov.sg/about-jtc/news-and-stories/press-releases/jurong-island-celebrates-25-years)). By the end of reclamation in 2009 its 95 companies had invested more than S$31 billion in fixed assets ([METI](https://www.meti.gov.sg/newsroom/mr-lim-hng-kiang-at-the-jurong-island-reclamation-completion-ceremony--25-sep-09/)). The two industries most tied to these estates, semiconductors (2.2 percent of all inward FDI, S$69.3 billion) and refining and chemicals (2.0 percent, about S$61 billion), hold more than half of the 8.0 percent of foreign investment that is in manufacturing (Chapter 6).
 
 <details class="more" markdown="1">
 <summary>All 45 treaty partners, by decade of entry into force</summary>

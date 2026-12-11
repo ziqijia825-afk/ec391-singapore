@@ -12,7 +12,7 @@
 | --- | --- | --- | --- |
 | 02 | Institutions | 1st | of 205 on government effectiveness. Courts and regulators work as an export advantage. |
 | 03 | Openness | 313% | Trade in goods and services is three times GDP, 3rd of 172 economies. |
-| 04 | Advantage | 48% | of exports are services, up from 20% in 2004, led by transport (RCA 4.5) and finance (2.8). |
+| 04 | Advantage | 55% | of exports are services, up from 22% in 2004, led by transport (RCA 4.1) and finance (2.6). |
 | 05 | Value chains | 46% | of the value of exports is made abroad. Singapore sits downstream, processing and coordinating Asia's supply chains. |
 | 06 | Investment | 4th | of 193 for inward FDI stock relative to GDP, much of it passing through holding companies. |
 | 07 | Policy | 0.07% | average MFN tariff, while 29 trade agreements open partners' markets. |
@@ -48,7 +48,7 @@ Singapore is a city state with a land area comparable to that of a small county,
 *Sources: SingStat Population Trends 2026 and land area series, Constitution of Singapore, Prime Minister's Office, WTO.*
 
 #### More on land, population, languages and politics
-Reclamation has added 28 percent to the land since 1965, when it was 581.5 square kilometres ([SingStat via data.gov.sg](https://data.gov.sg/datasets/d_0b2c034da121ef8efc71949af1694b4d/view)). Of the 6.21 million people, 4.23 million are residents ([SingStat, Population Trends 2026](https://www.singstat.gov.sg/publication-resources/population-trends-2026)). In the election of May 2025 the People's Action Party won 87 of 97 seats with 65.6 percent of the vote ([AP via PBS](https://www.pbs.org/newshour/world/singapores-long-ruling-party-wins-another-election-landslide-in-boost-for-new-prime-minister)).
+Reclamation has added 28 percent to the land since 1965, when it was 581.5 square kilometres ([SingStat via data.gov.sg](https://data.gov.sg/datasets/d_0b2c034da121ef8efc71949af1694b4d/view)). Of the 6.21 million people, 4.23 million are residents ([SingStat, Population Trends 2026](https://www.singstat.gov.sg/publication-resources/population-trends-2026)). In the election of May 2025 the People's Action Party won 87 of 97 seats with 65.6 percent of the valid votes ([Elections Department results](https://www.eld.gov.sg/finalresults2025.html); vote share summed by the team from the Elections Department's [count of votes](https://www.eld.gov.sg/press/2025/Media%20Release%20on%20Total%20Votes%20Cast%20for%20GE2025.pdf)).
 
 **Singapore outperforms the regional average across key measures of human development.** In 2023, its gross tertiary enrolment rate reached 97 percent, compared with 62 percent across East Asia and the Pacific. Singapore also performs strongly in health outcomes, with a life expectancy of 83.3 years, well above the regional average of 76.7 years. Literacy rates are more comparable, with Singapore recording 97.7 percent in 2021, slightly above the regional average of 96.2 percent.
 
@@ -190,7 +190,9 @@ Transparency International scores Singapore 84 of 100 in 2025, the same as in 20
 
 B-READY places Singapore lower on labour regulation (65th) and market competition (17th), where the index rewards rules that Singapore keeps deliberately light.
 
-**Why this matters for trade.** In Nathan Nunn's (2007) framework, reliable contract enforcement is a source of comparative advantage in its own right. Where courts enforce contracts, firms can rely on suppliers who make inputs designed for them alone, so the country specialises in contract intensive industries such as electronics and machinery. Chapter 3 first measures how open the economy is, and Chapter 4 tests whether Singapore's exports fit Nunn's pattern.
+**What the ranks mean for trade and investment.** Logistics ranked 1st of 138, and 1st of 18 in the region, means goods clear customs and change ships quickly, which is what lets Singapore re-export more than half of its merchandise (Chapter 3). A corruption score of 84, 3rd of 180, means firms face few hidden payments, which lowers the cost of running a regional headquarters. B-READY's 1st of 100 for operational efficiency means permits, taxes and disputes are handled fast in practice, so foreign firms can set up quickly, one reason inflows average a fifth of GDP (Chapter 6).
+
+**Why governance shapes what Singapore exports.** In Nathan Nunn's (2007) framework, reliable contract enforcement is a source of comparative advantage in its own right. Where courts enforce contracts, firms can rely on suppliers who make inputs designed for them alone, so the country specialises in contract intensive industries such as electronics and machinery. Chapter 3 first measures how open the economy is, and Chapter 4 asks whether Singapore's exports fit Nunn's pattern.
 
 #### Sources for this chapter
 World Bank, World Development Indicators, Worldwide Governance Indicators, B-READY and Doing Business (via the WDI API); Transparency International, Corruption Perceptions Index; Singapore Department of Statistics, table 17892. All figures are generated by `scripts/ch02_macro.py`.
@@ -202,7 +204,7 @@ World Bank, World Development Indicators, Worldwide Governance Indicators, B-REA
 
 ## Key finding
 
-Singapore ranks as the third most open economy in the world, with services now accounting for nearly half of its exports. Its trade relationships span a diverse range of international partners. Singapore's trade patterns are consistent with the gravity model of international trade, although geographical distance has a slightly stronger influence on trade flows than suggested by the model estimated in class.
+Singapore ranks as the third most open economy in the world, with services now accounting for more than half of its exports. Its trade relationships span a diverse range of international partners. Singapore's trade patterns are consistent with the gravity model of international trade, although geographical distance has a slightly stronger influence on trade flows than suggested by the model estimated in class.
 
 ## How open is it?
 ![Singapore trades 313% of its GDP](../figures/ch03_openness.png)
@@ -218,13 +220,15 @@ Openness peaked at 437 percent in 2008 and has drifted down as services and dome
 
 ## What does it sell, and how much does it make?
 
-![Services rose from 20% to 48% of Singapore's exports](../figures/ch03_export_structure.png)
+![Services rose from 22% to 55% of Singapore's exports](../figures/ch03_export_structure.png)
 
-**Services are becoming an increasingly important part of Singapore's exports.** Combining goods trade data from CEPII's BACI database with services data from the World Bank reveals a significant shift in Singapore's export composition. Between 2004 and 2024, the share of services in total exports increased from 20 percent to 48 percent, led by transport services at 21.5 percent. Electronics remain Singapore's largest category of goods exports, although their share of total exports declined from 26.9 percent to 18.7 percent over the same period.
+**Services are becoming an increasingly important part of Singapore's exports.** Combining goods trade data from CEPII's BACI database with services data from the World Bank reveals a significant shift in Singapore's export composition. Between 2004 and 2024, the share of services in total exports increased from 22 percent to 55 percent, led by transport services at 18.9 percent. Electronics remain Singapore's largest category of goods exports, although their share of total exports declined from 26.1 percent to 16.4 percent over the same period.
 
 **Less than half of Singapore's merchandise exports are produced domestically.** The share of re-exports increased from 46.5 percent to 57.5 percent between 2004 and 2024. As a result, gross export figures overstate Singapore's domestic production. To account for this distinction, we use the BACI database, which attributes re-exports to their country of origin. Chapter 5 further examines Singapore's contribution to international trade through a value added approach.
 
 #### Re-exports, imports and the BACI correction
+The World Bank splits services exports into transport, travel, finance and ICT and business services, and the 12.0 percent it leaves unassigned is shown as other services. On Singapore's own balance of payments figures, which count goods exports at their larger reported value, services are 40 percent of exports.
+
 ![Re-exports grew to 58% of merchandise exports](../figures/ch03_reexports.png)
 
 BACI's $332 billion of goods exports in 2024 is about a third below the $505 billion Singapore reports to UN Comtrade.
@@ -257,7 +261,7 @@ Singapore's index has barely moved since 2004 (0.060), while Vietnam's rose from
 
 **Distance and size.** A partner 1 percent farther away buys 1.59 percent less, close to the class estimate of −1.46 (and −1.69 on BACI data), and nearby small economies buy more than their size predicts, as expected of a hub. Agreement partners buy about seven times what size and distance predict.
 
-**Distance as a cost.** Feyrer's (2009) Suez Canal experiment gives a sea distance elasticity of −0.46, less than a third of ours, because distance between capitals also carries history and networks. Chapter 4 asks what Singapore is good at producing.
+**Distance as a cost.** Feyrer's (2009) Suez Canal experiment finds a sea distance elasticity of about −0.5 in the long run (−0.15 to −0.46 across specifications), less than a third of ours, because distance between capitals also carries history and networks. Chapter 4 asks what Singapore is good at producing.
 
 #### The regression table, with BACI, the FTA dummy and the class estimate
 | Sample, 2024 | ln partner GDP | ln distance | FTA in force | R² | Partners (N) |
@@ -284,11 +288,11 @@ Singapore's comparative advantage has moved from factories to services, with tra
 ## Where does Singapore have a comparative advantage?
 *Interactive figure on the website: [Revealed comparative advantage by sector](https://ziqijia825-afk.github.io/ec391-singapore/)*
 
-**Transport and finance, plus some high technology manufacturing.** Singapore's strongest advantages are transport and logistics (RCA 4.5) and finance (2.8), followed by electronics (1.4), ICT and business services (1.3) and pharmaceuticals (1.2). Among its peers, only Singapore and Hong Kong SAR have an advantage in both transport and finance, which is what a regional hub looks like.
+**Transport and finance, plus some high technology manufacturing.** Singapore's strongest advantages are transport and logistics (RCA 4.1) and finance (2.6), followed by electronics (1.3), ICT and business services (1.2) and pharmaceuticals (1.1). Services the World Bank does not assign to a category also score 2.6, but the data do not say which activities they are. Among its peers, only Singapore and Hong Kong SAR have an advantage in both transport and finance, which is what a regional hub looks like.
 
 ![Singapore's comparative advantage shifted toward services](../figures/ch04_rca_change.png)
 
-**Over twenty years, Singapore's advantage shifted from goods to services.** Between 2004 and 2024 transport's RCA nearly doubled from 2.3 to 4.5 and finance's more than doubled from 1.2 to 2.8, while electronics dropped from 1.95 to 1.41. Since 2014 refined petroleum (1.19 to 0.87) and chemicals (1.28 to 0.76) fell below 1, losing their advantage, while pharmaceuticals rose above it (0.80 to 1.18).
+**Over twenty years, Singapore's advantage shifted from goods to services.** Between 2004 and 2024 transport's RCA rose from 2.3 to 4.1 and finance's more than doubled from 1.2 to 2.6, while electronics dropped from 1.94 to 1.30. Since 2014 refined petroleum (1.15 to 0.81) and chemicals (1.25 to 0.70) fell below 1, losing their advantage, while pharmaceuticals rose above it (0.78 to 1.09).
 
 #### The index, and Singapore against its peers
 <p class="equation">RCA<sub>ik</sub> = (X<sub>ik</sub> / X<sub>i</sub>) ÷ (X<sub>wk</sub> / X<sub>w</sub>)<span>X = exports · i = Singapore · k = sector · w = world · above 1 = comparative advantage</span></p>
@@ -298,26 +302,29 @@ We computed the index ourselves, goods from BACI and services from the World Ban
 <table class="rca">
 <thead><tr><th>Sector</th><th>Singapore</th><th>Malaysia</th><th>Hong Kong SAR</th><th>Vietnam</th></tr></thead>
 <tbody>
-<tr><td>Electronics & instruments</td><td style="background:#86b6ef;color:#1f1f1d;text-align:center">1.41</td><td style="background:#256abf;color:#ffffff;text-align:center">2.68</td><td style="background:#86b6ef;color:#1f1f1d;text-align:center">1.45</td><td style="background:#256abf;color:#ffffff;text-align:center">3.09</td></tr>
-<tr><td>Machinery incl. computers</td><td style="background:#fbd2b8;color:#1f1f1d;text-align:center">0.82</td><td style="background:#86b6ef;color:#1f1f1d;text-align:center">1.11</td><td style="background:#fbd2b8;color:#1f1f1d;text-align:center">0.99</td><td style="background:#86b6ef;color:#1f1f1d;text-align:center">1.74</td></tr>
-<tr><td>Refined petroleum</td><td style="background:#fbd2b8;color:#1f1f1d;text-align:center">0.87</td><td style="background:#86b6ef;color:#1f1f1d;text-align:center">1.90</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.02</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.07</td></tr>
-<tr><td>Chemicals & plastics</td><td style="background:#fbd2b8;color:#1f1f1d;text-align:center">0.76</td><td style="background:#fbd2b8;color:#1f1f1d;text-align:center">0.84</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.23</td><td style="background:#fbd2b8;color:#1f1f1d;text-align:center">0.62</td></tr>
-<tr><td>Pharmaceuticals</td><td style="background:#86b6ef;color:#1f1f1d;text-align:center">1.18</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.04</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.14</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.02</td></tr>
-<tr><td>Gold & metals</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.41</td><td style="background:#fbd2b8;color:#1f1f1d;text-align:center">0.69</td><td style="background:#256abf;color:#ffffff;text-align:center">2.84</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.49</td></tr>
-<tr><td>Food & agriculture</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.26</td><td style="background:#86b6ef;color:#1f1f1d;text-align:center">1.04</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.38</td><td style="background:#fbd2b8;color:#1f1f1d;text-align:center">0.97</td></tr>
-<tr><td>Transport equipment</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.13</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.12</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.10</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.15</td></tr>
-<tr><td>Transport & logistics</td><td style="background:#256abf;color:#ffffff;text-align:center">4.49</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.35</td><td style="background:#256abf;color:#ffffff;text-align:center">3.04</td><td>n/a</td></tr>
-<tr><td>Finance & insurance</td><td style="background:#256abf;color:#ffffff;text-align:center">2.80</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.08</td><td style="background:#256abf;color:#ffffff;text-align:center">3.77</td><td>n/a</td></tr>
-<tr><td>ICT & business services</td><td style="background:#86b6ef;color:#1f1f1d;text-align:center">1.29</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.37</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.22</td><td>n/a</td></tr>
-<tr><td>Travel & tourism</td><td style="background:#fbd2b8;color:#1f1f1d;text-align:center">0.66</td><td style="background:#fbd2b8;color:#1f1f1d;text-align:center">0.79</td><td style="background:#86b6ef;color:#1f1f1d;text-align:center">1.64</td><td>n/a</td></tr>
-<tr><td>Other goods</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.10</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.46</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.44</td><td style="background:#256abf;color:#ffffff;text-align:center">2.85</td></tr>
+<tr><td>Electronics & instruments</td><td style="background:#86b6ef;color:#1f1f1d;text-align:center">1.30</td><td style="background:#256abf;color:#ffffff;text-align:center">2.78</td><td style="background:#86b6ef;color:#1f1f1d;text-align:center">1.43</td><td style="background:#256abf;color:#ffffff;text-align:center">3.24</td></tr>
+<tr><td>Machinery incl. computers</td><td style="background:#fbd2b8;color:#1f1f1d;text-align:center">0.76</td><td style="background:#86b6ef;color:#1f1f1d;text-align:center">1.15</td><td style="background:#fbd2b8;color:#1f1f1d;text-align:center">0.97</td><td style="background:#86b6ef;color:#1f1f1d;text-align:center">1.83</td></tr>
+<tr><td>Refined petroleum</td><td style="background:#fbd2b8;color:#1f1f1d;text-align:center">0.81</td><td style="background:#86b6ef;color:#1f1f1d;text-align:center">1.97</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.02</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.07</td></tr>
+<tr><td>Chemicals & plastics</td><td style="background:#fbd2b8;color:#1f1f1d;text-align:center">0.70</td><td style="background:#fbd2b8;color:#1f1f1d;text-align:center">0.87</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.23</td><td style="background:#fbd2b8;color:#1f1f1d;text-align:center">0.64</td></tr>
+<tr><td>Pharmaceuticals</td><td style="background:#86b6ef;color:#1f1f1d;text-align:center">1.09</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.04</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.13</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.02</td></tr>
+<tr><td>Gold & metals</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.38</td><td style="background:#fbd2b8;color:#1f1f1d;text-align:center">0.72</td><td style="background:#256abf;color:#ffffff;text-align:center">2.79</td><td style="background:#fbd2b8;color:#1f1f1d;text-align:center">0.51</td></tr>
+<tr><td>Food & agriculture</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.24</td><td style="background:#86b6ef;color:#1f1f1d;text-align:center">1.08</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.38</td><td style="background:#86b6ef;color:#1f1f1d;text-align:center">1.01</td></tr>
+<tr><td>Transport equipment</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.12</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.12</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.10</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.16</td></tr>
+<tr><td>Transport & logistics</td><td style="background:#256abf;color:#ffffff;text-align:center">4.14</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.36</td><td style="background:#256abf;color:#ffffff;text-align:center">2.99</td><td>n/a</td></tr>
+<tr><td>Finance & insurance</td><td style="background:#256abf;color:#ffffff;text-align:center">2.59</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.08</td><td style="background:#256abf;color:#ffffff;text-align:center">3.71</td><td>n/a</td></tr>
+<tr><td>ICT & business services</td><td style="background:#86b6ef;color:#1f1f1d;text-align:center">1.19</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.39</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.22</td><td>n/a</td></tr>
+<tr><td>Travel & tourism</td><td style="background:#fbd2b8;color:#1f1f1d;text-align:center">0.61</td><td style="background:#fbd2b8;color:#1f1f1d;text-align:center">0.82</td><td style="background:#86b6ef;color:#1f1f1d;text-align:center">1.61</td><td>n/a</td></tr>
+<tr><td>Other services</td><td style="background:#256abf;color:#ffffff;text-align:center">2.63</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.22</td><td style="background:#86b6ef;color:#1f1f1d;text-align:center">1.34</td><td>n/a</td></tr>
+<tr><td>Other goods</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.09</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.48</td><td style="background:#fde9dc;color:#5f5e5a;text-align:center">0.44</td><td style="background:#256abf;color:#ffffff;text-align:center">2.98</td></tr>
 </tbody></table>
 
 *RCA compares a sector's share of a country's exports with its share of world exports in 2024. Blue means an advantage (above 1), and darker blue means a stronger one. Orange means no advantage (below 1). "n/a" means the country does not report that service. We calculated the RCAs ourselves from CEPII BACI for goods and World Bank data for services, downloaded 12 November 2026. The appendix lists which products go into each sector.*
 
-Malaysia's strengths are electronics, refined oil, machinery and food and Vietnam's electronics, machinery and garments. Hong Kong SAR's are finance (3.8) and transport (3.0).
+Malaysia's strengths are electronics, refined oil, machinery and food and Vietnam's electronics, machinery and garments. Hong Kong SAR's are finance (3.7) and transport (3.0).
 
 #### RCA by HS chapter
+**Why the same industry shows different RCAs.** Table 4.1 compares each sector with world exports of goods and services, while the HS chapters below and the products in Chapter 9 are compared with goods only, which raises every goods value. The groupings differ too. Pharmaceuticals score 1.09 as a sector, 1.72 for HS 30 on a goods only base, 1.78 for finished medicines including biologics and vaccines (Chapter 9), 2.0 for active ingredients and 3.1 for biologics and vaccines alone. Refined petroleum (0.81) comes from HS 27, which scores 1.28 on a goods only base, and electronics (1.30) combine HS 85 (2.10) with instruments and clocks.
+
 Within goods alone Singapore has an RCA above 1 in 17 of 97 HS chapters, against 11 for Malaysia and 27 for Vietnam, led by electrical machinery (RCA 2.1).
 
 | HS | Product | Share of Singapore's goods exports, 2024 | RCA 2004 | RCA 2014 | RCA 2024 |
@@ -349,7 +356,7 @@ Within goods alone Singapore has an RCA above 1 in 17 of 97 HS chapters, against
 
 **Testing it across countries.** Across 154 economies, 1 percent more capital per worker goes with a 0.43 percent higher ratio of capital to labour intensive RCA (s.e. 0.16), as Heckscher and Ohlin predict. But capital explains only 7 percent of the variation, and Singapore sits far above the line, so endowments are not the whole story.
 
-**The Nunn test.** Factor endowments are not the only source of comparative advantage. Know-how and institutions matter too. Singapore ranks 18th of 207 on rule of law, and the goods it kept, electronics and instruments, are among Nunn's (2007) most contract intensive industries while those it lost are among the least. These industries rely on custom inputs from specialised suppliers, so they need contracts that courts will enforce, and Singapore offers that. Chapter 5 asks how much of the value is made at home.
+**Nunn's argument.** Factor endowments are not the only source of comparative advantage. Know-how and institutions matter too. Singapore ranks 18th of 207 on rule of law, and the goods it kept, electronics and instruments, are among Nunn's (2007) most contract intensive industries while those it lost are among the least. These industries rely on custom inputs from specialised suppliers, so they need contracts that courts will enforce, and Singapore offers that. Chapter 5 asks how much of the value is made at home.
 
 #### Capital per worker, endowments against the peers, and caveats
 ![Singapore has the 14th highest capital per worker](../figures/ch04_capital_per_worker.png)
@@ -364,6 +371,8 @@ Within goods alone Singapore has an RCA above 1 in 17 of 97 HS chapters, against
 *Rank 1st = most abundant. Sources: Penn World Table 11.0; World Bank WDI (AG.LND.ARBL.HA.PC, NY.GDP.TOTL.RT.ZS), retrieved Nov 12, 2026.*
 
 Two caveats apply. The split of HS chapters by factor intensity follows textbook examples, and much of the capital was brought in by foreign multinationals, as Young (1992) stressed (Chapter 6).
+
+**What exporters look like.** The guidelines' optional question on whether exporters are large or productive firms needs firm level export data, which we could not obtain from the approved sources, so we leave it open. Chapter 6 shows how large a role foreign multinationals play in its manufacturing and services.
 
 #### Sources for this chapter
 CEPII, BACI HS92 V202601 (Gaulier and Zignago, 2010); World Bank, World Development Indicators (services exports by category); UN Comtrade (HS chapter titles); Penn World Table 11.0 (Feenstra, Inklaar and Timmer, Groningen Growth and Development Centre); Nunn, N. (2007) and Young, A. (1992), see appendix. Figures and tables generated by `scripts/ch04_rca.py`.
@@ -451,13 +460,13 @@ OECD, Trade in Value Added (TiVA) database, 2025 edition (principal indicators a
 
 ## Key finding
 
-Singapore received the second most foreign direct investment in the world in 2024, and foreign firms own assets worth four times its GDP. More than half sits in holding companies that pass money on to the rest of Asia, while the rest is mainly in trade, banking and insurance, and manufacturing.
+Singapore received the second most foreign direct investment in the world in 2025, and foreign firms own assets worth four times its GDP. More than half sits in holding companies that pass money on to the rest of Asia, while the rest is mainly in trade, banking and insurance, and manufacturing.
 
 ## How much FDI comes in?
 
 ![FDI inflows averaged 22% of Singapore's GDP](../figures/ch06_inflows_gdp.png)
 
-**About a fifth of GDP every year, second only to the United States in dollars.** Net inflows averaged 22 percent of GDP between 2004 and 2024, against 3 percent in Malaysia and 5 percent in Vietnam, and reached $135 billion in 2024, 6th of 194 relative to GDP (2nd in the region) and 2nd in the world in value.
+**About a fifth of GDP every year, second only to the United States in dollars in 2025.** Net inflows averaged 22 percent of GDP between 2004 and 2024, against 3 percent in Malaysia and 5 percent in Vietnam, and reached $135 billion in 2024, 6th of 194 relative to GDP (2nd in the region). On UNCTAD's figures Singapore was the third largest recipient in the world in 2024, just behind Hong Kong SAR, and the second largest in 2025, with $151 billion.
 
 **Slightly more new projects than takeovers.** Over 2016 to 2025 announced greenfield projects were worth 1.3 times net acquisitions, between Malaysia and Vietnam, where new factories dominate, and Hong Kong SAR, where buying firms dominates.
 
@@ -486,6 +495,8 @@ Inward FDI rose from 142 percent of GDP in 2004 to 409 percent (S$3,130 billion)
 ![The US is the largest investor](../figures/ch06_sources.png)
 
 Manufacturing holds 8.0 percent of the stock, semiconductors 2.2 percent and pharmaceuticals only 0.3 percent (Chapter 9). Singapore publishes no series by ultimate investor, and Damgaard, Elkjaer and Johannesen (2019) name it among the ten economies that host most of the world's "phantom" investment through empty shells ([IMF Finance and Development](https://www.imf.org/en/Publications/fandd/issues/2019/09/the-rise-of-phantom-FDI-in-tax-havens-damgaard)).
+
+**Which firms.** The official data name countries, not firms, so company and EDB announcements fill the gap. In chips, Micron is building a US$7 billion packaging plant next to its Singapore fabs ([EDB](https://www.edb.gov.sg/en/news-and-insights/press-release/micron-breaks-ground-on-7billion-hbm-facility-in-singapore)), GlobalFoundries opened a US$4 billion fab expansion in 2023 ([EDB](https://www.edb.gov.sg/en/news-and-insights/press-release/globalfoundries-opens-us4-billion-expansion-facility-in-singapore)) and VSMC, a venture of Taiwan's VIS and the Dutch firm NXP, opened its first fab in 2026 ([EDB](https://www.edb.gov.sg/en/news-and-insights/vsmc-celebrates-the-grand-opening-of-its-first-300mm-fab-in-singapore)). ExxonMobil's refining and chemicals complex is its largest manufacturing site in the world ([ExxonMobil](https://corporate.exxonmobil.com/locations/singapore/key-milestones)). Pfizer is extending its ingredients plant with S$1 billion ([EDB](https://www.edb.gov.sg/en/news-and-insights/pfizer-expands-manufacturing-footprint-in-singapore-with-new-state-of-the-art-facility)), Sanofi opened an S$800 million vaccine plant in 2024 ([EDB](https://www.edb.gov.sg/en/news-and-insights/sanofi-unveils-world-first-modular-facility-in-singapore)), and Google runs its Asia Pacific headquarters from Singapore ([Google](https://blog.google/around-the-globe/google-asia/google-for-singapore-investing-in-our-home-in-asia/)).
 
 **What firms want: a base for the region.** With only six million people, Singapore is too small for firms to invest just to sell locally. Instead they use it to serve other countries, as export platform investment (Ekholm, Forslid and Markusen, 2007), and to run their Asian business from regional headquarters. In Dunning's OLI terms, Singapore's location advantages are strong institutions (Chapter 2), low taxes with incentives, skilled workers and its trade agreements (Chapter 7).
 
@@ -520,7 +531,7 @@ Singapore keeps its own market almost completely open and uses 29 free trade agr
 
 **Close to zero.** Singapore was a founding member of the WTO in 1995. In 2022 its average MFN tariff was 0.07 percent, 3rd lowest of 143 economies and 3rd of 21 in East Asia and the Pacific. That compares with 5.5 percent in Malaysia and 9.7 percent in Vietnam, while Hong Kong SAR charges none at all. Only beer, stout and two rice spirits pay customs duty.
 
-**Non-tariff measures mostly protect consumers.** They cover 39.3 percent of imports, against 55.0 percent in Malaysia. Seven of the ten most common are technical rules such as authorisation, labelling, testing and inspection, applied mostly to food, fuel and chemicals, so they mainly set safety and quality standards rather than protect local producers ([WITS](https://wits.worldbank.org/tariff/non-tariff-measures/en/country/SGP)).
+**Non-tariff measures mostly protect consumers.** They cover 39.3 percent of imports, against 55.0 percent in Malaysia. Seven of the ten most common are technical barriers to trade (TBT), such as authorisation, labelling, testing and inspection, applied mostly to food, fuel and chemicals. Two concern import licensing (a licence for economic reasons and a licence fee), one requires entry through specified ports, and none of the ten is a sanitary and phytosanitary (SPS) measure. They mainly set safety and quality standards rather than protect local producers ([WITS](https://wits.worldbank.org/tariff/non-tariff-measures/en/country/SGP)).
 
 #### The WTO tariff profile, tariff rankings, excise duties and non-tariff measures
 | WTO tariff profile, 2025 | Singapore | Malaysia | Hong Kong SAR | Vietnam |
@@ -568,36 +579,36 @@ MERCOSUR became the twenty-ninth agreement in February 2026 ([METI](https://www.
 | Agreement | Partner(s) | Type | In force for Singapore | Scope |
 | --- | --- | --- | --- | --- |
 | AFTA (CEPT / ATIGA) | ASEAN | Regional (ASEAN) | 01 Jan 1993 | Goods (ATIGA 2010), services (AFAS/ATISA), investment (ACIA) |
-| ANZSCEP | New Zealand | Bilateral | 01 Jan 2001 | Goods, services |
+| ANZSCEP | New Zealand | Bilateral | 01 Jan 2001 | Goods, services, investment |
 | JSEPA | Japan | Bilateral | 30 Nov 2002 | Goods, services, investment |
-| ESFTA | EFTA (Switzerland, Norway, Iceland, Liechtenstein) | Plurilateral | 01 Jan 2003 | Goods, services |
-| SAFTA | Australia | Bilateral | 28 Jul 2003 | Goods, services |
+| ESFTA | EFTA (Switzerland, Norway, Iceland, Liechtenstein) | Plurilateral | 01 Jan 2003 | Goods, services, investment |
+| SAFTA | Australia | Bilateral | 28 Jul 2003 | Goods, services, investment |
 | USSFTA | United States | Bilateral | 01 Jan 2004 | Goods, services, investment |
 | ACFTA | ASEAN and China | ASEAN+1 | 01 Jul 2005 | Goods (2005), services (2007), investment (2009) |
 | CECA | India | Bilateral | 01 Aug 2005 | Goods, services, investment |
 | SJFTA | Jordan | Bilateral | 22 Aug 2005 | Goods, services |
-| KSFTA | Korea | Bilateral | 02 Mar 2006 | Goods, services |
+| KSFTA | Korea | Bilateral | 02 Mar 2006 | Goods, services, investment |
 | TPSEP (P4) | New Zealand, Chile, Brunei | Plurilateral | 01 May 2006 | Goods, services |
-| PSFTA | Panama | Bilateral | 24 Jul 2006 | Goods, services |
+| PSFTA | Panama | Bilateral | 24 Jul 2006 | Goods, services, investment |
 | AKFTA | ASEAN and Korea | ASEAN+1 | 01 Jun 2007 | Goods (2007), services (2009), investment (2009) |
 | AJCEP | ASEAN and Japan | ASEAN+1 | 01 Dec 2008 | Goods (2008), services and investment (2020) |
 | CSFTA | China | Bilateral | 01 Jan 2009 | Goods, services, investment |
-| PeSFTA | Peru | Bilateral | 01 Aug 2009 | Goods, services |
+| PeSFTA | Peru | Bilateral | 01 Aug 2009 | Goods, services, investment |
 | AANZFTA | ASEAN, Australia and New Zealand | ASEAN+1 | 01 Jan 2010 | Goods, services, investment |
 | AIFTA | ASEAN and India | ASEAN+1 | 01 Jan 2010 | Goods (2010), services and investment (2015) |
-| SCRFTA | Costa Rica | Bilateral | 01 Jul 2013 | Goods, services |
+| SCRFTA | Costa Rica | Bilateral | 01 Jul 2013 | Goods, services, investment |
 | GSFTA | Gulf Cooperation Council | Plurilateral | 01 Sep 2013 | Goods, services |
-| TRSFTA | Türkiye | Bilateral | 01 Oct 2017 | Goods, services |
+| TRSFTA | Türkiye | Bilateral | 01 Oct 2017 | Goods, services, investment |
 | SLSFTA | Sri Lanka | Bilateral | 01 May 2018 | Goods, services, investment |
 | CPTPP | 11 Pacific Rim parties + UK | Mega-regional | 30 Dec 2018 | Goods, services, investment, e-commerce, IP |
 | AHKFTA | ASEAN and Hong Kong | ASEAN+1 | 11 Jun 2019 | Goods, services; investment agreement |
-| EUSFTA | European Union | Bilateral | 21 Nov 2019 | Goods, services, procurement, IP |
+| EUSFTA | European Union | Bilateral | 21 Nov 2019 | Goods, services, procurement, IP, investment (market access) |
 | UKSFTA | United Kingdom | Bilateral | 01 Jan 2021 | Goods, services (rolls over EUSFTA) |
 | RCEP | ASEAN-10, China, Japan, Korea, Australia, New Zealand | Mega-regional | 01 Jan 2022 | Goods, services, investment, e-commerce; cumulative rules of origin |
-| PASFTA | Pacific Alliance (Chile, Peru; Colombia and Mexico pending) | Plurilateral | 03 May 2025 | Goods, services |
+| PASFTA | Pacific Alliance (Chile, Peru; Colombia and Mexico pending) | Plurilateral | 03 May 2025 | Goods, services, investment |
 | MCSFTA | MERCOSUR (Paraguay, Uruguay; Argentina and Brazil pending) | Plurilateral | 01 Feb 2026 | Goods, services, investment |
 
-*Sources: Enterprise Singapore 'Find an FTA'; WTO Regional Trade Agreements database; Ministry of Energy, Trade and Industry. AFTA dated from the start of CEPT tariff cuts (1993). Where sources differ, see data/raw/manual/sg_fta_list.csv.*
+*Sources: Enterprise Singapore 'Find an FTA'; WTO Regional Trade Agreements database; Ministry of Energy, Trade and Industry. AFTA dated from the start of CEPT tariff cuts (1993). Where sources differ, see data/raw/manual/sg_fta_list.csv. Investment = an investment chapter or agreement in force, from METI's list of FTA investment chapters (25 of the 29 agreements here; METI's 26th is in the agreement with the Eurasian Economic Union, which this table does not include).*
 
 Singapore also pioneered digital economy agreements, starting with Chile and New Zealand in 2020 ([METI](https://www.meti.gov.sg/trade/digital-economy-agreements)).
 
@@ -605,11 +616,11 @@ Singapore also pioneered digital economy agreements, starting with Chile and New
 
 ## How does it attract and protect investors?
 
-![Singapore has 45 bilateral investment treaties in force](../figures/ch07_bits.png)
+![Singapore has 45 investment treaties and guarantee agreements in force](../figures/ch07_bits.png)
 
 **With 45 investment treaties and guarantee agreements, and investment chapters in 26 trade agreements.** They run from the United States in 1966 to Nigeria and Côte d'Ivoire in 2025 ([METI](https://www.meti.gov.sg/trade-international-economic-relations/agreements-/international-investment-agreements--iias-/)). At home, the Economic Expansion Incentives (Relief from Income Tax) Act 1967 gives approved firms tax exemptions or reduced rates ([Singapore Statutes Online](https://sso.agc.gov.sg/Act/86)).
 
-**Zones and estates.** Free Trade Zones at the seaports and Changi Airport let goods be stored and reshipped without duty or goods and services tax, which serves the re-export trade. Estates built by the state agency JTC give foreign manufacturers ready land and utilities. The two industries most tied to them, semiconductors (2.2 percent of all inward FDI, S$69.3 billion) and refining and chemicals (2.0 percent), hold more than half of the 8.0 percent of foreign investment that is in manufacturing (Chapter 6).
+**Zones and estates.** Free Trade Zones at the seaports and Changi Airport let goods be stored and reshipped without duty or goods and services tax, which serves the re-export trade. Estates built by the state agency JTC give foreign manufacturers ready land and utilities. The largest is Jurong Island, formed by joining seven small islands into about 3,000 hectares, opened in 2000 and now home to over 100 energy and chemicals companies ([JTC](https://www.jtc.gov.sg/about-jtc/news-and-stories/press-releases/jurong-island-celebrates-25-years)). By the end of reclamation in 2009 its 95 companies had invested more than S$31 billion in fixed assets ([METI](https://www.meti.gov.sg/newsroom/mr-lim-hng-kiang-at-the-jurong-island-reclamation-completion-ceremony--25-sep-09/)). The two industries most tied to these estates, semiconductors (2.2 percent of all inward FDI, S$69.3 billion) and refining and chemicals (2.0 percent, about S$61 billion), hold more than half of the 8.0 percent of foreign investment that is in manufacturing (Chapter 6).
 
 #### All 45 treaty partners, by decade of entry into force
 | Decade | Partners (year of entry into force) |
@@ -622,7 +633,7 @@ Singapore also pioneered digital economy agreements, starting with Chile and New
 | 2010s | Mexico (2011), Libya (2011), United Arab Emirates (2012), Russia (2012), Kuwait (2013), Iran (2018), Qatar (2018) |
 | 2020s | Myanmar (2020), Rwanda (2020), Indonesia (2021), Kenya (2023), Kazakhstan (2024), Nigeria (2025), Cote d'Ivoire (2025) |
 
-*Source: Ministry of Energy, Trade and Industry (METI), BITs/IGAs in force. Ten treaties with EU members will lapse when the EU-Singapore Investment Protection Agreement enters into force.*
+*Source: Ministry of Energy, Trade and Industry (METI), BITs/IGAs in force. 11 treaties with EU members (Belgium and Luxembourg share one) will lapse when the EU-Singapore Investment Protection Agreement enters into force.*
 
 ## What is the controversy now?
 **US tariffs and chip export controls.** The United States put a 10 percent tariff on Singapore in April 2025 despite their FTA, and after the Supreme Court struck it down in February 2026 a temporary 10 percent tariff replaced it ([METI](https://www.meti.gov.sg/newsroom/media-statement-on-the-us--latest-implementation-of-section-122-tariffs/)). Since 24 July 2026 a 12.5 percent Section 301 tariff has applied, because Singapore has no ban on imports made with forced labour. It covers about a third of Singapore's domestic exports to the US, since pharmaceuticals, semiconductors and energy are exempt, and a second Section 301 investigation into excess manufacturing capacity was still open in July 2026 ([USTR](https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations); [METI](https://www.meti.gov.sg/newsroom/mti-media-statement-on-the-office-of-the-united-states-trade-representative--ustr--s-determination-on-the-section-301-investigation-on-forced-labour/)).
@@ -683,13 +694,13 @@ The pharmaceutical share swings because a few foreign plants make most of the ou
 #### The 2017 outlier and the product detail
 BACI's chip exports for 2017 ($125 billion, twice the neighbouring years) lift that year's RCA to 7.6, and we treat it as a reporting anomaly.
 
-## The difference in differences test
+## The triple difference test
 
 ![Against its other chemicals and its peers, Singapore's pharma RCA rose 4.8 times after 2000](../figures/ch09_did.png)
 
-**Singapore's pharmaceutical industry developed a comparative advantage that was not observed in its other chemical industries or neighbouring economies.** To evaluate the impact of the 2000 policy, we compared Singapore's revealed comparative advantage (RCA) in pharmaceuticals (HS 30) with its other chemical industries (HS 28 to 38). We also compared these industries with their counterparts in Malaysia and Hong Kong SAR, examining performance before and after 2000. The following regression model was estimated: ln RCA<sub>ckt</sub> = a<sub>ck</sub> + b<sub>kt</sub> + g<sub>ct</sub> + β (Singapore<sub>c</sub> × Pharma<sub>k</sub> × Post2000<sub>t</sub>) + e<sub>ckt</sub>. The estimated coefficient of 1.57, with a robust standard error of 0.27, indicates that Singapore's pharmaceutical RCA increased by a factor of 4.8 relative to the comparison groups. No gap was observed before 2000, while a noticeable increase emerged from 2005 onwards.
+**Singapore's pharmaceutical industry developed a comparative advantage that was not observed in its other chemical industries or neighbouring economies.** To evaluate the impact of the 2000 policy, we compared Singapore's revealed comparative advantage (RCA) in pharmaceuticals (HS 30) with its other chemical industries (HS 28 to 38). We also compared these industries with their counterparts in Malaysia and Hong Kong SAR, examining performance before and after 2000. Because it compares across countries, products and years at once, this is a triple difference. The following regression model was estimated: ln RCA<sub>ckt</sub> = a<sub>ck</sub> + b<sub>kt</sub> + g<sub>ct</sub> + β (Singapore<sub>c</sub> × Pharma<sub>k</sub> × Post2000<sub>t</sub>) + e<sub>ckt</sub>. The estimated coefficient of 1.57, with a robust standard error of 0.27, indicates that Singapore's pharmaceutical RCA increased by a factor of 4.8 relative to the comparison groups. No gap was observed before 2000, while a noticeable increase emerged from 2005 onwards.
 
-**What the results do not show.** Although the findings suggest that the policy successfully developed export capacity, the industry's share of manufacturing value added and its foreign capital declined during the same period. Export competitiveness, therefore, did not necessarily translate into stronger domestic industrial development. The analysis is also limited by its sample of three economies and only four years before the policy to check for an earlier gap (1995 to 1998, against 1999). The results should therefore be interpreted as indicative rather than conclusive. Access to plant level data on local suppliers would help strengthen the findings.
+**What the results do not show.** Although the findings suggest that the policy successfully developed export capacity, the industry's share of manufacturing value added and its foreign capital declined during the same period. Export competitiveness, therefore, did not necessarily translate into stronger domestic industrial development. The analysis is also limited by its sample of three economies and only four years before the policy to check for an earlier gap (1995 to 1998, against 1999). With so few economies, robust standard errors overstate how precise the estimate is. Profit shifting is a further threat, since multinationals can book exports and profits in low tax Singapore plants, which would raise the RCA without more real production. The results should therefore be interpreted as indicative rather than conclusive. Access to plant level data on local suppliers would help strengthen the findings.
 
 ## The verdict
 **Chips built lasting capabilities, while pharmaceuticals learned only to export.** Semiconductors are a successful infant industry raised without tariff protection, and their advantage has survived decades of rising wages. Singapore's capital, skilled workforce and local suppliers are the likely reason, although this chapter cannot test the supplier link without plant level data. Pharmaceuticals built an export advantage while their share of manufacturing value added fell from 19.3 to 5.5 percent and foreign capital in the industry fell from S$32 billion to S$10 billion. Exports grew without local capability growing with them, which echoes Young's (1992) finding that Singapore grew mainly by adding capital and labour, with little growth in productivity.
@@ -715,9 +726,9 @@ Singapore turned a location into an economy. Trade is three times GDP, foreign f
 
 | Strengths | Weaknesses |
 | --- | --- |
-| **Institutions.** 1st of 205 for government effectiveness and regulatory quality, 3rd least corrupt of 180.<br>**Logistics.** 1st of 138 on the Logistics Performance Index.<br>**Skills.** 13th of 193 on the Human Development Index.<br>**Market access.** 29 free trade agreements in force by 2026.<br>**Clusters.** Advantage in chips (RCA 4.6), transport (4.5) and finance (2.8). | **No resources.** No oil, farmland or water of its own, so food and energy are imported.<br>**Ageing.** 13.7 percent of people were 65 or older in 2024.<br>**Foreign content.** 46.1 percent of the value of exports is added abroad.<br>**Voice.** 111th of 203 on voice and accountability. |
+| **Institutions.** 1st of 205 for government effectiveness and regulatory quality, 3rd least corrupt of 180.<br>**Logistics.** 1st of 138 on the Logistics Performance Index.<br>**Skills.** 13th of 193 on the Human Development Index.<br>**Market access.** 29 free trade agreements in force by 2026.<br>**Clusters.** Advantage in chips (RCA 4.6), transport (4.1) and finance (2.6). | **No resources.** No oil, farmland or water of its own, so food and energy are imported.<br>**Ageing.** 13.7 percent of people were 65 or older in 2024.<br>**Foreign content.** 46.1 percent of the value of exports is added abroad.<br>**Voice.** 111th of 203 on voice and accountability. |
 | **Opportunities** | **Threats** |
-| **Supply chain shifts.** Firms moving production beyond China may favour a neutral hub.<br>**Services.** Services rose from 20 to 48 percent of exports between 2004 and 2024.<br>**Chips.** New fabs since 2021 and a S$37 billion research plan for 2026 to 2030 led by semiconductors.<br>**Regional agreements.** RCEP (2022) and digital economy agreements widen market access. | **US tariffs.** A 10 percent US tariff on Singapore since April 2025 (Chapter 7).<br>**Rivalry.** Export controls between the US and China, its 4th and 1st export markets.<br>**Tax rules.** The global minimum tax weakens tax holidays.<br>**Competition.** Vietnam and Malaysia compete for factories.<br>**World demand.** GDP fell 3.6 percent in 2020. |
+| **Supply chain shifts.** Firms moving production beyond China may favour a neutral hub.<br>**Services.** Services rose from 22 to 55 percent of exports between 2004 and 2024.<br>**Chips.** New fabs since 2021 and a S$37 billion research plan for 2026 to 2030 led by semiconductors.<br>**Regional agreements.** RCEP (2022) and digital economy agreements widen market access. | **US tariffs.** A 12.5 percent US tariff since July 2026 on about a third of exports to the US (Chapter 7).<br>**Rivalry.** Export controls between the US and China, its 4th and 1st export markets.<br>**Tax rules.** The global minimum tax weakens tax holidays.<br>**Competition.** Vietnam and Malaysia compete for factories.<br>**World demand.** GDP fell 3.6 percent in 2020. |
 
 ## Investment recommendation
 
@@ -766,11 +777,11 @@ Two gaps remain. Singapore publishes no FDI by ultimate investor, and the Chapte
 
 ## How we used AI
 
-**An AI wrote the code and first drafts, and we checked the results against the raw data and the course.** We used Claude Code inside this repository. It wrote the scripts that download and compute every number, drafted the text and built the site, while the team set the rules (approved sources only, every number from a script, ranks computed by us, papers checked against their abstracts, no way around bot checks) and reviewed the outputs. The review found thirteen problems, among them a source not on the approved list, comparisons across different years, a paper summarised from memory and a case study test that had been proposed but never run, and twelve were fixed in recorded changes. The thirteenth, the land area, still needs an official source. We also recomputed every headline number and rank from the raw files with separate code, and all matched. The [prompt log](https://github.com/ziqijia825-afk/ec391-singapore/blob/main/docs/prompt_log.md) gives the key prompts as typed and rewritten, what we checked and what we learned, and the [prompt record](https://github.com/ziqijia825-afk/ec391-singapore/blob/main/docs/prompt_record.md) gives the prompts that shaped the work, rewritten in full, with our original wording beside it.
+**An AI wrote the code and first drafts, and we checked the results against the raw data and the course.** We used Claude Code inside this repository. It wrote the scripts that download and compute every number, drafted the text and built the site, while the team set the rules (approved sources only, every number from a script, ranks computed by us, papers checked against their abstracts, no way around bot checks) and reviewed the outputs. The review found thirteen problems, among them a source not on the approved list, comparisons across different years, a paper summarised from memory and a case study test that had been proposed but never run, and all were fixed in recorded changes. We also recomputed every headline number and rank from the raw files with separate code, and all matched. The [prompt log](https://github.com/ziqijia825-afk/ec391-singapore/blob/main/docs/prompt_log.md) gives the key prompts as typed and rewritten, what we checked and what we learned, and the [prompt record](https://github.com/ziqijia825-afk/ec391-singapore/blob/main/docs/prompt_record.md) gives the prompts that shaped the work, rewritten in full, with our original wording beside it.
 
 ## Methods
 
-**Every method in one place.** Ranks, RCA, gravity, concentration, value chains, the Heckscher Ohlin check and the difference in differences are defined below.
+**Every method in one place.** Ranks, RCA, gravity, concentration, value chains, the Heckscher Ohlin check and the triple difference are defined below.
 
 #### The formulas and estimation details
 **Ranks.** For every indicator we rank all economies with data in the same year, excluding the World Bank's aggregates. Rank 1 is the highest value unless stated (for inflation and tariffs the lowest), and the regional rank is within the World Bank's East Asia and Pacific region.
@@ -785,7 +796,7 @@ Two gaps remain. Singapore publishes no FDI by ultimate investor, and the Chapte
 
 **Heckscher Ohlin check.** For 154 economies exporting over $1bn in 2023, OLS of ln(RCA in HS 28 to 30, 84, 85, 87, 88 and 90 ÷ RCA in HS 42, 61, 62, 64, 94 and 95) on ln(capital per worker, PWT), robust errors.
 
-**Difference in differences.** The Chapter 9 equation for Singapore, Malaysia and Hong Kong SAR, chemical chapters HS 28 to 38, 1995 to 2024, with robust errors. The event study uses one dummy per year, 1999 = 0.
+**Triple difference.** The Chapter 9 equation for Singapore, Malaysia and Hong Kong SAR, chemical chapters HS 28 to 38, 1995 to 2024, with robust errors. The event study uses one dummy per year, 1999 = 0.
 
 **Shared sector table.** Chapters 3 to 6 map trade, value added and FDI data to one approximate set of sectors.
 
@@ -811,5 +822,5 @@ Two gaps remain. Singapore publishes no FDI by ultimate investor, and the Chapte
 ## References
 
 #### Full reference list
-Balassa, B. (1961), *The Theory of Economic Integration*, Homewood, IL: Richard D. Irwin. Balassa, B. (1965), "Trade liberalisation and 'revealed' comparative advantage", *The Manchester School* 33(2), 99 to 123. Boehm, C.E., A. Flaaen and N. Pandalai Nayar (2015), "The role of global supply chains in the transmission of shocks: firm-level evidence from the 2011 Tohoku earthquake", VoxEU, CEPR, 9 January, published as "Input linkages and the transmission of shocks", *Review of Economics and Statistics* 101(1), 2019, 60 to 75. Conconi, P., M. García Santana, L. Puccio and R. Venturini (2018), "From final goods to inputs: the protectionist effect of rules of origin", *American Economic Review* 108(8), 2335 to 2365. Damgaard, J., T. Elkjaer and N. Johannesen (2019), "The rise of phantom investments", IMF *Finance and Development*, September. Dunning, J.H. (1980), "Toward an eclectic theory of international production: some empirical tests", *Journal of International Business Studies* 11(1), 9 to 31. Ekholm, K., R. Forslid and J. Markusen (2007), "Export-platform foreign direct investment", *Journal of the European Economic Association* 5(4), 776 to 795. Feyrer, J. (2009), "The 1967 to 1975 Suez Canal closure: lessons for trade and the trade income link", VoxEU, CEPR, 23 December. Fort, T.C. (2017), "Technology and production fragmentation: domestic versus foreign sourcing", *Review of Economic Studies* 84(2), 650 to 687. Head, K. and T. Mayer (2014), "Gravity equations: workhorse, toolkit, and cookbook", *Handbook of International Economics* 4. Juhász, R. (2015), "Temporary protection and technology adoption: evidence from the Napoleonic blockade", VoxEU, CEPR, 15 January, published in the *American Economic Review* 108(11), 2018, 3339 to 3376. Koopman, R., W. Powers, Z. Wang and S.J. Wei (2010), "Give credit where credit is due", NBER Working Paper 16426. Nunn, N. (2007), "Relationship-specificity, incomplete contracts, and the pattern of trade", *Quarterly Journal of Economics* 122(2), 569 to 600. Young, A. (1992), "A tale of two cities: factor accumulation and technical change in Hong Kong and Singapore", *NBER Macroeconomics Annual* 7, 13 to 54. Ramondo, N. (2026), CAS EC 391 International Trade, syllabus and lecture notes, Boston University, Fall 2026.
+Balassa, B. (1961), *The Theory of Economic Integration*, Homewood, IL: Richard D. Irwin. Balassa, B. (1965), "Trade liberalisation and 'revealed' comparative advantage", *The Manchester School* 33(2), 99 to 123. Boehm, C.E., A. Flaaen and N. Pandalai Nayar (2015), "The role of global supply chains in the transmission of shocks: firm-level evidence from the 2011 Tohoku earthquake", VoxEU, CEPR, 9 January, published as "Input linkages and the transmission of shocks", *Review of Economics and Statistics* 101(1), 2019, 60 to 75. Conconi, P., M. García Santana, L. Puccio and R. Venturini (2018), "From final goods to inputs: the protectionist effect of rules of origin", *American Economic Review* 108(8), 2335 to 2365. Damgaard, J., T. Elkjaer and N. Johannesen (2019), "The rise of phantom investments", IMF *Finance and Development*, September. Dunning, J.H. (1980), "Toward an eclectic theory of international production: some empirical tests", *Journal of International Business Studies* 11(1), 9 to 31. Ekholm, K., R. Forslid and J. Markusen (2007), "Export-platform foreign direct investment", *Journal of the European Economic Association* 5(4), 776 to 795. Feyrer, J. (2009), "Distance, trade, and income: the 1967 to 1975 closing of the Suez Canal as a natural experiment", NBER Working Paper 15557, published in the *Journal of Development Economics* 153, 2021, 102708. Fort, T.C. (2017), "Technology and production fragmentation: domestic versus foreign sourcing", *Review of Economic Studies* 84(2), 650 to 687. Head, K. and T. Mayer (2014), "Gravity equations: workhorse, toolkit, and cookbook", *Handbook of International Economics* 4. Juhász, R. (2015), "Temporary protection and technology adoption: evidence from the Napoleonic blockade", VoxEU, CEPR, 15 January, published in the *American Economic Review* 108(11), 2018, 3339 to 3376. Koopman, R., W. Powers, Z. Wang and S.J. Wei (2010), "Give credit where credit is due", NBER Working Paper 16426. Nunn, N. (2007), "Relationship-specificity, incomplete contracts, and the pattern of trade", *Quarterly Journal of Economics* 122(2), 569 to 600. Young, A. (1992), "A tale of two cities: factor accumulation and technical change in Hong Kong and Singapore", *NBER Macroeconomics Annual* 7, 13 to 54. Ramondo, N. (2026), CAS EC 391 International Trade, syllabus and lecture notes, Boston University, Fall 2026.
 
